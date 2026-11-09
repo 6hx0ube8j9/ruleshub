@@ -4,6 +4,7 @@
 suffix,ads-twitter.com
 suffix,cms-twdigitalassets.com
 suffix,grok.com
+suffix,grokbot.com
 suffix,grokipedia.com
 suffix,periscope.tv
 suffix,pscp.tv
