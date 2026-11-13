@@ -1,6 +1,14 @@
 # Quantumult X Rule-Set: emby
 
+host, lite.cn2gias.uk, emby
 host, notnetflix.cos.cat, emby
+host, pe.cn2gias.uk, emby
+host, post.cn2gias.uk, emby
+host, pre.cn2gias.uk, emby
+host, precdns.cn2gias.uk, emby
+host, s2.array2026.cc, emby
+host, s3.array2026.com, emby
+host, std.cn2gias.uk, emby
 host-suffix, 023168.xyz, emby
 host-suffix, 123456.al, emby
 host-suffix, 20120714.xyz, emby
@@ -20,7 +28,6 @@ host-suffix, catlinks.co.uk, emby
 host-suffix, cc.ccemby.tk, emby
 host-suffix, cf.odysseyplus.site, emby
 host-suffix, charontv.com, emby
-host-suffix, cn2gias.uk, emby
 host-suffix, deja-vu.beauty, emby
 host-suffix, dicarerhome.com, emby
 host-suffix, direct.nebula-emby.com, emby

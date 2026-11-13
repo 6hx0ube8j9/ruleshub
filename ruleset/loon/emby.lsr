@@ -1,6 +1,14 @@
 # Loon Rule-Set: emby
 
+DOMAIN,lite.cn2gias.uk
 DOMAIN,notnetflix.cos.cat
+DOMAIN,pe.cn2gias.uk
+DOMAIN,post.cn2gias.uk
+DOMAIN,pre.cn2gias.uk
+DOMAIN,precdns.cn2gias.uk
+DOMAIN,s2.array2026.cc
+DOMAIN,s3.array2026.com
+DOMAIN,std.cn2gias.uk
 DOMAIN-SUFFIX,023168.xyz
 DOMAIN-SUFFIX,123456.al
 DOMAIN-SUFFIX,20120714.xyz
@@ -20,7 +28,6 @@ DOMAIN-SUFFIX,catlinks.co.uk
 DOMAIN-SUFFIX,cc.ccemby.tk
 DOMAIN-SUFFIX,cf.odysseyplus.site
 DOMAIN-SUFFIX,charontv.com
-DOMAIN-SUFFIX,cn2gias.uk
 DOMAIN-SUFFIX,deja-vu.beauty
 DOMAIN-SUFFIX,dicarerhome.com
 DOMAIN-SUFFIX,direct.nebula-emby.com

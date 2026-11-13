@@ -463,6 +463,7 @@ ip-cidr, 103.104.152.0/22, direct
 ip-cidr, 103.104.155.0/24, direct
 ip-cidr, 103.104.188.0/22, direct
 ip-cidr, 103.104.198.0/23, direct
+ip-cidr, 103.104.199.0/24, direct
 ip-cidr, 103.104.252.0/22, direct
 ip-cidr, 103.104.36.0/22, direct
 ip-cidr, 103.104.40.0/22, direct
@@ -513,6 +514,7 @@ ip-cidr, 103.108.244.0/22, direct
 ip-cidr, 103.108.244.0/24, direct
 ip-cidr, 103.108.247.0/24, direct
 ip-cidr, 103.108.52.0/22, direct
+ip-cidr, 103.109.106.0/23, direct
 ip-cidr, 103.109.20.0/22, direct
 ip-cidr, 103.109.248.0/22, direct
 ip-cidr, 103.109.48.0/22, direct
@@ -1482,6 +1484,7 @@ ip-cidr, 103.238.20.0/22, direct
 ip-cidr, 103.238.204.0/22, direct
 ip-cidr, 103.238.24.0/21, direct
 ip-cidr, 103.238.252.0/22, direct
+ip-cidr, 103.238.32.0/20, direct
 ip-cidr, 103.238.32.0/21, direct
 ip-cidr, 103.238.40.0/22, direct
 ip-cidr, 103.238.46.0/23, direct
@@ -1736,6 +1739,7 @@ ip-cidr, 103.36.132.0/22, direct
 ip-cidr, 103.36.136.0/22, direct
 ip-cidr, 103.36.160.0/19, direct
 ip-cidr, 103.36.160.0/20, direct
+ip-cidr, 103.36.160.0/22, direct
 ip-cidr, 103.36.164.0/24, direct
 ip-cidr, 103.36.165.0/29, direct
 ip-cidr, 103.36.165.10/31, direct
@@ -2615,6 +2619,23 @@ ip-cidr, 110.44.144.0/20, direct
 ip-cidr, 110.48.0.0/16, direct
 ip-cidr, 110.51.0.0/16, direct
 ip-cidr, 110.52.0.0/15, direct
+ip-cidr, 110.52.0.0/17, direct
+ip-cidr, 110.52.128.0/18, direct
+ip-cidr, 110.52.192.0/21, direct
+ip-cidr, 110.52.200.0/23, direct
+ip-cidr, 110.52.202.0/25, direct
+ip-cidr, 110.52.202.128/26, direct
+ip-cidr, 110.52.202.192/27, direct
+ip-cidr, 110.52.202.224/29, direct
+ip-cidr, 110.52.202.233/32, direct
+ip-cidr, 110.52.202.234/31, direct
+ip-cidr, 110.52.202.236/30, direct
+ip-cidr, 110.52.202.240/28, direct
+ip-cidr, 110.52.203.0/24, direct
+ip-cidr, 110.52.204.0/22, direct
+ip-cidr, 110.52.208.0/20, direct
+ip-cidr, 110.52.224.0/19, direct
+ip-cidr, 110.53.0.0/16, direct
 ip-cidr, 110.56.0.0/13, direct
 ip-cidr, 110.6.0.0/15, direct
 ip-cidr, 110.64.0.0/15, direct
@@ -3519,6 +3540,9 @@ ip-cidr, 119.161.120.0/22, direct
 ip-cidr, 119.161.124.0/24, direct
 ip-cidr, 119.161.128.0/21, direct
 ip-cidr, 119.161.144.0/21, direct
+ip-cidr, 119.161.145.0/24, direct
+ip-cidr, 119.161.146.0/23, direct
+ip-cidr, 119.161.148.0/22, direct
 ip-cidr, 119.161.152.0/23, direct
 ip-cidr, 119.161.160.0/19, direct
 ip-cidr, 119.161.183.0/24, direct
@@ -4475,9 +4499,11 @@ ip-cidr, 140.250.0.0/16, direct
 ip-cidr, 140.255.0.0/16, direct
 ip-cidr, 140.75.0.0/16, direct
 ip-cidr, 141.11.219.0/24, direct
+ip-cidr, 141.229.15.0/24, direct
 ip-cidr, 142.86.192.0/18, direct
 ip-cidr, 142.86.192.0/19, direct
 ip-cidr, 142.86.200.0/21, direct
+ip-cidr, 142.86.204.0/22, direct
 ip-cidr, 142.86.208.0/20, direct
 ip-cidr, 142.86.224.0/20, direct
 ip-cidr, 142.86.240.0/21, direct
@@ -4550,6 +4576,7 @@ ip-cidr, 149.129.32.0/19, direct
 ip-cidr, 149.129.64.0/18, direct
 ip-cidr, 149.41.0.0/16, direct
 ip-cidr, 149.41.192.0/19, direct
+ip-cidr, 149.41.208.0/20, direct
 ip-cidr, 149.41.64.0/18, direct
 ip-cidr, 150.0.0.0/16, direct
 ip-cidr, 150.115.0.0/16, direct
@@ -4724,6 +4751,7 @@ ip-cidr, 160.250.16.0/22, direct
 ip-cidr, 160.250.160.0/23, direct
 ip-cidr, 160.250.170.0/23, direct
 ip-cidr, 160.250.214.0/23, direct
+ip-cidr, 160.250.24.0/23, direct
 ip-cidr, 160.250.252.0/23, direct
 ip-cidr, 160.250.84.0/23, direct
 ip-cidr, 160.250.90.0/23, direct
@@ -7703,6 +7731,7 @@ ip-cidr, 36.0.64.0/18, direct
 ip-cidr, 36.0.8.0/21, direct
 ip-cidr, 36.1.0.0/16, direct
 ip-cidr, 36.112.0.0/15, direct
+ip-cidr, 36.128.0.0/10, direct
 ip-cidr, 36.128.0.0/13, direct
 ip-cidr, 36.136.0.0/14, direct
 ip-cidr, 36.140.0.0/17, direct
@@ -9030,6 +9059,7 @@ ip-cidr, 60.0.0.0/11, direct
 ip-cidr, 60.160.0.0/11, direct
 ip-cidr, 60.194.0.0/15, direct
 ip-cidr, 60.200.0.0/13, direct
+ip-cidr, 60.200.0.0/14, direct
 ip-cidr, 60.200.0.0/24, direct
 ip-cidr, 60.204.0.0/17, direct
 ip-cidr, 60.204.128.0/18, direct
@@ -10182,6 +10212,7 @@ ip6-cidr, 2401:f860:80::/46, direct
 ip6-cidr, 2401:f860:84::/48, direct
 ip6-cidr, 2401:f860:86::/47, direct
 ip6-cidr, 2401:f860:89::/48, direct
+ip6-cidr, 2401:f860:8::/45, direct
 ip6-cidr, 2401:f860:8::/47, direct
 ip6-cidr, 2401:f860:8a::/47, direct
 ip6-cidr, 2401:f860:8c::/46, direct
@@ -10193,6 +10224,7 @@ ip6-cidr, 2401:f860:98::/45, direct
 ip6-cidr, 2401:f860::/46, direct
 ip6-cidr, 2401:f860:a0::/43, direct
 ip6-cidr, 2401:f860:a::/48, direct
+ip6-cidr, 2401:f860:c0::/42, direct
 ip6-cidr, 2401:f860:c0::/43, direct
 ip6-cidr, 2401:f860:c::/46, direct
 ip6-cidr, 2401:f860:e0::/44, direct
@@ -10390,6 +10422,7 @@ ip6-cidr, 2402:7e20::/32, direct
 ip6-cidr, 2402:7ee0::/32, direct
 ip6-cidr, 2402:8160::/32, direct
 ip6-cidr, 2402:8180::/32, direct
+ip6-cidr, 2402:8260::/32, direct
 ip6-cidr, 2402:8300::/32, direct
 ip6-cidr, 2402:8380::/32, direct
 ip6-cidr, 2402:840::/32, direct
@@ -10718,6 +10751,7 @@ ip6-cidr, 2403:6380:20::/44, direct
 ip6-cidr, 2403:6380:33::/48, direct
 ip6-cidr, 2403:6380:34::/46, direct
 ip6-cidr, 2403:6380:36::/47, direct
+ip6-cidr, 2403:6380:37::/48, direct
 ip6-cidr, 2403:6380:38::/45, direct
 ip6-cidr, 2403:6380:4000::/34, direct
 ip6-cidr, 2403:6380:400::/38, direct
@@ -11779,6 +11813,7 @@ ip6-cidr, 2406:840:47::/48, direct
 ip6-cidr, 2406:840:4802::/47, direct
 ip6-cidr, 2406:840:4804::/46, direct
 ip6-cidr, 2406:840:4808::/45, direct
+ip6-cidr, 2406:840:480::/41, direct
 ip6-cidr, 2406:840:4810::/44, direct
 ip6-cidr, 2406:840:481::/48, direct
 ip6-cidr, 2406:840:4820::/43, direct
@@ -11932,6 +11967,7 @@ ip6-cidr, 2406:840:9300::/40, direct
 ip6-cidr, 2406:840:9400::/39, direct
 ip6-cidr, 2406:840:94::/46, direct
 ip6-cidr, 2406:840:9610::/44, direct
+ip6-cidr, 2406:840:9620::/43, direct
 ip6-cidr, 2406:840:9630::/44, direct
 ip6-cidr, 2406:840:9640::/43, direct
 ip6-cidr, 2406:840:9660::/46, direct
@@ -11947,6 +11983,9 @@ ip6-cidr, 2406:840:96a0::/43, direct
 ip6-cidr, 2406:840:96c0::/42, direct
 ip6-cidr, 2406:840:9800::/46, direct
 ip6-cidr, 2406:840:9808::/45, direct
+ip6-cidr, 2406:840:9809::/48, direct
+ip6-cidr, 2406:840:980a::/47, direct
+ip6-cidr, 2406:840:980c::/46, direct
 ip6-cidr, 2406:840:9810::/45, direct
 ip6-cidr, 2406:840:9818::/47, direct
 ip6-cidr, 2406:840:981b::/48, direct
@@ -11984,6 +12023,7 @@ ip6-cidr, 2406:840:99a0::/43, direct
 ip6-cidr, 2406:840:99c0::/42, direct
 ip6-cidr, 2406:840:9a00::/39, direct
 ip6-cidr, 2406:840:9c00::/39, direct
+ip6-cidr, 2406:840:9e00::/40, direct
 ip6-cidr, 2406:840:9e00::/41, direct
 ip6-cidr, 2406:840:9e80::/42, direct
 ip6-cidr, 2406:840:9ec0::/43, direct
@@ -12315,6 +12355,7 @@ ip6-cidr, 2406:840:fa04::/46, direct
 ip6-cidr, 2406:840:fa08::/45, direct
 ip6-cidr, 2406:840:fa10::/44, direct
 ip6-cidr, 2406:840:fa20::/43, direct
+ip6-cidr, 2406:840:fa40::/43, direct
 ip6-cidr, 2406:840:fa40::/48, direct
 ip6-cidr, 2406:840:fa41::/48, direct
 ip6-cidr, 2406:840:fa42::/47, direct
@@ -12395,6 +12436,7 @@ ip6-cidr, 2406:840:fd45::/48, direct
 ip6-cidr, 2406:840:fd46::/48, direct
 ip6-cidr, 2406:840:fd47::/48, direct
 ip6-cidr, 2406:840:fd48::/47, direct
+ip6-cidr, 2406:840:fd48::/48, direct
 ip6-cidr, 2406:840:fd4a::/47, direct
 ip6-cidr, 2406:840:fd4c::/46, direct
 ip6-cidr, 2406:840:fd50::/48, direct
@@ -12405,6 +12447,7 @@ ip6-cidr, 2406:840:fd55::/48, direct
 ip6-cidr, 2406:840:fd56::/48, direct
 ip6-cidr, 2406:840:fd57::/48, direct
 ip6-cidr, 2406:840:fd58::/47, direct
+ip6-cidr, 2406:840:fd58::/48, direct
 ip6-cidr, 2406:840:fd5a::/47, direct
 ip6-cidr, 2406:840:fd5c::/46, direct
 ip6-cidr, 2406:840:fd60::/48, direct
@@ -12415,6 +12458,7 @@ ip6-cidr, 2406:840:fd65::/48, direct
 ip6-cidr, 2406:840:fd66::/48, direct
 ip6-cidr, 2406:840:fd67::/48, direct
 ip6-cidr, 2406:840:fd68::/47, direct
+ip6-cidr, 2406:840:fd68::/48, direct
 ip6-cidr, 2406:840:fd6a::/47, direct
 ip6-cidr, 2406:840:fd6c::/46, direct
 ip6-cidr, 2406:840:fd70::/48, direct
@@ -12425,6 +12469,7 @@ ip6-cidr, 2406:840:fd75::/48, direct
 ip6-cidr, 2406:840:fd76::/48, direct
 ip6-cidr, 2406:840:fd77::/48, direct
 ip6-cidr, 2406:840:fd78::/47, direct
+ip6-cidr, 2406:840:fd78::/48, direct
 ip6-cidr, 2406:840:fd7a::/47, direct
 ip6-cidr, 2406:840:fd7c::/46, direct
 ip6-cidr, 2406:840:fd80::/48, direct
@@ -12435,6 +12480,7 @@ ip6-cidr, 2406:840:fd85::/48, direct
 ip6-cidr, 2406:840:fd86::/48, direct
 ip6-cidr, 2406:840:fd87::/48, direct
 ip6-cidr, 2406:840:fd88::/47, direct
+ip6-cidr, 2406:840:fd88::/48, direct
 ip6-cidr, 2406:840:fd8a::/47, direct
 ip6-cidr, 2406:840:fd8c::/46, direct
 ip6-cidr, 2406:840:fd90::/46, direct
@@ -13435,6 +13481,7 @@ ip6-cidr, 2409:27fc::/48, direct
 ip6-cidr, 2409:27fe::/33, direct
 ip6-cidr, 2409:6000::/20, direct
 ip6-cidr, 2409:6100::/44, direct
+ip6-cidr, 2409:8000::/20, direct
 ip6-cidr, 2409:8000::/21, direct
 ip6-cidr, 2409:8800::/22, direct
 ip6-cidr, 2409:8c00::/25, direct
@@ -13943,6 +13990,11 @@ ip6-cidr, 2a0a:d685:50a::/47, direct
 ip6-cidr, 2a0a:d685:50c::/46, direct
 ip6-cidr, 2a0a:d685:510::/44, direct
 ip6-cidr, 2a0a:d685:520::/43, direct
+ip6-cidr, 2a0a:d685:520::/44, direct
+ip6-cidr, 2a0a:d685:530::/45, direct
+ip6-cidr, 2a0a:d685:538::/46, direct
+ip6-cidr, 2a0a:d685:53c::/48, direct
+ip6-cidr, 2a0a:d685:53e::/47, direct
 ip6-cidr, 2a0a:d685:540::/42, direct
 ip6-cidr, 2a0a:d685:580::/41, direct
 ip6-cidr, 2a0a:d685:600::/39, direct

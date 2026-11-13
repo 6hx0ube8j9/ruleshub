@@ -3,7 +3,15 @@
   "rules": [
     {
       "domain": [
-        "notnetflix.cos.cat"
+        "lite.cn2gias.uk",
+        "notnetflix.cos.cat",
+        "pe.cn2gias.uk",
+        "post.cn2gias.uk",
+        "pre.cn2gias.uk",
+        "precdns.cn2gias.uk",
+        "s2.array2026.cc",
+        "s3.array2026.com",
+        "std.cn2gias.uk"
       ],
       "domain_suffix": [
         "023168.xyz",
@@ -25,7 +33,6 @@
         "cc.ccemby.tk",
         "cf.odysseyplus.site",
         "charontv.com",
-        "cn2gias.uk",
         "deja-vu.beauty",
         "dicarerhome.com",
         "direct.nebula-emby.com",
