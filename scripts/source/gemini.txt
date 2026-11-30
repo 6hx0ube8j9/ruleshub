@@ -38,6 +38,7 @@ suffix,geller-pa.googleapis.com
 suffix,gemini.google
 suffix,gemini.google.com
 suffix,gemini.gstatic.com
+suffix,gemma.ai
 suffix,generativeai.google
 suffix,generativelanguage.googleapis.com
 suffix,jules.google

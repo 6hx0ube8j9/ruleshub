@@ -228,6 +228,7 @@ suffix,g.page
 suffix,gateway.dev
 suffix,gbiz
 suffix,gcr.io
+suffix,gemma.ai
 suffix,gerritcodereview.com
 suffix,get.app
 suffix,get.dev

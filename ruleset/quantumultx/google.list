@@ -225,6 +225,7 @@ host-suffix, g.page, google
 host-suffix, gateway.dev, google
 host-suffix, gbiz, google
 host-suffix, gcr.io, google
+host-suffix, gemma.ai, google
 host-suffix, gerritcodereview.com, google
 host-suffix, get.app, google
 host-suffix, get.dev, google

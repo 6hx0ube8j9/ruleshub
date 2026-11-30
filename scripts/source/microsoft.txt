@@ -1,6 +1,7 @@
 # === microsoft.txt Combined Base Rules ===
 
 # --- TYPE: FULL ---
+full,aurora-customization-usw2.lithium.com
 full,github-api.arkoselabs.com
 full,github-cloud.s3.amazonaws.com
 full,github-production-release-asset-2e65be.s3.amazonaws.com

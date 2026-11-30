@@ -35,6 +35,7 @@ host-suffix, geller-pa.googleapis.com, gemini
 host-suffix, gemini.google, gemini
 host-suffix, gemini.google.com, gemini
 host-suffix, gemini.gstatic.com, gemini
+host-suffix, gemma.ai, gemini
 host-suffix, generativeai.google, gemini
 host-suffix, generativelanguage.googleapis.com, gemini
 host-suffix, jules.google, gemini

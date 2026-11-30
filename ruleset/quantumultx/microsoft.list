@@ -1,5 +1,6 @@
 # Quantumult X Rule-Set: microsoft
 
+host, aurora-customization-usw2.lithium.com, microsoft
 host, github-api.arkoselabs.com, microsoft
 host, github-cloud.s3.amazonaws.com, microsoft
 host, github-production-release-asset-2e65be.s3.amazonaws.com, microsoft
