@@ -5,7 +5,6 @@ host, appleworldwidedeveloper.hb-api.omtrdc.net, apple
 host, appleworldwidedeveloper.sc.omtrdc.net, apple
 host, beatselectronicsllc.tt.omtrdc.net, apple
 host, e16991.b.akamaiedge.net, apple
-host, lookup-api.apple.com.edgekey.net, apple
 host, notary-submissions-prod.s3-accelerate.amazonaws.com, apple
 host, notary-submissions-prod.s3.us-west-2.amazonaws.com, apple
 host, p-events-delivery.akamaized.net, apple
@@ -140,6 +139,7 @@ host-suffix, apple.com.cn, apple
 host-suffix, apple.com.co, apple
 host-suffix, apple.com.de, apple
 host-suffix, apple.com.do, apple
+host-suffix, apple.com.edgekey.net, apple
 host-suffix, apple.com.gr, apple
 host-suffix, apple.com.gy, apple
 host-suffix, apple.com.jm, apple
@@ -966,7 +966,6 @@ host-suffix, gmnetworks.net, apple
 host-suffix, gobeatsye.com, apple
 host-suffix, gobuyonlinestore.net, apple
 host-suffix, goodsdunk.net, apple
-host-suffix, gsp4-cn.ls.apple.com.edgekey.net, apple
 host-suffix, headphonepubs.com, apple
 host-suffix, headphones-cool.com, apple
 host-suffix, headphones-dre.com, apple
@@ -1016,6 +1015,7 @@ host-suffix, icloud.ch, apple
 host-suffix, icloud.cn, apple
 host-suffix, icloud.com, apple
 host-suffix, icloud.com.cn, apple
+host-suffix, icloud.com.edgekey.net, apple
 host-suffix, icloud.de, apple
 host-suffix, icloud.ee, apple
 host-suffix, icloud.fi, apple
@@ -1481,7 +1481,6 @@ host-suffix, soso7778.com, apple
 host-suffix, specialtyheadphones.com, apple
 host-suffix, spektral.cc, apple
 host-suffix, spiritclubs.com, apple
-host-suffix, store.apple.com.edgekey.net, apple
 host-suffix, straightouttasomewhere.com, apple
 host-suffix, studiobeatsbydrdre.com, apple
 host-suffix, sulwerphoto.com, apple
@@ -1541,7 +1540,6 @@ host-suffix, wpewebkit.org, apple
 host-suffix, wuxiapple.com, apple
 host-suffix, wwapple.net, apple
 host-suffix, www-sms-apple.com, apple
-host-suffix, www.apple.com.edgekey.net, apple
 host-suffix, wwwapple.com, apple
 host-suffix, wwwapple.net, apple
 host-suffix, wwwapplemusic.com, apple

@@ -4,7 +4,6 @@ appleworldwidedeveloper.hb-api.omtrdc.net
 appleworldwidedeveloper.sc.omtrdc.net
 beatselectronicsllc.tt.omtrdc.net
 e16991.b.akamaiedge.net
-lookup-api.apple.com.edgekey.net
 notary-submissions-prod.s3-accelerate.amazonaws.com
 notary-submissions-prod.s3.us-west-2.amazonaws.com
 p-events-delivery.akamaized.net
@@ -139,6 +138,7 @@ p-events-delivery.akamaized.net
 .apple.com.co
 .apple.com.de
 .apple.com.do
+.apple.com.edgekey.net
 .apple.com.gr
 .apple.com.gy
 .apple.com.jm
@@ -965,7 +965,6 @@ p-events-delivery.akamaized.net
 .gobeatsye.com
 .gobuyonlinestore.net
 .goodsdunk.net
-.gsp4-cn.ls.apple.com.edgekey.net
 .headphonepubs.com
 .headphones-cool.com
 .headphones-dre.com
@@ -1015,6 +1014,7 @@ p-events-delivery.akamaized.net
 .icloud.cn
 .icloud.com
 .icloud.com.cn
+.icloud.com.edgekey.net
 .icloud.de
 .icloud.ee
 .icloud.fi
@@ -1480,7 +1480,6 @@ p-events-delivery.akamaized.net
 .specialtyheadphones.com
 .spektral.cc
 .spiritclubs.com
-.store.apple.com.edgekey.net
 .straightouttasomewhere.com
 .studiobeatsbydrdre.com
 .sulwerphoto.com
@@ -1540,7 +1539,6 @@ p-events-delivery.akamaized.net
 .wuxiapple.com
 .wwapple.net
 .www-sms-apple.com
-.www.apple.com.edgekey.net
 .wwwapple.com
 .wwwapple.net
 .wwwapplemusic.com

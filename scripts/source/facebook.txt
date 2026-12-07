@@ -531,6 +531,7 @@ suffix,theinstagramhack.com
 suffix,threads.com
 suffix,threads.net
 suffix,toplayerserver.com
+suffix,vibes.ai
 suffix,viewpointsfromfacebook.com
 suffix,wa.me
 suffix,web-instagram.net

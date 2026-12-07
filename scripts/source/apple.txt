@@ -6,7 +6,6 @@ full,appleworldwidedeveloper.hb-api.omtrdc.net
 full,appleworldwidedeveloper.sc.omtrdc.net
 full,beatselectronicsllc.tt.omtrdc.net
 full,e16991.b.akamaiedge.net
-full,lookup-api.apple.com.edgekey.net
 full,notary-submissions-prod.s3-accelerate.amazonaws.com
 full,notary-submissions-prod.s3.us-west-2.amazonaws.com
 full,p-events-delivery.akamaized.net
@@ -143,6 +142,7 @@ suffix,apple.com.cn
 suffix,apple.com.co
 suffix,apple.com.de
 suffix,apple.com.do
+suffix,apple.com.edgekey.net
 suffix,apple.com.gr
 suffix,apple.com.gy
 suffix,apple.com.jm
@@ -969,7 +969,6 @@ suffix,gmnetworks.net
 suffix,gobeatsye.com
 suffix,gobuyonlinestore.net
 suffix,goodsdunk.net
-suffix,gsp4-cn.ls.apple.com.edgekey.net
 suffix,headphonepubs.com
 suffix,headphones-cool.com
 suffix,headphones-dre.com
@@ -1019,6 +1018,7 @@ suffix,icloud.ch
 suffix,icloud.cn
 suffix,icloud.com
 suffix,icloud.com.cn
+suffix,icloud.com.edgekey.net
 suffix,icloud.de
 suffix,icloud.ee
 suffix,icloud.fi
@@ -1484,7 +1484,6 @@ suffix,soso7778.com
 suffix,specialtyheadphones.com
 suffix,spektral.cc
 suffix,spiritclubs.com
-suffix,store.apple.com.edgekey.net
 suffix,straightouttasomewhere.com
 suffix,studiobeatsbydrdre.com
 suffix,sulwerphoto.com
@@ -1544,7 +1543,6 @@ suffix,wpewebkit.org
 suffix,wuxiapple.com
 suffix,wwapple.net
 suffix,www-sms-apple.com
-suffix,www.apple.com.edgekey.net
 suffix,wwwapple.com
 suffix,wwwapple.net
 suffix,wwwapplemusic.com
