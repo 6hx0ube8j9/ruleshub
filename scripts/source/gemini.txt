@@ -2,11 +2,16 @@
 
 # --- TYPE: FULL ---
 full,ai.google.dev
+full,aicode.clients.google.com
+full,aicode.clients6.google.com
+full,alkalicore-pa.clients.google.com
 full,alkalicore-pa.clients6.google.com
+full,alkalimakersuite-pa.clients.google.com
 full,alkalimakersuite-pa.clients6.google.com
 full,alkalimessages-pa.googleapis.com
 full,antigravity-pa.googleapis.com
 full,antigravity.googleapis.com
+full,antigravity.static.usercontent.goog
 full,appsgenaiserver-pa.clients.google.com
 full,appsgenaiserver-pa.clients6.google.com
 full,appsgenaiserver-pa.googleapis.com
@@ -18,6 +23,7 @@ full,geminiweb-pa.clients.google.com
 full,geminiweb-pa.clients6.google.com
 full,notebooklm-pa.googleapis.com
 full,notebooklm.googleapis.com
+full,webchannel-alkalimakersuite-pa.clients.google.com
 full,webchannel-alkalimakersuite-pa.clients6.google.com
 
 # --- TYPE: SUFFIX ---
@@ -28,6 +34,7 @@ suffix,aisandbox-pa.googleapis.com
 suffix,aistudio.google.com
 suffix,antigravity-unleash.goog
 suffix,antigravity.google
+suffix,antigravity.google.com
 suffix,apis.google.com
 suffix,bard.google.com
 suffix,deepmind.com

@@ -1,11 +1,16 @@
 # Quantumult X Rule-Set: gemini
 
 host, ai.google.dev, gemini
+host, aicode.clients.google.com, gemini
+host, aicode.clients6.google.com, gemini
+host, alkalicore-pa.clients.google.com, gemini
 host, alkalicore-pa.clients6.google.com, gemini
+host, alkalimakersuite-pa.clients.google.com, gemini
 host, alkalimakersuite-pa.clients6.google.com, gemini
 host, alkalimessages-pa.googleapis.com, gemini
 host, antigravity-pa.googleapis.com, gemini
 host, antigravity.googleapis.com, gemini
+host, antigravity.static.usercontent.goog, gemini
 host, appsgenaiserver-pa.clients.google.com, gemini
 host, appsgenaiserver-pa.clients6.google.com, gemini
 host, appsgenaiserver-pa.googleapis.com, gemini
@@ -17,6 +22,7 @@ host, geminiweb-pa.clients.google.com, gemini
 host, geminiweb-pa.clients6.google.com, gemini
 host, notebooklm-pa.googleapis.com, gemini
 host, notebooklm.googleapis.com, gemini
+host, webchannel-alkalimakersuite-pa.clients.google.com, gemini
 host, webchannel-alkalimakersuite-pa.clients6.google.com, gemini
 host-suffix, ai.studio, gemini
 host-suffix, aicode.googleapis.com, gemini
@@ -25,6 +31,7 @@ host-suffix, aisandbox-pa.googleapis.com, gemini
 host-suffix, aistudio.google.com, gemini
 host-suffix, antigravity-unleash.goog, gemini
 host-suffix, antigravity.google, gemini
+host-suffix, antigravity.google.com, gemini
 host-suffix, apis.google.com, gemini
 host-suffix, bard.google.com, gemini
 host-suffix, deepmind.com, gemini
