@@ -1,5 +1,6 @@
 # Quantumult X Rule-Set: apple-music
 
+host, amp-api-edge.media.apple.com, apple-music
 host, aod-ssl.itunes.apple.com, apple-music
 host, aod.itunes.apple.com, apple-music
 host, audio-ssl.itunes.apple.com, apple-music

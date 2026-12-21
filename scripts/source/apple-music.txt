@@ -4,6 +4,7 @@
 process,Music
 
 # --- TYPE: FULL ---
+full,amp-api-edge.media.apple.com
 full,aod-ssl.itunes.apple.com
 full,aod.itunes.apple.com
 full,audio-ssl.itunes.apple.com

@@ -41,6 +41,7 @@ suffix,deepmind.com
 suffix,deepmind.google
 suffix,flow.google
 suffix,flow.google.com
+suffix,g.ai
 suffix,geller-pa.googleapis.com
 suffix,gemini.google
 suffix,gemini.google.com

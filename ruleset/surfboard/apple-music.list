@@ -1,6 +1,7 @@
 # Surfboard Rule-Set: apple-music
 
 PROCESS-NAME,Music
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,aod-ssl.itunes.apple.com
 DOMAIN,aod.itunes.apple.com
 DOMAIN,audio-ssl.itunes.apple.com

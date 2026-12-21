@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "amp-api-edge.media.apple.com",
         "aod-ssl.itunes.apple.com",
         "aod.itunes.apple.com",
         "audio-ssl.itunes.apple.com",

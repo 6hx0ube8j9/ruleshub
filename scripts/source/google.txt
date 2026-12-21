@@ -202,6 +202,7 @@ suffix,docs.new
 suffix,doubleclick-cn.net
 suffix,doubleclick.cn
 suffix,doubleclick.com
+suffix,doubleclick.ne.jp
 suffix,doubleclick.net
 suffix,episodic.com
 suffix,fastlane.ci
@@ -221,6 +222,7 @@ suffix,foofle.com
 suffix,froogle.com
 suffix,fuchsia.dev
 suffix,g-tun.com
+suffix,g.ai
 suffix,g.cn
 suffix,g.co
 suffix,g.dev
@@ -716,6 +718,7 @@ suffix,xn--qcka1pmc
 suffix,xplr.co
 suffix,youtu.be
 suffix,youtube
+suffix,youtube-3rd-party.com
 suffix,youtube-nocookie.com
 suffix,youtube.ae
 suffix,youtube.al

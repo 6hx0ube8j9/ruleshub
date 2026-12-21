@@ -199,6 +199,7 @@ host-suffix, docs.new, google
 host-suffix, doubleclick-cn.net, google
 host-suffix, doubleclick.cn, google
 host-suffix, doubleclick.com, google
+host-suffix, doubleclick.ne.jp, google
 host-suffix, doubleclick.net, google
 host-suffix, episodic.com, google
 host-suffix, fastlane.ci, google
@@ -218,6 +219,7 @@ host-suffix, foofle.com, google
 host-suffix, froogle.com, google
 host-suffix, fuchsia.dev, google
 host-suffix, g-tun.com, google
+host-suffix, g.ai, google
 host-suffix, g.cn, google
 host-suffix, g.co, google
 host-suffix, g.dev, google
@@ -713,6 +715,7 @@ host-suffix, xn--qcka1pmc, google
 host-suffix, xplr.co, google
 host-suffix, youtu.be, google
 host-suffix, youtube, google
+host-suffix, youtube-3rd-party.com, google
 host-suffix, youtube-nocookie.com, google
 host-suffix, youtube.ae, google
 host-suffix, youtube.al, google
