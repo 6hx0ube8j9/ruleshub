@@ -1,0 +1,84 @@
+name: Cleanup Repository
+
+on:
+  workflow_dispatch:
+    inputs:
+      clean_caches_and_artifacts:
+        description: "清理 Actions 缓存与 Artifacts"
+        type: boolean
+        default: true
+      clean_workflow_runs:
+        description: "清理历史 Actions 运行记录"
+        type: boolean
+        default: true
+      squash_git_history:
+        description: "压缩当前分支 Git 历史为单一提交（不可逆）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: cleanup-repository
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - name: Clean Actions caches and artifacts
+        if: ${{ inputs.clean_caches_and_artifacts }}
+        run: |
+          set -euo pipefail
+          mapfile -t CACHE_IDS < <(
+            gh api --paginate "repos/${GITHUB_REPOSITORY}/actions/caches" --jq '.actions_caches[].id'
+          )
+          for id in "${CACHE_IDS[@]}"; do
+            [ -n "${id}" ] && gh api -X DELETE "repos/${GITHUB_REPOSITORY}/actions/caches/${id}" >/dev/null
+          done
+          echo "Deleted ${#CACHE_IDS[@]} cache(s)."
+
+          mapfile -t ARTIFACT_IDS < <(
+            gh api --paginate "repos/${GITHUB_REPOSITORY}/actions/artifacts" --jq '.artifacts[].id'
+          )
+          for id in "${ARTIFACT_IDS[@]}"; do
+            [ -n "${id}" ] && gh api -X DELETE "repos/${GITHUB_REPOSITORY}/actions/artifacts/${id}" >/dev/null
+          done
+          echo "Deleted ${#ARTIFACT_IDS[@]} artifact(s)."
+
+      - name: Clean completed workflow runs
+        if: ${{ inputs.clean_workflow_runs }}
+        run: |
+          set -euo pipefail
+          mapfile -t RUN_IDS < <(
+            gh api --paginate "repos/${GITHUB_REPOSITORY}/actions/runs?per_page=100" \
+              --jq ".workflow_runs[] | select(.id != ${GITHUB_RUN_ID} and .status == \"completed\") | .id"
+          )
+          for id in "${RUN_IDS[@]}"; do
+            [ -n "${id}" ] && gh api -X DELETE "repos/${GITHUB_REPOSITORY}/actions/runs/${id}" >/dev/null
+          done
+          echo "Deleted ${#RUN_IDS[@]} completed workflow run(s)."
+
+      - name: Checkout repository
+        if: ${{ inputs.squash_git_history }}
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Squash Git history to a single commit
+        if: ${{ inputs.squash_git_history }}
+        run: |
+          set -euo pipefail
+          BRANCH="${GITHUB_REF_NAME}"
+          git checkout --orphan cleanup-temp
+          git add -A
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: squash repository history [skip ci]"
+          git push --force origin "HEAD:refs/heads/${BRANCH}"
+          echo "Squashed branch '${BRANCH}' to a single commit."
