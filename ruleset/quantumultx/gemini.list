@@ -1,12 +1,13 @@
 # Quantumult X Rule-Set: gemini
 
-host, ai.google.dev, gemini
 host, aicode.clients.google.com, gemini
 host, aicode.clients6.google.com, gemini
 host, alkalicore-pa.clients.google.com, gemini
 host, alkalicore-pa.clients6.google.com, gemini
 host, alkalimakersuite-pa.clients.google.com, gemini
 host, alkalimakersuite-pa.clients6.google.com, gemini
+host, alkalimakersuiteapplets.pa.clients.google.com, gemini
+host, alkalimakersuiteapplets.pa.clients6.google.com, gemini
 host, alkalimessages-pa.googleapis.com, gemini
 host, antigravity-pa.googleapis.com, gemini
 host, antigravity.googleapis.com, gemini
@@ -24,6 +25,8 @@ host, notebooklm-pa.googleapis.com, gemini
 host, notebooklm.googleapis.com, gemini
 host, webchannel-alkalimakersuite-pa.clients.google.com, gemini
 host, webchannel-alkalimakersuite-pa.clients6.google.com, gemini
+host-suffix, ai.dev, gemini
+host-suffix, ai.google.dev, gemini
 host-suffix, ai.studio, gemini
 host-suffix, aicode.googleapis.com, gemini
 host-suffix, aida.googleapis.com, gemini

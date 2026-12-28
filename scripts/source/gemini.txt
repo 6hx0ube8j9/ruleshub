@@ -1,13 +1,14 @@
 # === gemini.txt Combined Base Rules ===
 
 # --- TYPE: FULL ---
-full,ai.google.dev
 full,aicode.clients.google.com
 full,aicode.clients6.google.com
 full,alkalicore-pa.clients.google.com
 full,alkalicore-pa.clients6.google.com
 full,alkalimakersuite-pa.clients.google.com
 full,alkalimakersuite-pa.clients6.google.com
+full,alkalimakersuiteapplets.pa.clients.google.com
+full,alkalimakersuiteapplets.pa.clients6.google.com
 full,alkalimessages-pa.googleapis.com
 full,antigravity-pa.googleapis.com
 full,antigravity.googleapis.com
@@ -27,6 +28,8 @@ full,webchannel-alkalimakersuite-pa.clients.google.com
 full,webchannel-alkalimakersuite-pa.clients6.google.com
 
 # --- TYPE: SUFFIX ---
+suffix,ai.dev
+suffix,ai.google.dev
 suffix,ai.studio
 suffix,aicode.googleapis.com
 suffix,aida.googleapis.com

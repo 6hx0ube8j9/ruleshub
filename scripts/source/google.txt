@@ -25,6 +25,7 @@ suffix,advertiserscommunity.com
 suffix,adwords-community.com
 suffix,adwords.com
 suffix,adwordsexpress.com
+suffix,ai.dev
 suffix,ai.studio
 suffix,amp.dev
 suffix,ampproject.com
