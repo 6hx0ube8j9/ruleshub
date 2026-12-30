@@ -365,7 +365,7 @@ def parse_standard_rule(clean_line: str, has_policy: bool = True) -> Tuple[Optio
 
     # 10. GEOIP
     if internal_type == 'geoip':
-        return internal_type, payload.lower()
+        return internal_type, payload.upper()
 
     return internal_type, payload
 
