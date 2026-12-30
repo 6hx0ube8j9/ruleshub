@@ -1,28 +1,15 @@
 # Quantumult X Rule-Set: global
 
 host, 1password.drift.click, global
-host, adobeereg.com, global
 host, agb9r0ad.qllfkl.com, global
 host, analytics.ytt.yt, global
-host, angle.com.tw, global
 host, api-p.videomarket.jp, global
 host, api.waqi.info, global
-host, apple.com.akadns.net, global
-host, appleworldwidedeveloper.hb-api.omtrdc.net, global
-host, appleworldwidedeveloper.sc.omtrdc.net, global
 host, aqi.aqicn.org, global
-host, asahishimbun.sc.omtrdc.net, global
-host, assets1.xboxlive.com, global
-host, assets2.xboxlive.com, global
-host, az416426.vo.msecnd.net, global
-host, az668014.vo.msecnd.net, global
-host, az764295.vo.msecnd.net, global
 host, bbc.gscontxt.net, global
 host, bbs.boingboing.net, global
-host, beatselectronicsllc.tt.omtrdc.net, global
 host, beck-online.beck.de, global
 host, blizzard.nefficient.co.kr, global
-host, boxinc.sc.omtrdc.net, global
 host, bybit.ada.support, global
 host, cbsi.live.ott.irdeto.com, global
 host, cbsplaylistserver.aws.syncbak.com, global
@@ -30,15 +17,12 @@ host, cbsservice.aws.syncbak.com, global
 host, cdn-spotify-experiments.conductrics.com, global
 host, cdn.js7k.com, global
 host, cisco.evergage.com, global
-host, cloud.oracle.com, global
 host, clubhouse.pubnubapi.com, global
 host, community.oneplus.com, global
-host, configuration-lb.ls-apple.com.akadns.net, global
-host, courier-push-apple.com.akadns.net, global
+host, courses.myecnu.org, global
 host, crl.versign.net, global
 host, databank.worldbank.org, global
 host, datarouter.apps.netherrealm.com, global
-host, dc.services.visualstudio.com, global
 host, dl.begellhouse.com, global
 host, elib.maruzen.co.jp, global
 host, faronics.kayako.com, global
@@ -52,16 +36,14 @@ host, hbolb.onwardsmg.com, global
 host, hbounify-prod.evergent.com, global
 host, holoxx.f5.si, global
 host, hpstore.corpmerchandise.com, global
+host, http-intake.logs.us5.datadoghq.com, global
 host, hub.slarker.me, global
 host, i.jeded.com, global
 host, imperial.insendi.com, global
-host, lgelectronics.122.2o7.net, global
-host, linkedin.sc.omtrdc.net, global
+host, licdn.cn.cdn20.com, global
 host, live-patreon-marketing.pantheonsite.io, global
-host, login.microsoftonline.com, global
 host, medone-education.thieme.com, global
 host, muse.jhu.edu, global
-host, nationalaustraliaban.tt.omtrdc.net, global
 host, nbbb1bb7.pmhcjk.com, global
 host, ntp-c.colorado.edu, global
 host, ntp.time.nl, global
@@ -78,14 +60,14 @@ host, ntp7.ntp-servers.net, global
 host, ntppool1.time.nl, global
 host, ntppool2.time.nl, global
 host, ood.opsource.net, global
+host, openai.qualtrics.com, global
 host, practivate.adobe, global
 host, practivate.adobe.ipp, global
 host, practivate.adobe.newoa, global
 host, practivate.adobe.ntp, global
 host, public-us-pingsx.api.clonoth.com, global
-host, push-apple.com.akadns.net, global
 host, q676790b.pmhcjk.com, global
-host, qualcomm.sc.omtrdc.net, global
+host, report.ap.yandex-net.ru, global
 host, roovza-launches.appsflyersdk.com, global
 host, roovza.inapps.appsflyersdk.com, global
 host, roovza.launches.appsflyersdk.com, global
@@ -106,33 +88,29 @@ host, rsshub.rssforever.com, global
 host, rsshub.umzzz.com, global
 host, rsshub.woodland.cafe, global
 host, rsshub2.asailor.org, global
-host, rt.services.visualstudio.com, global
 host, sberpro.vedomosti.ru, global
 host, sentry.lbry.tech, global
-host, standchartbank.sc.omtrdc.net, global
-host, standchartbank.tt.omtrdc.net, global
 host, tesla-cdn.thron.com, global
-host, time.windows.com, global
+host, time.chu.nrc.ca, global
+host, time.hko.hk, global
+host, time.smg.gov.mo, global
+host, time.ufe.cz, global
 host, translomatic.foxfortmobile.com, global
 host, ubisoft.siteintercept.qualtrics.com, global
 host, ut1-time.colorado.edu, global
 host, utcnist.colorado.edu, global
 host, utcnist2.colorado.edu, global
 host, utcnist3.colorado.edu, global
-host, vmware.tt.omtrdc.net, global
-host, vscode.search.windows.net, global
 host, vsmarketplacebadge.apphb.com, global
 host, wetv.qq.com, global
 host, widgets.stripst.com, global
 host, wrds-www.wharton.upenn.edu, global
 host, ws.audioscrobbler.com, global
-host, www-cdn.icloud.com.akadns.net, global
 host, xbs.25mb.co.uk, global
 host, xbs.andrewkdinh.com, global
 host, xbs.eris.cc, global
 host, xbs.xv.rs, global
 host, xbsapi.cgrx.de, global
-host, yangzhi.app, global
 host, zftksc.cdn-settings.appsflyersdk.com, global
 host, zftksc.launches.appsflyersdk.com, global
 host, ztedevices.com, global
@@ -271,6 +249,7 @@ host-suffix, 18comic-god.club, global
 host-suffix, 18comic-god.xyz, global
 host-suffix, 18comic.cc, global
 host-suffix, 18comic.company, global
+host-suffix, 18comic.ink, global
 host-suffix, 18comic.org, global
 host-suffix, 18comic.vip, global
 host-suffix, 18commic.com, global
@@ -456,6 +435,7 @@ host-suffix, 2lib.org, global
 host-suffix, 2lipstube.com, global
 host-suffix, 2mdn-cn.net, global
 host-suffix, 2mdn.net, global
+host-suffix, 2o7.net, global
 host-suffix, 2shared.com, global
 host-suffix, 2w.ru, global
 host-suffix, 2waky.com, global
@@ -758,6 +738,7 @@ host-suffix, 91-cg.com, global
 host-suffix, 91av.one, global
 host-suffix, 91avfuli.com, global
 host-suffix, 91beiyong.com, global
+host-suffix, 91cy.app, global
 host-suffix, 91dasai.com, global
 host-suffix, 91dy.club, global
 host-suffix, 91fans.org, global
@@ -814,6 +795,7 @@ host-suffix, 99cn.info, global
 host-suffix, 99quse.cc, global
 host-suffix, 99re.com, global
 host-suffix, 99thz.cc, global
+host-suffix, 99thz.com, global
 host-suffix, 9anime.cz, global
 host-suffix, 9anime.id, global
 host-suffix, 9anime.to, global
@@ -855,6 +837,7 @@ host-suffix, a4k.net, global
 host-suffix, a7sex.com, global
 host-suffix, aa1141.com, global
 host-suffix, aa1142.com, global
+host-suffix, aa77kk.com, global
 host-suffix, aaagradeheadphones.com, global
 host-suffix, aaapp.cyou, global
 host-suffix, aabb1802.com, global
@@ -867,6 +850,7 @@ host-suffix, aalah.me, global
 host-suffix, aamacau.com, global
 host-suffix, aanaan.com, global
 host-suffix, aapl.tw, global
+host-suffix, aaplimg.com, global
 host-suffix, aave.com, global
 host-suffix, aavs.xyz, global
 host-suffix, abank.com.mm, global
@@ -978,6 +962,7 @@ host-suffix, acheterfollowersinstagram.com, global
 host-suffix, achievementanalytics.com, global
 host-suffix, acjj.net, global
 host-suffix, aclweb.org, global
+host-suffix, acm.org, global
 host-suffix, acmedia365.com, global
 host-suffix, acmetoy.com, global
 host-suffix, acmvalidations.com, global
@@ -986,6 +971,7 @@ host-suffix, acnw.com.au, global
 host-suffix, acousticbrainz.org, global
 host-suffix, acpica.com, global
 host-suffix, acrobat.com, global
+host-suffix, acs.org, global
 host-suffix, actalis.com, global
 host-suffix, actalis.it, global
 host-suffix, actfortibet.org, global
@@ -1013,12 +999,15 @@ host-suffix, adcex.com, global
 host-suffix, adcommerce.tv, global
 host-suffix, addictedtocoffee.de, global
 host-suffix, addison-wesley.ch, global
+host-suffix, addthis.com, global
 host-suffix, addthiscdn.com, global
+host-suffix, addthisedge.com, global
 host-suffix, addtoany.com, global
 host-suffix, addtodropbox.com, global
 host-suffix, addyoutube.com, global
 host-suffix, adelaidebbs.com, global
 host-suffix, adelaidenow.com.au, global
+host-suffix, adfox.ru, global
 host-suffix, adgoogle.net, global
 host-suffix, adguard-dns.com, global
 host-suffix, adguard-dns.io, global
@@ -1120,6 +1109,7 @@ host-suffix, adidasusnews.com, global
 host-suffix, adinst.com, global
 host-suffix, admantx.com, global
 host-suffix, admeld.com, global
+host-suffix, admetrica.ru, global
 host-suffix, admob-cn.com, global
 host-suffix, admob.com, global
 host-suffix, adobe-aemassets-value.com, global
@@ -1139,6 +1129,7 @@ host-suffix, adobecreativityawards.com, global
 host-suffix, adobedc.net, global
 host-suffix, adobedemo.com, global
 host-suffix, adobedtm.com, global
+host-suffix, adobeereg.com, global
 host-suffix, adobeexchange.com, global
 host-suffix, adobeexperienceawards.com, global
 host-suffix, adobegov.com, global
@@ -1151,6 +1142,7 @@ host-suffix, adobeoobe.com, global
 host-suffix, adobeplatinumclub.com, global
 host-suffix, adobepress.ch, global
 host-suffix, adobeprojectm.com, global
+host-suffix, adobesc.com, global
 host-suffix, adobesign.com, global
 host-suffix, adobesigncdn.com, global
 host-suffix, adobespark.com, global
@@ -1171,9 +1163,11 @@ host-suffix, adporn.cc, global
 host-suffix, adpornu.xyz, global
 host-suffix, ads-pixiv.net, global
 host-suffix, ads-twitter.com, global
+host-suffix, adsadvisor.io, global
 host-suffix, adsense.com, global
 host-suffix, adsensecustomsearchads.com, global
 host-suffix, adsenseformobileapps.com, global
+host-suffix, adsgram.ai, global
 host-suffix, adskcloud.com, global
 host-suffix, adskcloud.net, global
 host-suffix, adskeng.net, global
@@ -1183,6 +1177,7 @@ host-suffix, adskengpr.net, global
 host-suffix, adtcc.com, global
 host-suffix, adtidy.net, global
 host-suffix, adtidy.org, global
+host-suffix, adult, global
 host-suffix, adult-doujin-free-information-bureau.officialblog.jp, global
 host-suffix, adult-h.com, global
 host-suffix, adult-home-videos.com, global
@@ -1212,6 +1207,7 @@ host-suffix, adulters.org, global
 host-suffix, adultexpo.com.tw, global
 host-suffix, adultfilmdatabase.com, global
 host-suffix, adultfreex.com, global
+host-suffix, adultfriendfinder.com, global
 host-suffix, adultgamereviews.com, global
 host-suffix, adultgames.games, global
 host-suffix, adultgames.me, global
@@ -1288,8 +1284,11 @@ host-suffix, afriboyz.com, global
 host-suffix, aga-expo.com, global
 host-suffix, agag.tw, global
 host-suffix, agdbank.com, global
+host-suffix, age.tv, global
+host-suffix, agedm.app, global
 host-suffix, agedm.org, global
 host-suffix, agedm.tv, global
+host-suffix, agefans.com, global
 host-suffix, agemys.org, global
 host-suffix, agendaweek.com, global
 host-suffix, agentclientprotocol.com, global
@@ -1329,6 +1328,7 @@ host-suffix, ai.dev, global
 host-suffix, ai.studio, global
 host-suffix, ai7995.site, global
 host-suffix, ai91porn.cc, global
+host-suffix, aiaa.org, global
 host-suffix, aiasahi.jp, global
 host-suffix, aibaobei.me, global
 host-suffix, aicoin.com, global
@@ -1511,6 +1511,7 @@ host-suffix, akacrypto.net, global
 host-suffix, akadeem.net, global
 host-suffix, akademiye.org, global
 host-suffix, akadns.com, global
+host-suffix, akadns.net, global
 host-suffix, akadns6.net, global
 host-suffix, akaeai.com, global
 host-suffix, akafms.net, global
@@ -1599,6 +1600,7 @@ host-suffix, alexanderstreet.com, global
 host-suffix, alexlur.org, global
 host-suffix, alfa.me, global
 host-suffix, alfabank.ru, global
+host-suffix, alfabank.sale, global
 host-suffix, alfabank.st, global
 host-suffix, alfadirect.ru, global
 host-suffix, alfera.com.hk, global
@@ -1621,7 +1623,16 @@ host-suffix, aliassketchbookpro.com, global
 host-suffix, aliassystems.com, global
 host-suffix, aliasvisualizationstudio.com, global
 host-suffix, aliaswavefront.com, global
+host-suffix, alibabacloud.co.in, global
+host-suffix, alibabacloud.com, global
+host-suffix, alibabacloud.com.au, global
+host-suffix, alibabacloud.com.hk, global
+host-suffix, alibabacloud.com.my, global
+host-suffix, alibabacloud.com.sg, global
+host-suffix, alibabacloud.com.tw, global
+host-suffix, alibabacloudsso.com, global
 host-suffix, alicejapan.co.jp, global
+host-suffix, alicloud.com, global
 host-suffix, aliengu.com, global
 host-suffix, alienware.ae, global
 host-suffix, alienware.at, global
@@ -1852,6 +1863,7 @@ host-suffix, amatorialesesso.com, global
 host-suffix, amatporn.com, global
 host-suffix, amatura.com, global
 host-suffix, amazingcuckold.com, global
+host-suffix, amazon, global
 host-suffix, amazon-adsystem.com, global
 host-suffix, amazon-fashions.com, global
 host-suffix, amazon-jp-recruiting.com, global
@@ -1941,6 +1953,7 @@ host-suffix, amc.com, global
 host-suffix, amcn.com, global
 host-suffix, amcnetworks.com, global
 host-suffix, amcplus.com, global
+host-suffix, amd.com, global
 host-suffix, amdfanstore.com, global
 host-suffix, amdgaming.com, global
 host-suffix, amdigital.co.uk, global
@@ -1983,6 +1996,7 @@ host-suffix, amplitude.com, global
 host-suffix, ampproject.com, global
 host-suffix, ampproject.net, global
 host-suffix, ampproject.org, global
+host-suffix, ams.org, global
 host-suffix, ams02.space, global
 host-suffix, amsterdamhotescort.com, global
 host-suffix, amsterdamluxescort.com, global
@@ -2050,6 +2064,7 @@ host-suffix, angela-merkel.de, global
 host-suffix, angelbeats.jp, global
 host-suffix, angelfire.com, global
 host-suffix, angelweb.jp, global
+host-suffix, angle.com.tw, global
 host-suffix, angola.org, global
 host-suffix, angulardart.org, global
 host-suffix, angularjs.org, global
@@ -2097,6 +2112,7 @@ host-suffix, annatam.com, global
 host-suffix, annstores.net, global
 host-suffix, anntw.com, global
 host-suffix, annualpelvicexam.com, global
+host-suffix, annualreviews.org, global
 host-suffix, anobii.com, global
 host-suffix, anon-v.com, global
 host-suffix, anon-v.lol, global
@@ -2258,6 +2274,7 @@ host-suffix, appl-e.com, global
 host-suffix, appl.com, global
 host-suffix, appl4e.com, global
 host-suffix, appla.com, global
+host-suffix, apple, global
 host-suffix, apple-cloudkit.com, global
 host-suffix, apple-darwin.com, global
 host-suffix, apple-darwin.net, global
@@ -2585,10 +2602,12 @@ host-suffix, appstore.co.id, global
 host-suffix, appstore.hk, global
 host-suffix, appstore.my, global
 host-suffix, appstore.ph, global
+host-suffix, apptracer.ru, global
 host-suffix, appule.com, global
 host-suffix, appye.com, global
 host-suffix, appyq.com, global
 host-suffix, apress.com, global
+host-suffix, aps.org, global
 host-suffix, aptoide.com, global
 host-suffix, apture.com, global
 host-suffix, apyle.com, global
@@ -2605,6 +2624,7 @@ host-suffix, arabysexy.com, global
 host-suffix, arabysexy.mobi, global
 host-suffix, aranzadi.es, global
 host-suffix, arcadewank.com, global
+host-suffix, arcane.com, global
 host-suffix, arcgis.com, global
 host-suffix, arcgisonline.com, global
 host-suffix, architectural-cadcam.com, global
@@ -2668,6 +2688,7 @@ host-suffix, artel.watch, global
 host-suffix, arteldoc.com, global
 host-suffix, arteldoc.tv, global
 host-suffix, artemislena.eu, global
+host-suffix, artificialanalysis.ai, global
 host-suffix, artixlinux.org, global
 host-suffix, artnudegalleries.com, global
 host-suffix, artoferotica.info, global
@@ -2690,6 +2711,7 @@ host-suffix, asagaku.com, global
 host-suffix, asahi.com, global
 host-suffix, asahicom.jp, global
 host-suffix, asakonet.co.jp, global
+host-suffix, ascelibrary.org, global
 host-suffix, asdfg.jp, global
 host-suffix, asebay.com, global
 host-suffix, asexdoll.com, global
@@ -2752,8 +2774,11 @@ host-suffix, asknudes.com, global
 host-suffix, askstudent.com, global
 host-suffix, askubuntu.com, global
 host-suffix, askynz.net, global
+host-suffix, asm.org, global
+host-suffix, asme.org, global
 host-suffix, asmhentai.com, global
 host-suffix, asminternational.org, global
+host-suffix, asmr.gay, global
 host-suffix, asmrbuluo.com, global
 host-suffix, asn-online.org, global
 host-suffix, asobostudio.com, global
@@ -2779,6 +2804,7 @@ host-suffix, assoass.com, global
 host-suffix, assoc-amazon.cn, global
 host-suffix, associates-amazon.com, global
 host-suffix, assylum.com, global
+host-suffix, astm.org, global
 host-suffix, asto.re, global
 host-suffix, astrill.com, global
 host-suffix, asus.com, global
@@ -3134,6 +3160,7 @@ host-suffix, avstar09.me, global
 host-suffix, avstar1.com, global
 host-suffix, avstar2.com, global
 host-suffix, avstar3.com, global
+host-suffix, avstar4.com, global
 host-suffix, avstar5.com, global
 host-suffix, avstar6.com, global
 host-suffix, avstar8.com, global
@@ -3150,11 +3177,13 @@ host-suffix, avyahoo.com, global
 host-suffix, awabank.co.jp, global
 host-suffix, awayoutgame.com, global
 host-suffix, aweencore.com, global
+host-suffix, awempire.com, global
 host-suffix, awesomeent.co.kr, global
 host-suffix, awesomeopensource.com, global
 host-suffix, awetv.com, global
 host-suffix, awflapp.top, global
 host-suffix, awjq.cc, global
+host-suffix, aws, global
 host-suffix, aws-iot-hackathon.com, global
 host-suffix, aws.com, global
 host-suffix, aws.dev, global
@@ -3204,6 +3233,7 @@ host-suffix, aziani.com, global
 host-suffix, azirevpn.com, global
 host-suffix, aznude.com, global
 host-suffix, azubu.tv, global
+host-suffix, azure, global
 host-suffix, azure-api.net, global
 host-suffix, azure-devices-int.net, global
 host-suffix, azure-devices.net, global
@@ -3336,6 +3366,7 @@ host-suffix, bandag.com, global
 host-suffix, bandcamp.com, global
 host-suffix, bandgirlz.com, global
 host-suffix, bandisoft.com, global
+host-suffix, bandletale.com, global
 host-suffix, bandpage.com, global
 host-suffix, bandwagonhost.com, global
 host-suffix, bang-dream.com, global
@@ -3423,6 +3454,7 @@ host-suffix, bazel.build, global
 host-suffix, bb-chat.tv, global
 host-suffix, bb33.net, global
 host-suffix, bbbaihu.vip, global
+host-suffix, bbc, global
 host-suffix, bbc-anal.com, global
 host-suffix, bbc-reporting-api.app, global
 host-suffix, bbc.co, global
@@ -3506,7 +3538,9 @@ host-suffix, beaconevents.com, global
 host-suffix, beanfun.com, global
 host-suffix, bearteach.com, global
 host-suffix, beascoremodel.com, global
+host-suffix, beastgames.com, global
 host-suffix, beastiegals.com, global
+host-suffix, beastphilanthropy.org, global
 host-suffix, beastysexlinks.com, global
 host-suffix, beastythumbs.com, global
 host-suffix, beatbd.com, global
@@ -3793,6 +3827,7 @@ host-suffix, beget.app, global
 host-suffix, beget.cloud, global
 host-suffix, beget.com, global
 host-suffix, beget.de, global
+host-suffix, beget.email, global
 host-suffix, beget.hosting, global
 host-suffix, beget.pro, global
 host-suffix, beget.ru, global
@@ -4047,6 +4082,7 @@ host-suffix, bili888.com, global
 host-suffix, bili999.com, global
 host-suffix, bilibili.tv, global
 host-suffix, bilinovel.com, global
+host-suffix, biliplus.com, global
 host-suffix, biliworld.com, global
 host-suffix, bill-safe.com, global
 host-suffix, billmelater.com, global
@@ -4089,6 +4125,7 @@ host-suffix, binance.us, global
 host-suffix, binance.vision, global
 host-suffix, binanceapi.com, global
 host-suffix, binancecnt.com, global
+host-suffix, binancefuture.com, global
 host-suffix, binanceru.net, global
 host-suffix, binancezh.be, global
 host-suffix, binancezh.biz, global
@@ -4097,12 +4134,15 @@ host-suffix, binancezh.co, global
 host-suffix, binancezh.com, global
 host-suffix, binancezh.info, global
 host-suffix, binancezh.ink, global
+host-suffix, binancezh.kim, global
+host-suffix, binancezh.link, global
 host-suffix, binancezh.live, global
 host-suffix, binancezh.mobi, global
 host-suffix, binancezh.net, global
 host-suffix, binancezh.pro, global
 host-suffix, binancezh.sh, global
 host-suffix, binancezh.top, global
+host-suffix, bing, global
 host-suffix, bing.com, global
 host-suffix, bing.net, global
 host-suffix, bing123.com, global
@@ -4113,6 +4153,7 @@ host-suffix, bingapistatistics.com, global
 host-suffix, bingoporno.com, global
 host-suffix, bingparachute.com, global
 host-suffix, bingsandbox.com, global
+host-suffix, bingstatic.com, global
 host-suffix, bingvisualsearch.com, global
 host-suffix, bingworld.com, global
 host-suffix, bingx.com, global
@@ -4229,7 +4270,6 @@ host-suffix, blip.tv, global
 host-suffix, blizzak-juken.jp, global
 host-suffix, blizzard.com, global
 host-suffix, blizzardgearstore.com, global
-host-suffix, blob.core.windows.net, global
 host-suffix, blockcast.it, global
 host-suffix, blockchain.com, global
 host-suffix, blockchair.com, global
@@ -4336,6 +4376,7 @@ host-suffix, blogtd.net, global
 host-suffix, blogtd.org, global
 host-suffix, blogterest.net, global
 host-suffix, bloodshed.net, global
+host-suffix, bloomberg, global
 host-suffix, bloomberg.cn, global
 host-suffix, bloomberg.co.jp, global
 host-suffix, bloomberg.co.kr, global
@@ -4409,7 +4450,10 @@ host-suffix, bmdru.com, global
 host-suffix, bmfinn.com, global
 host-suffix, bmi.ir, global
 host-suffix, bmia.org, global
+host-suffix, bmj.com, global
 host-suffix, bml.info, global
+host-suffix, bmonkeys.net, global
+host-suffix, bmw, global
 host-suffix, bmw-abudhabi.com, global
 host-suffix, bmw-adventskalender.com, global
 host-suffix, bmw-albania.com, global
@@ -4835,8 +4879,10 @@ host-suffix, boj.or.jp, global
 host-suffix, bokep.net, global
 host-suffix, bokepseks.org, global
 host-suffix, bokepvidz.com, global
+host-suffix, boldgrid.com, global
 host-suffix, bolehvpn.net, global
 host-suffix, bollywoodlife.com, global
+host-suffix, bolt.new, global
 host-suffix, boltdns.net, global
 host-suffix, bonbonme.com, global
 host-suffix, bonbonsex.com, global
@@ -4987,6 +5033,7 @@ host-suffix, bravoporn.com, global
 host-suffix, bravoteens.com, global
 host-suffix, bravotube.net, global
 host-suffix, bravotube.tv, global
+host-suffix, bravotv.com, global
 host-suffix, brawlstars.com, global
 host-suffix, brawlstarsgame.com, global
 host-suffix, braze.com, global
@@ -5020,6 +5067,7 @@ host-suffix, briarproject.org, global
 host-suffix, brid.tv, global
 host-suffix, bridge-studio.co.uk, global
 host-suffix, bridgebim.com, global
+host-suffix, bridgestone, global
 host-suffix, bridgestone-asiapacific.com, global
 host-suffix, bridgestone-bandag.com, global
 host-suffix, bridgestone-brand.com, global
@@ -5095,8 +5143,10 @@ host-suffix, bronto.com, global
 host-suffix, brookings.edu, global
 host-suffix, brotli.org, global
 host-suffix, brourou.com, global
+host-suffix, browser-intake-datadoghq.com, global
 host-suffix, browser.kagi.com, global
 host-suffix, browser.run, global
+host-suffix, browserleaks.com, global
 host-suffix, browserleaks.org, global
 host-suffix, brucewang.net, global
 host-suffix, brutalbdsmtube.com, global
@@ -5114,6 +5164,7 @@ host-suffix, bsky.chat, global
 host-suffix, bsky.network, global
 host-suffix, bsky.social, global
 host-suffix, bspb.ru, global
+host-suffix, bstatic.com, global
 host-suffix, bsw.co.jp, global
 host-suffix, bsw.jp, global
 host-suffix, bsxm1213.pro, global
@@ -5301,6 +5352,9 @@ host-suffix, bybit-global.com, global
 host-suffix, bybit.biz, global
 host-suffix, bybit.cloud, global
 host-suffix, bybit.com, global
+host-suffix, bybit.eu, global
+host-suffix, bybit.kz, global
+host-suffix, bybit.org, global
 host-suffix, bybitglobal.com, global
 host-suffix, bycbe.com, global
 host-suffix, bycsi.com, global
@@ -5316,6 +5370,7 @@ host-suffix, byrut.org, global
 host-suffix, byspotify.com, global
 host-suffix, bystrobank.ru, global
 host-suffix, bystys.tech, global
+host-suffix, bytedapm.com, global
 host-suffix, byteoversea.com, global
 host-suffix, bytick.com, global
 host-suffix, bzazi.com, global
@@ -5343,6 +5398,7 @@ host-suffix, cabletvdirectv.com, global
 host-suffix, cachefly.com, global
 host-suffix, cachefly.net, global
 host-suffix, cachinese.com, global
+host-suffix, cachix.org, global
 host-suffix, cacnw.com, global
 host-suffix, cactusvpn.com, global
 host-suffix, cad-mep.com, global
@@ -5382,6 +5438,7 @@ host-suffix, calgon.nl, global
 host-suffix, calgon.pt, global
 host-suffix, calgon.ru, global
 host-suffix, calgon.tv, global
+host-suffix, calgoncarbon-china.com, global
 host-suffix, calgoncarbon.com, global
 host-suffix, calgonit.com, global
 host-suffix, calibre-ebook.com, global
@@ -5405,6 +5462,7 @@ host-suffix, cam69.com, global
 host-suffix, cambaddies.com, global
 host-suffix, cambb.xxx, global
 host-suffix, cambiaip.org, global
+host-suffix, cambridge.org, global
 host-suffix, cambridgedigital.net, global
 host-suffix, cambridgemaths.org, global
 host-suffix, cambridgeschoolshakespeare.com, global
@@ -5459,6 +5517,7 @@ host-suffix, candycumcity.com, global
 host-suffix, candypleasure.com, global
 host-suffix, cangku.moe, global
 host-suffix, canny.io, global
+host-suffix, canon, global
 host-suffix, canon-cee.com, global
 host-suffix, canon-cmos-sensors.com, global
 host-suffix, canon-cna.com, global
@@ -5582,6 +5641,7 @@ host-suffix, cartoonscity.com, global
 host-suffix, cartoonsexfantazy.com, global
 host-suffix, cartoontube.com, global
 host-suffix, cartoonville.net, global
+host-suffix, cas.org, global
 host-suffix, casadeltibetbcn.org, global
 host-suffix, casatibet.org.mx, global
 host-suffix, cash.app, global
@@ -5705,6 +5765,7 @@ host-suffix, cdig.info, global
 host-suffix, cdjp.org, global
 host-suffix, cdkworkshop.com, global
 host-suffix, cdmatech.com, global
+host-suffix, cdn-apple.com, global
 host-suffix, cdn-cookieyes.com, global
 host-suffix, cdn-telegram.org, global
 host-suffix, cdn-terapeak.com, global
@@ -5788,6 +5849,7 @@ host-suffix, cepacol.com, global
 host-suffix, ceramics-cadcam.com, global
 host-suffix, cerdas.com, global
 host-suffix, cerebras.ai, global
+host-suffix, cern, global
 host-suffix, cern.ch, global
 host-suffix, cert-gib.com, global
 host-suffix, cert-gib.ru, global
@@ -6132,6 +6194,7 @@ host-suffix, cipfg.org, global
 host-suffix, circle19.org, global
 host-suffix, circlethebayfortibet.org, global
 host-suffix, cirosantilli.com, global
+host-suffix, cisco, global
 host-suffix, cisco-returns.com, global
 host-suffix, cisco-warrantyfinder.com, global
 host-suffix, cisco.com, global
@@ -6213,12 +6276,15 @@ host-suffix, clamwin.com, global
 host-suffix, clannad-movie.jp, global
 host-suffix, claravenger.com, global
 host-suffix, clarionproject.org, global
+host-suffix, clarity.ms, global
+host-suffix, clarivate.com, global
 host-suffix, clash.com, global
 host-suffix, clashmi.app, global
 host-suffix, clashmini.com, global
 host-suffix, clashofclans.com, global
 host-suffix, clashparty.org, global
 host-suffix, clashroyale.com, global
+host-suffix, clashroyaleapp.com, global
 host-suffix, clashverge.dev, global
 host-suffix, clashyun.com, global
 host-suffix, clasporno.org, global
@@ -6259,6 +6325,7 @@ host-suffix, clickedu.co.uk, global
 host-suffix, clickserve.cc-dt.com, global
 host-suffix, clien.net, global
 host-suffix, climate-server.com, global
+host-suffix, cline.bot, global
 host-suffix, clinica-tibet.ru, global
 host-suffix, clinical-videos.com, global
 host-suffix, clinicalkey.com, global
@@ -6345,6 +6412,7 @@ host-suffix, cloudn.me, global
 host-suffix, cloudproxy.app, global
 host-suffix, cloudrobotics.com, global
 host-suffix, cloudvolumes.com, global
+host-suffix, cloudwp.dev, global
 host-suffix, cloudyzgirl.com, global
 host-suffix, cloupia.com, global
 host-suffix, cloupia.net, global
@@ -6381,21 +6449,37 @@ host-suffix, cn6.eu, global
 host-suffix, cna.com.tw, global
 host-suffix, cnabc.com, global
 host-suffix, cnbc.com, global
+host-suffix, cnbccouncils.com, global
+host-suffix, cnbcfm.com, global
+host-suffix, cnbeta.com, global
 host-suffix, cnbeta.com.tw, global
+host-suffix, cnbetacdn.com, global
 host-suffix, cncrivals.com, global
 host-suffix, cnd.org, global
+host-suffix, cnet.co.kr, global
 host-suffix, cnet.com, global
+host-suffix, cnet.de, global
+host-suffix, cnetfrance.fr, global
 host-suffix, cnews.com.tw, global
 host-suffix, cnineu.com, global
+host-suffix, cnivogue.com.au, global
+host-suffix, cnix-gov-cn.com, global
 host-suffix, cnn.com, global
 host-suffix, cnn.io, global
 host-suffix, cnn.it, global
+host-suffix, cnnamador.com, global
 host-suffix, cnnarabic.com, global
+host-suffix, cnnikebrand.com, global
 host-suffix, cnnlabs.com, global
 host-suffix, cnnmoney.ch, global
+host-suffix, cnnmoney.com, global
+host-suffix, cnnmoneystream.com, global
+host-suffix, cnnpolitics.com, global
+host-suffix, cnpmjs.org, global
 host-suffix, cnpolitics.org, global
 host-suffix, cnproxy.com, global
 host-suffix, cnyes.com, global
+host-suffix, cnzjp.xyz, global
 host-suffix, co.tv, global
 host-suffix, coalmetbank.ru, global
 host-suffix, coat.co.jp, global
@@ -6514,6 +6598,7 @@ host-suffix, comixzilla.com, global
 host-suffix, comm-verse.com, global
 host-suffix, commandandconquer.com, global
 host-suffix, commandarms.com, global
+host-suffix, commandcode.ai, global
 host-suffix, comments.app, global
 host-suffix, commentshk.com, global
 host-suffix, commerceos.com, global
@@ -6532,6 +6617,7 @@ host-suffix, comparitech.com, global
 host-suffix, compass-system.com, global
 host-suffix, compass-systems.com, global
 host-suffix, compass.is, global
+host-suffix, competetft.com, global
 host-suffix, compileheart.com, global
 host-suffix, componentkit.org, global
 host-suffix, compose-spec.io, global
@@ -6570,9 +6656,9 @@ host-suffix, contactmagazine.net, global
 host-suffix, contactossexoecuador.com, global
 host-suffix, containersonaws.com, global
 host-suffix, contechacademy.com, global
-host-suffix, content.office.net, global
 host-suffix, contentful.com, global
 host-suffix, contest.com, global
+host-suffix, context7.com, global
 host-suffix, convio.net, global
 host-suffix, conviva.com, global
 host-suffix, convrgencegame.com, global
@@ -6801,6 +6887,7 @@ host-suffix, ctowc.org, global
 host-suffix, cts.com.tw, global
 host-suffix, ctv.com.tw, global
 host-suffix, ctwant.com, global
+host-suffix, ctyun.online, global
 host-suffix, cu.ru, global
 host-suffix, cubeatic.com, global
 host-suffix, cubicmotion.com, global
@@ -6884,7 +6971,9 @@ host-suffix, cutt.ly, global
 host-suffix, cve.org, global
 host-suffix, cw.com.tw, global
 host-suffix, cwcams.com, global
+host-suffix, cxacg.com, global
 host-suffix, cxense.com, global
+host-suffix, cxhub.ru, global
 host-suffix, cy22.tv, global
 host-suffix, cyber-bay.info, global
 host-suffix, cyber-bay.org, global
@@ -6899,6 +6988,7 @@ host-suffix, cybertrust.ne.jp, global
 host-suffix, cyberx.com, global
 host-suffix, cyclingnews.com, global
 host-suffix, cygames.co.jp, global
+host-suffix, cygames.com, global
 host-suffix, cygames.jp, global
 host-suffix, cygwin.com, global
 host-suffix, cylink.pro, global
@@ -6945,6 +7035,7 @@ host-suffix, daddyslilangel.com, global
 host-suffix, dadi360.com, global
 host-suffix, dafabet.com, global
 host-suffix, dafagood.com, global
+host-suffix, dafahao.com, global
 host-suffix, dafanhao-app.com, global
 host-suffix, dafoh.org, global
 host-suffix, daft.sex, global
@@ -6998,6 +7089,7 @@ host-suffix, damduc.org, global
 host-suffix, damnhotz.com, global
 host-suffix, damplips.com, global
 host-suffix, dandalinvoa.com, global
+host-suffix, dandanplay.com, global
 host-suffix, dandanplay.net, global
 host-suffix, dandanzan.cc, global
 host-suffix, dandanzan.com, global
@@ -7129,6 +7221,7 @@ host-suffix, dealtree.org, global
 host-suffix, deasians.com, global
 host-suffix, debank.com, global
 host-suffix, debian.org, global
+host-suffix, debot.ai, global
 host-suffix, debug.com, global
 host-suffix, debugproject.com, global
 host-suffix, decentr.net, global
@@ -7181,6 +7274,7 @@ host-suffix, delets.online, global
 host-suffix, delicious.com, global
 host-suffix, delicious.com.au, global
 host-suffix, delivery-club.ru, global
+host-suffix, dell, global
 host-suffix, dell.ac, global
 host-suffix, dell.am, global
 host-suffix, dell.at, global
@@ -7335,6 +7429,7 @@ host-suffix, delltechcenter.com, global
 host-suffix, delltechnologies.com, global
 host-suffix, delltechnologiescapital.com, global
 host-suffix, delltechnologiesworld.com, global
+host-suffix, delta-dubbing.online, global
 host-suffix, deltacredit.ru, global
 host-suffix, deluxe.com.hk, global
 host-suffix, delvenetworks.com, global
@@ -7682,7 +7777,6 @@ host-suffix, disney.in, global
 host-suffix, disney.io, global
 host-suffix, disney.it, global
 host-suffix, disney.my, global
-host-suffix, disney.my.sentry.io, global
 host-suffix, disney.nl, global
 host-suffix, disney.no, global
 host-suffix, disney.ph, global
@@ -7732,7 +7826,6 @@ host-suffix, disneynow.com, global
 host-suffix, disneypeoplesurveys.com, global
 host-suffix, disneyplus.bn5x.net, global
 host-suffix, disneyplus.com, global
-host-suffix, disneyplus.com.ssl.sc.omtrdc.net, global
 host-suffix, disneyprivacycenter.com, global
 host-suffix, disneyredirects.com, global
 host-suffix, disneysrivieraresort.com, global
@@ -7797,7 +7890,6 @@ host-suffix, dlyoutube.com, global
 host-suffix, dm-event.net, global
 host-suffix, dm530.net, global
 host-suffix, dma.mil, global
-host-suffix, dmc.nico, global
 host-suffix, dmcdn.net, global
 host-suffix, dmed.technology, global
 host-suffix, dmgmediaprivacy.co.uk, global
@@ -8352,7 +8444,6 @@ host-suffix, e53w.com, global
 host-suffix, e621.net, global
 host-suffix, ea-anz-press.com, global
 host-suffix, ea.com, global
-host-suffix, ea.tt.omtrdc.net, global
 host-suffix, eaaccess.com, global
 host-suffix, eablackbox.com, global
 host-suffix, eac-cdn.com, global
@@ -8601,6 +8692,7 @@ host-suffix, ebookee.com, global
 host-suffix, ebookforipad.com, global
 host-suffix, ebookservice.tw, global
 host-suffix, ebsco.com, global
+host-suffix, ebscohost.com, global
 host-suffix, ebtcbank.com, global
 host-suffix, ebuyer.com, global
 host-suffix, ebuyheadphones.com, global
@@ -8635,6 +8727,7 @@ host-suffix, edbi.ir, global
 host-suffix, edcity.hk, global
 host-suffix, edditstatic.com, global
 host-suffix, edengay.net, global
+host-suffix, edge.steam-dns.top.comcast.net, global
 host-suffix, edgecastcdn.net, global
 host-suffix, edgedatg.com, global
 host-suffix, edgefonts.net, global
@@ -8683,6 +8776,7 @@ host-suffix, ehv.cc, global
 host-suffix, ehwiki.org, global
 host-suffix, eic-av.com, global
 host-suffix, eighteen-store18x.jp, global
+host-suffix, eilieili.cc, global
 host-suffix, einstein.com, global
 host-suffix, eireinikotaerukai.com, global
 host-suffix, eisbb.com, global
@@ -8717,6 +8811,7 @@ host-suffix, elephanttube.com, global
 host-suffix, elephanttubenew.com, global
 host-suffix, elevenlabs.com, global
 host-suffix, elevenlabs.io, global
+host-suffix, elevenlabsusercontent.com, global
 host-suffix, elgaronline.com, global
 host-suffix, elgoog.im, global
 host-suffix, elifesciences.org, global
@@ -8766,6 +8861,8 @@ host-suffix, embs.org, global
 host-suffix, emby.men, global
 host-suffix, emc.com, global
 host-suffix, emcs.org, global
+host-suffix, emea-competitiveops.com, global
+host-suffix, emerald.com, global
 host-suffix, emergingsolutions.com, global
 host-suffix, emilylau.org.hk, global
 host-suffix, emojipedia.org, global
@@ -8838,6 +8935,7 @@ host-suffix, enfamil.pt, global
 host-suffix, enfasmart.com, global
 host-suffix, engadget.com, global
 host-suffix, engagedaily.org, global
+host-suffix, engineeringvillage.com, global
 host-suffix, englishforeveryone.org, global
 host-suffix, englishfromengland.co.uk, global
 host-suffix, englishpen.org, global
@@ -9064,10 +9162,8 @@ host-suffix, espadoldettol.com.ar, global
 host-suffix, esperanzagomez.org, global
 host-suffix, espn.co.uk, global
 host-suffix, espn.com, global
-host-suffix, espn.hb.omtrdc.net, global
 host-suffix, espn.net, global
 host-suffix, espncdn.com, global
-host-suffix, espndotcom.tt.omtrdc.net, global
 host-suffix, espnqa.com, global
 host-suffix, esports.gg, global
 host-suffix, esposasymaridos.com, global
@@ -9629,6 +9725,7 @@ host-suffix, fantom.foundation, global
 host-suffix, fantom.network, global
 host-suffix, fantv.hk, global
 host-suffix, fanyue.info, global
+host-suffix, fanza.jp, global
 host-suffix, fap-xxx.com, global
 host-suffix, fap18.net, global
 host-suffix, fap666.com, global
@@ -9690,10 +9787,12 @@ host-suffix, fastindianporn.com, global
 host-suffix, fastlane.ci, global
 host-suffix, fastlane.tools, global
 host-suffix, fastly-edge.com, global
+host-suffix, fastly-insights.com, global
 host-suffix, fastly-terrarium.com, global
 host-suffix, fastly.com, global
 host-suffix, fastly.io, global
 host-suffix, fastly.net, global
+host-suffix, fastlydns.net, global
 host-suffix, fastlylabs.com, global
 host-suffix, fastlylb.net, global
 host-suffix, fastmail.com, global
@@ -9766,6 +9865,7 @@ host-suffix, fc2ppv.tv, global
 host-suffix, fc2web.com, global
 host-suffix, fcacebook.com, global
 host-suffix, fcaebook.com, global
+host-suffix, fce.gg, global
 host-suffix, fcebook.com, global
 host-suffix, fcebookk.com, global
 host-suffix, fcfacebook.com, global
@@ -9783,6 +9883,7 @@ host-suffix, feacbook.com, global
 host-suffix, feacbooke.com, global
 host-suffix, feacebook.com, global
 host-suffix, feanonlinear.com, global
+host-suffix, feastables.com, global
 host-suffix, featurecam.com, global
 host-suffix, fecbbok.com, global
 host-suffix, fecbooc.com, global
@@ -9842,7 +9943,9 @@ host-suffix, fevernet.com, global
 host-suffix, ff-02.com, global
 host-suffix, ff.im, global
 host-suffix, ffacebook.com, global
+host-suffix, ffbbbdc6d3c353211fe2ba39c9f744cd.com, global
 host-suffix, ffddff.com, global
+host-suffix, ffe390afd658c19dcbf707e0597b846d.de, global
 host-suffix, fffdm.com, global
 host-suffix, fffff.at, global
 host-suffix, fffucked.com, global
@@ -9858,6 +9961,7 @@ host-suffix, fgirl.ch, global
 host-suffix, fgmtv.net, global
 host-suffix, fgmtv.org, global
 host-suffix, fhreports.net, global
+host-suffix, fi11.com, global
 host-suffix, fi11av1.com, global
 host-suffix, fi11tv1.com, global
 host-suffix, fiat24.com, global
@@ -10067,6 +10171,7 @@ host-suffix, flgg.us, global
 host-suffix, flgjustice.org, global
 host-suffix, fli8.xyz, global
 host-suffix, flic.kr, global
+host-suffix, flickr, global
 host-suffix, flickr.com, global
 host-suffix, flickr.net, global
 host-suffix, flickrhivemind.net, global
@@ -10143,6 +10248,7 @@ host-suffix, fnlondon.com, global
 host-suffix, fnmt.es, global
 host-suffix, foampositeshoes.com, global
 host-suffix, fochk.org, global
+host-suffix, focusfeatures.com, global
 host-suffix, focustaiwan.tw, global
 host-suffix, focusvpn.com, global
 host-suffix, fofg-europe.net, global
@@ -10165,6 +10271,7 @@ host-suffix, foofle.com, global
 host-suffix, foolsmountain.com, global
 host-suffix, fooooo.com, global
 host-suffix, footprintdns.com, global
+host-suffix, footseen.com, global
 host-suffix, footstockings.com, global
 host-suffix, footwear-cadcam.com, global
 host-suffix, footwiball.com, global
@@ -10216,6 +10323,8 @@ host-suffix, foundationdns.org, global
 host-suffix, fountmedia.io, global
 host-suffix, fourthinternational.org, global
 host-suffix, fourthns.systems, global
+host-suffix, fout.jp, global
+host-suffix, fox, global
 host-suffix, fox-corporation.com, global
 host-suffix, fox-news.com, global
 host-suffix, fox.com, global
@@ -10879,6 +10988,7 @@ host-suffix, gamma.app, global
 host-suffix, gamme.com.tw, global
 host-suffix, gamousa.com, global
 host-suffix, gandhara.ru, global
+host-suffix, gandi.net, global
 host-suffix, ganges.com, global
 host-suffix, ganjing.com, global
 host-suffix, ganjing.world, global
@@ -11071,6 +11181,7 @@ host-suffix, genotek.health, global
 host-suffix, genotek.ru, global
 host-suffix, genshin-porn.com, global
 host-suffix, genshinh.com, global
+host-suffix, genshinimpact.com, global
 host-suffix, gentoo.org, global
 host-suffix, genymotion.com, global
 host-suffix, geobasket.ru, global
@@ -11299,6 +11410,7 @@ host-suffix, githubapp.com, global
 host-suffix, githubassets.com, global
 host-suffix, githubcopilot.com, global
 host-suffix, githubhackathon.com, global
+host-suffix, githubhelp.com, global
 host-suffix, githubmemory.com, global
 host-suffix, githubnext.com, global
 host-suffix, githubpreview.dev, global
@@ -11390,6 +11502,7 @@ host-suffix, gmiddle.com, global
 host-suffix, gmiddle.net, global
 host-suffix, gmll.org, global
 host-suffix, gmnetworks.net, global
+host-suffix, gmo, global
 host-suffix, gmo-aozora.com, global
 host-suffix, gmo-app.jp, global
 host-suffix, gmo-c.jp, global
@@ -11420,6 +11533,7 @@ host-suffix, gmodules.com, global
 host-suffix, gmoney.org, global
 host-suffix, gmopg.jp, global
 host-suffix, gmosign.com, global
+host-suffix, gmossp-sp.jp, global
 host-suffix, gmossp.jp, global
 host-suffix, gmp4.com, global
 host-suffix, gmx.net, global
@@ -11442,7 +11556,6 @@ host-suffix, go-to-zlibrary.se, global
 host-suffix, go.com, global
 host-suffix, go.dev, global
 host-suffix, go.jp, global
-host-suffix, go.sony.com, global
 host-suffix, go141.com, global
 host-suffix, go2av.com, global
 host-suffix, go5.dev, global
@@ -11456,6 +11569,7 @@ host-suffix, goblox.com, global
 host-suffix, gobuildx.net, global
 host-suffix, gobuyonlinestore.net, global
 host-suffix, gockhuatviet.com, global
+host-suffix, godaddy, global
 host-suffix, godaddy.com, global
 host-suffix, godaddy.net, global
 host-suffix, godbolt.org, global
@@ -11861,6 +11975,8 @@ host-suffix, gopivotal.com, global
 host-suffix, gopivotal.net, global
 host-suffix, goporngate.com, global
 host-suffix, goproxing.net, global
+host-suffix, goq.co.jp, global
+host-suffix, goqsystem.com, global
 host-suffix, goragay.com, global
 host-suffix, gordonmoore.com, global
 host-suffix, goreforum.com, global
@@ -11917,6 +12033,8 @@ host-suffix, grabhentai.com, global
 host-suffix, grabpussy.com, global
 host-suffix, gradconnection.com, global
 host-suffix, gradeuptube.com, global
+host-suffix, grafana.com, global
+host-suffix, grafana.net, global
 host-suffix, grafolio.com, global
 host-suffix, graias.com, global
 host-suffix, graiasmovies.com, global
@@ -11986,6 +12104,7 @@ host-suffix, greginhollywood.com, global
 host-suffix, gridaware.app, global
 host-suffix, grindr.com, global
 host-suffix, grok.com, global
+host-suffix, grokbot.com, global
 host-suffix, grokipedia.com, global
 host-suffix, grooby.com, global
 host-suffix, groq.com, global
@@ -12033,6 +12152,7 @@ host-suffix, guambmw.com, global
 host-suffix, guancha.org, global
 host-suffix, guaneryu.com, global
 host-suffix, guangming.com.my, global
+host-suffix, guangming.org, global
 host-suffix, guangnianvpn.com, global
 host-suffix, guaranitermal.com, global
 host-suffix, guardarian.com, global
@@ -12040,6 +12160,7 @@ host-suffix, guardianapis.com, global
 host-suffix, guardianapps.co.uk, global
 host-suffix, guardianproject.info, global
 host-suffix, guardster.com, global
+host-suffix, gucci, global
 host-suffix, gucci.com, global
 host-suffix, guccimuseo.com, global
 host-suffix, guccitimeless.com, global
@@ -12232,10 +12353,12 @@ host-suffix, hayabusa.io, global
 host-suffix, hayabusa.media, global
 host-suffix, hayday.com, global
 host-suffix, haydaygame.com, global
+host-suffix, hayu.com, global
 host-suffix, hayya.ae, global
 host-suffix, hbabit.com, global
 host-suffix, hbfile.net, global
 host-suffix, hbg.com, global
+host-suffix, hbo, global
 host-suffix, hbo-europe.com, global
 host-suffix, hbo.ba, global
 host-suffix, hbo.bg, global
@@ -12582,6 +12705,7 @@ host-suffix, hexatronik.com, global
 host-suffix, hexdocs.pm, global
 host-suffix, hexieshe.com, global
 host-suffix, hexieshe.xyz, global
+host-suffix, hextechmayhem.com, global
 host-suffix, hexupload.net, global
 host-suffix, hexxeh.net, global
 host-suffix, hey.boo, global
@@ -12757,6 +12881,7 @@ host-suffix, hkporn.net, global
 host-suffix, hkptu.org, global
 host-suffix, hkreadingcity.net, global
 host-suffix, hkreporter.com, global
+host-suffix, hkt, global
 host-suffix, hkt-enterprise.com, global
 host-suffix, hkt-eye.com, global
 host-suffix, hkt.com, global
@@ -12856,6 +12981,8 @@ host-suffix, hongkongpost.gov.hk, global
 host-suffix, hongmaodan100.com, global
 host-suffix, hongmeimei.com, global
 host-suffix, hongzhi.li, global
+host-suffix, honkaiimpact3.com, global
+host-suffix, honkaistarrail.com, global
 host-suffix, honnaka.jp, global
 host-suffix, honven.xyz, global
 host-suffix, hoodamateurs.com, global
@@ -12936,7 +13063,9 @@ host-suffix, hotindianxxxsex.com, global
 host-suffix, hotjav.tv, global
 host-suffix, hotladsworld.com, global
 host-suffix, hotladyhere.com, global
+host-suffix, hotmail, global
 host-suffix, hotmail.co, global
+host-suffix, hotmail.com, global
 host-suffix, hotmail.eu, global
 host-suffix, hotmail.net, global
 host-suffix, hotmail.org, global
@@ -12979,6 +13108,7 @@ host-suffix, howtogetmo.co.uk, global
 host-suffix, howtohackfacebook-account.com, global
 host-suffix, hoxx.com, global
 host-suffix, hoy.tv, global
+host-suffix, hoyo.link, global
 host-suffix, hoyolab.com, global
 host-suffix, hoyoverse.com, global
 host-suffix, hp-imagine.com, global
@@ -12989,6 +13119,7 @@ host-suffix, hp-mns.com, global
 host-suffix, hp-printing.com, global
 host-suffix, hp-webplatform.com, global
 host-suffix, hp-ww.com, global
+host-suffix, hp.com, global
 host-suffix, hp.company, global
 host-suffix, hp.io, global
 host-suffix, hp3d.com, global
@@ -13011,6 +13142,7 @@ host-suffix, hpcmw.net, global
 host-suffix, hpcodewarsbcn.com, global
 host-suffix, hpcomputers.com, global
 host-suffix, hpcomputerservices.com, global
+host-suffix, hpconnected.com, global
 host-suffix, hpconnected.net, global
 host-suffix, hpconnected.org, global
 host-suffix, hpconnected.us, global
@@ -13088,6 +13220,7 @@ host-suffix, hpsoftware.com, global
 host-suffix, hpspeaker.com, global
 host-suffix, hpsprocket.com, global
 host-suffix, hpsso.com, global
+host-suffix, hpstore-china.com, global
 host-suffix, hpstore-emea.com, global
 host-suffix, hpstore.com, global
 host-suffix, hpstorethailand.com, global
@@ -13132,6 +13265,7 @@ host-suffix, hrtsea.com, global
 host-suffix, hrw.org, global
 host-suffix, hrweb.org, global
 host-suffix, hsappstatic.net, global
+host-suffix, hsbc, global
 host-suffix, hsbc-alternatives.de, global
 host-suffix, hsbc-transactionservices.de, global
 host-suffix, hsbc-zertifikate.de, global
@@ -13179,6 +13313,7 @@ host-suffix, hsex.icu, global
 host-suffix, hsex.men, global
 host-suffix, hsex.tv, global
 host-suffix, hsfacebook.com, global
+host-suffix, hshsxkj.com, global
 host-suffix, hsjp.net, global
 host-suffix, hsm-works.com, global
 host-suffix, hsm-xpress.com, global
@@ -13227,6 +13362,7 @@ host-suffix, huarun.win, global
 host-suffix, huashangnews.com, global
 host-suffix, huashundg.com, global
 host-suffix, huasing.org, global
+host-suffix, huati.cc, global
 host-suffix, huaxia-news.com, global
 host-suffix, huaxiabao.org, global
 host-suffix, huaxin-lls.xyz, global
@@ -13270,9 +13406,7 @@ host-suffix, hulkshare.com, global
 host-suffix, huloo.cc, global
 host-suffix, huloo.tv, global
 host-suffix, hulu.com, global
-host-suffix, hulu.hb.omtrdc.net, global
 host-suffix, hulu.jp, global
-host-suffix, hulu.sc.omtrdc.net, global
 host-suffix, hulu.tv, global
 host-suffix, hulu.us, global
 host-suffix, huluaction.com, global
@@ -13375,6 +13509,7 @@ host-suffix, i-book.net, global
 host-suffix, i-cable.com, global
 host-suffix, i-cablecomm.com, global
 host-suffix, i-meihua.com, global
+host-suffix, i-mobile.co.jp, global
 host-suffix, i-o-u.info, global
 host-suffix, i-part.com.tw, global
 host-suffix, i-scmp.com, global
@@ -13420,6 +13555,7 @@ host-suffix, ibkrguides.com, global
 host-suffix, iblist.com, global
 host-suffix, ibllc.com, global
 host-suffix, iblogserv-f.net, global
+host-suffix, ibm, global
 host-suffix, ibm.com, global
 host-suffix, ibm.eu, global
 host-suffix, ibm.net, global
@@ -13439,6 +13575,7 @@ host-suffix, ibytedtos.com, global
 host-suffix, ibyteimg.com, global
 host-suffix, icams.com, global
 host-suffix, icashpassport.com.mx, global
+host-suffix, icbcmoscow.ru, global
 host-suffix, iccf.com, global
 host-suffix, icdf.org.tw, global
 host-suffix, icedrive.net, global
@@ -13447,6 +13584,7 @@ host-suffix, icegaytube.tv, global
 host-suffix, iceporn.com, global
 host-suffix, iceporncasting.com, global
 host-suffix, icerocket.com, global
+host-suffix, icevirtuallibrary.com, global
 host-suffix, icfcdn.com, global
 host-suffix, ichat.co.in, global
 host-suffix, ichigocandy.com, global
@@ -13599,6 +13737,7 @@ host-suffix, ieee-tems.org, global
 host-suffix, ieee-uffc.org, global
 host-suffix, ieee-vics.org, global
 host-suffix, ieee.ca, global
+host-suffix, ieee.org, global
 host-suffix, ieee.tv, global
 host-suffix, ieeeaps.org, global
 host-suffix, ieeecsc.org, global
@@ -13650,6 +13789,7 @@ host-suffix, igetnaughty.com, global
 host-suffix, igfw.net, global
 host-suffix, igfw.tech, global
 host-suffix, igi-global.com, global
+host-suffix, igkbroker.com, global
 host-suffix, igmg.de, global
 host-suffix, ign.com, global
 host-suffix, ign.jp, global
@@ -13780,6 +13920,7 @@ host-suffix, ilife.wang, global
 host-suffix, illawarramercury.com.au, global
 host-suffix, illgames.jp, global
 host-suffix, illianacomputerrecycling.com, global
+host-suffix, illumination.com, global
 host-suffix, illusion.co.jp, global
 host-suffix, illusion.jp, global
 host-suffix, illusion111.com, global
@@ -13843,6 +13984,7 @@ host-suffix, imagineecommerce.com, global
 host-suffix, imago-images.com, global
 host-suffix, imaypb.com, global
 host-suffix, imb.org, global
+host-suffix, imdb, global
 host-suffix, imdb.com, global
 host-suffix, imdb.to, global
 host-suffix, imessage.tv, global
@@ -13874,6 +14016,7 @@ host-suffix, imore.com, global
 host-suffix, imovie.eu, global
 host-suffix, imoviegallery.com, global
 host-suffix, imoviestage.com, global
+host-suffix, impact-ad.jp, global
 host-suffix, impact.org.au, global
 host-suffix, impactdesignhub.com, global
 host-suffix, impalastudios.com, global
@@ -13952,6 +14095,7 @@ host-suffix, infocert.digital, global
 host-suffix, infocert.it, global
 host-suffix, infoglobo.com.br, global
 host-suffix, infolinker.com.tw, global
+host-suffix, infoq.com, global
 host-suffix, infoq.jp, global
 host-suffix, informer.com, global
 host-suffix, informs.org, global
@@ -13995,6 +14139,7 @@ host-suffix, insder.co, global
 host-suffix, insecam.org, global
 host-suffix, inshot.cc, global
 host-suffix, inshot.com, global
+host-suffix, inshotapp.com, global
 host-suffix, inside-games.jp, global
 host-suffix, inside.com.tw, global
 host-suffix, insidefilms.com, global
@@ -14067,6 +14212,7 @@ host-suffix, institut-tibetain.org, global
 host-suffix, instituteofwar.org, global
 host-suffix, instructables.com, global
 host-suffix, insuyo.xyz, global
+host-suffix, int-azure-api.net, global
 host-suffix, intagram.com, global
 host-suffix, intagrm.com, global
 host-suffix, intc.com, global
@@ -14296,6 +14442,7 @@ host-suffix, inthenameofconfuciusmovie.com, global
 host-suffix, intimateinvasions.com, global
 host-suffix, intporn.com, global
 host-suffix, intramuscularinjection.info, global
+host-suffix, intuit, global
 host-suffix, intuit-gopayment.com, global
 host-suffix, intuit.ca, global
 host-suffix, intuit.co.uk, global
@@ -14328,6 +14475,7 @@ host-suffix, ioffergift.com, global
 host-suffix, ioinformatics.org, global
 host-suffix, iole.tv, global
 host-suffix, iooog.sbs, global
+host-suffix, iop.org, global
 host-suffix, ios-icloud.com, global
 host-suffix, iosinthecar.com, global
 host-suffix, iotinactionevents.com, global
@@ -14580,6 +14728,8 @@ host-suffix, itgonglun.com, global
 host-suffix, ithaisex.com, global
 host-suffix, ithome.com.tw, global
 host-suffix, itiger.com, global
+host-suffix, itigergrowth.com, global
+host-suffix, itigergrowtha.com, global
 host-suffix, itigerup.com, global
 host-suffix, itirex.ru, global
 host-suffix, itisatrap.org, global
@@ -14636,6 +14786,7 @@ host-suffix, iutunes.com, global
 host-suffix, ivacy.com, global
 host-suffix, iverycd.com, global
 host-suffix, ivi.ru, global
+host-suffix, ivi.tv, global
 host-suffix, ivicdn.tv, global
 host-suffix, ivintageporn.com, global
 host-suffix, ivonblog.com, global
@@ -14683,6 +14834,7 @@ host-suffix, jade-net-home.com, global
 host-suffix, jadult.net, global
 host-suffix, jafgrown.com, global
 host-suffix, jamaat.org, global
+host-suffix, jamanetwork.com, global
 host-suffix, jambotube.com, global
 host-suffix, jamestown.org, global
 host-suffix, jamyangnorbu.com, global
@@ -14747,6 +14899,8 @@ host-suffix, jav777.cc, global
 host-suffix, jav789.com, global
 host-suffix, jav889.xyz, global
 host-suffix, jav9999.com, global
+host-suffix, java, global
+host-suffix, java.com, global
 host-suffix, java.net, global
 host-suffix, javakiba.org, global
 host-suffix, javbabe.net, global
@@ -14795,6 +14949,7 @@ host-suffix, javhard.net, global
 host-suffix, javhard.org, global
 host-suffix, javhaven.com, global
 host-suffix, javhay.net, global
+host-suffix, javhd.com, global
 host-suffix, javhd.icu, global
 host-suffix, javhd.pro, global
 host-suffix, javhd.today, global
@@ -14946,6 +15101,7 @@ host-suffix, jfrog.org, global
 host-suffix, jgg18.xyz, global
 host-suffix, jgoodies.com, global
 host-suffix, jhelab.org, global
+host-suffix, jhxl.org, global
 host-suffix, jhzyw.xyz, global
 host-suffix, jiangweiping.com, global
 host-suffix, jiaochuanba25.buzz, global
@@ -15146,6 +15302,7 @@ host-suffix, jsdelivr.com, global
 host-suffix, jsdelivr.net, global
 host-suffix, jshell.net, global
 host-suffix, jshint.com, global
+host-suffix, jstor.org, global
 host-suffix, jstv51.com, global
 host-suffix, jstv52.com, global
 host-suffix, jstv53.com, global
@@ -15221,6 +15378,7 @@ host-suffix, jword.jp, global
 host-suffix, jwpcdn.com, global
 host-suffix, jwplatform.com, global
 host-suffix, jwplayer.com, global
+host-suffix, jwpltx.com, global
 host-suffix, jwpsrv.com, global
 host-suffix, jwt.ms, global
 host-suffix, jyxf.net, global
@@ -15302,6 +15460,7 @@ host-suffix, karanpc.com, global
 host-suffix, karayou.com, global
 host-suffix, kards.com, global
 host-suffix, karechat.ai, global
+host-suffix, karger.com, global
 host-suffix, karinahart.com, global
 host-suffix, karing.app, global
 host-suffix, karkhung.com, global
@@ -15312,6 +15471,7 @@ host-suffix, karmapa.org, global
 host-suffix, karta-banka-rf.ru, global
 host-suffix, karupsha.com, global
 host-suffix, karupspc.com, global
+host-suffix, kaspersky-labs.com, global
 host-suffix, kaspersky.be, global
 host-suffix, kaspersky.ca, global
 host-suffix, kaspersky.co.in, global
@@ -15445,12 +15605,14 @@ host-suffix, killercb.ru, global
 host-suffix, killwall.com, global
 host-suffix, kilmeadeandfriends.com, global
 host-suffix, kimchi.tv, global
+host-suffix, kimi.ai, global
 host-suffix, kimogirl.cc, global
 host-suffix, kimootoko.net, global
 host-suffix, kimosex.com, global
 host-suffix, kimy.com.tw, global
 host-suffix, kindgirls.com, global
 host-suffix, kindindianporn.com, global
+host-suffix, kindle, global
 host-suffix, kindle.cn, global
 host-suffix, kindle.co.jp, global
 host-suffix, kindle.co.uk, global
@@ -15535,6 +15697,7 @@ host-suffix, kktix.com, global
 host-suffix, kktv.com.tw, global
 host-suffix, kktv.me, global
 host-suffix, klik.me, global
+host-suffix, kling.ai, global
 host-suffix, klip.me, global
 host-suffix, kmc-av.com, global
 host-suffix, kmdhyy.com, global
@@ -15643,6 +15806,7 @@ host-suffix, kubernetes.io, global
 host-suffix, kucoin.com, global
 host-suffix, kucoin.plus, global
 host-suffix, kui.name, global
+host-suffix, kuke.com, global
 host-suffix, kukuku.uk, global
 host-suffix, kum.com, global
 host-suffix, kumagai.com, global
@@ -15940,7 +16104,9 @@ host-suffix, lihkg.com, global
 host-suffix, lihksnap.com, global
 host-suffix, like-video.com, global
 host-suffix, like.com, global
+host-suffix, like.video, global
 host-suffix, likee.com, global
+host-suffix, likee.video, global
 host-suffix, likeeapp.ru, global
 host-suffix, likeevideo.com, global
 host-suffix, likeevideo.ru, global
@@ -15953,6 +16119,9 @@ host-suffix, lilhumpers.com, global
 host-suffix, liliav.com, global
 host-suffix, lilith-soft.com, global
 host-suffix, limbopro.xyz, global
+host-suffix, limbuscompany.global, global
+host-suffix, limbuscompanyapi.com, global
+host-suffix, limbuscompanycdn.org, global
 host-suffix, limedia.tw, global
 host-suffix, limelight.com, global
 host-suffix, limer.tw, global
@@ -16115,6 +16284,7 @@ host-suffix, lobstertube.com, global
 host-suffix, localbitcoins.com, global
 host-suffix, localbitcoinschain.com, global
 host-suffix, localdomain.ws, global
+host-suffix, localizecdn.com, global
 host-suffix, localizejs.com, global
 host-suffix, localizestatus.com, global
 host-suffix, localpresshk.com, global
@@ -16149,6 +16319,7 @@ host-suffix, lolespor.com, global
 host-suffix, lolesports.com, global
 host-suffix, lolfanart.net, global
 host-suffix, lolhentai.net, global
+host-suffix, loli.net, global
 host-suffix, lolibus.cc, global
 host-suffix, lolibus.top, global
 host-suffix, lolipop.jp, global
@@ -16193,6 +16364,9 @@ host-suffix, lotsawahouse.org, global
 host-suffix, lotuslight.org.hk, global
 host-suffix, lotuslight.org.tw, global
 host-suffix, louisvuitton.com, global
+host-suffix, lovable.app, global
+host-suffix, lovable.dev, global
+host-suffix, lovableproject.com, global
 host-suffix, lovart.ai, global
 host-suffix, love-sextoys.co.uk, global
 host-suffix, love4porn.com, global
@@ -16271,6 +16445,7 @@ host-suffix, ludepress.com, global
 host-suffix, luke54.com, global
 host-suffix, luke54.org, global
 host-suffix, lululu.one, global
+host-suffix, lunchly.com, global
 host-suffix, lunchwithpype.com, global
 host-suffix, luoli.info, global
 host-suffix, luotihg-tv.buzz, global
@@ -16317,6 +16492,7 @@ host-suffix, m5ir5np1.shop, global
 host-suffix, m8008.com, global
 host-suffix, ma.hao123.com, global
 host-suffix, ma1lib.org, global
+host-suffix, maa.plus, global
 host-suffix, mabbank.com, global
 host-suffix, mac-mini.com, global
 host-suffix, mac.com, global
@@ -16492,6 +16668,7 @@ host-suffix, mangabz.com, global
 host-suffix, mangacopy.com, global
 host-suffix, mangafox.com, global
 host-suffix, mangafox.me, global
+host-suffix, mangafuna.xyz, global
 host-suffix, mangafunb.fun, global
 host-suffix, mangahasu.se, global
 host-suffix, mangahentai.me, global
@@ -16561,6 +16738,7 @@ host-suffix, marketing-nirvana.com, global
 host-suffix, marketingcloud.com, global
 host-suffix, marketo.co.uk, global
 host-suffix, marketo.com, global
+host-suffix, marketo.net, global
 host-suffix, marketo.tv, global
 host-suffix, marketodesigner.com, global
 host-suffix, marketolive.com, global
@@ -16850,6 +17028,7 @@ host-suffix, mdtt-tv.sbs, global
 host-suffix, mdyy.de, global
 host-suffix, me-east-1.myhuaweicloud.com, global
 host-suffix, me-gay.com, global
+host-suffix, me.com, global
 host-suffix, me.me, global
 host-suffix, meadjohnson.com, global
 host-suffix, meadjohnson.com.hk, global
@@ -16901,6 +17080,7 @@ host-suffix, megaad.nz, global
 host-suffix, megacamz.com, global
 host-suffix, megaeth.com, global
 host-suffix, megafilmporno.com, global
+host-suffix, megafon.cloud, global
 host-suffix, megafon.com, global
 host-suffix, megafon.ru, global
 host-suffix, megafonpro.ru, global
@@ -16910,6 +17090,7 @@ host-suffix, megamarket.ru, global
 host-suffix, megamarket.tech, global
 host-suffix, megamon.co.kr, global
 host-suffix, megapay.nz, global
+host-suffix, megapbx.ru, global
 host-suffix, megaphone.fm, global
 host-suffix, megapornfreehd.com, global
 host-suffix, megaporno.com.br, global
@@ -16918,6 +17099,7 @@ host-suffix, megaproxy.com, global
 host-suffix, megarotic.com, global
 host-suffix, megas4.com, global
 host-suffix, megasrv.de, global
+host-suffix, megatech-it.ru, global
 host-suffix, megatitsminka.com, global
 host-suffix, megaupload.com, global
 host-suffix, megavideo.com, global
@@ -16984,6 +17166,7 @@ host-suffix, messytube.com, global
 host-suffix, met-nude.com, global
 host-suffix, meta.ai, global
 host-suffix, meta.com, global
+host-suffix, metaaiusercontent.com, global
 host-suffix, metaaivm.com, global
 host-suffix, metabora.io, global
 host-suffix, metabrainz.org, global
@@ -17030,6 +17213,7 @@ host-suffix, mgo-images.com, global
 host-suffix, mgo.com, global
 host-suffix, mgoon.com, global
 host-suffix, mgstage.com, global
+host-suffix, mgts.ru, global
 host-suffix, mh4u.org, global
 host-suffix, mhcb.ru, global
 host-suffix, mhcbr.ru, global
@@ -17056,7 +17240,10 @@ host-suffix, michinokubank.co.jp, global
 host-suffix, mickey.tv, global
 host-suffix, mickybells.com, global
 host-suffix, micoach.com, global
+host-suffix, microad.co.jp, global
+host-suffix, microad.jp, global
 host-suffix, microbit.org, global
+host-suffix, microsoft, global
 host-suffix, microsoft-falcon.io, global
 host-suffix, microsoft-give.com, global
 host-suffix, microsoft-int.com, global
@@ -17140,6 +17327,7 @@ host-suffix, microsoftnewskids.com, global
 host-suffix, microsoftnewskids.net, global
 host-suffix, microsoftnewskids.org, global
 host-suffix, microsoftonline-p.com, global
+host-suffix, microsoftonline.com, global
 host-suffix, microsoftpartnercommunity.com, global
 host-suffix, microsoftpartnersolutions.com, global
 host-suffix, microsoftpersonalcontent.com, global
@@ -17268,6 +17456,7 @@ host-suffix, mingshengbao.com, global
 host-suffix, mingw.org, global
 host-suffix, mingwatch.com, global
 host-suffix, minhhue.net, global
+host-suffix, mini, global
 host-suffix, mini-abudhabi.com, global
 host-suffix, mini-antilles.fr, global
 host-suffix, mini-bahrain.com, global
@@ -17430,6 +17619,7 @@ host-suffix, minilondon.ca, global
 host-suffix, minilondon.co, global
 host-suffix, minimarkham.ca, global
 host-suffix, minimarkham.com, global
+host-suffix, minimax.io, global
 host-suffix, minimoncton.ca, global
 host-suffix, minimoncton.com, global
 host-suffix, minimontrealcentre.ca, global
@@ -17459,6 +17649,7 @@ host-suffix, miniso.ca, global
 host-suffix, miniso.co, global
 host-suffix, miniso.co.id, global
 host-suffix, miniso.co.tz, global
+host-suffix, miniso.com, global
 host-suffix, miniso.com.es, global
 host-suffix, miniso.com.gr, global
 host-suffix, miniso.com.mx, global
@@ -17557,6 +17748,7 @@ host-suffix, misskeyusercontent.jp, global
 host-suffix, mist.vip, global
 host-suffix, mistral.ai, global
 host-suffix, mistresskym.com, global
+host-suffix, mit, global
 host-suffix, mit.edu, global
 host-suffix, mit.net, global
 host-suffix, mitao.bar, global
@@ -17631,6 +17823,7 @@ host-suffix, mobile.de, global
 host-suffix, mobile01.com, global
 host-suffix, mobilefacebook.com, global
 host-suffix, mobileicq.com, global
+host-suffix, mobileid.ru, global
 host-suffix, mobileinternational.com, global
 host-suffix, mobilemarketo.com, global
 host-suffix, mobileme.dk, global
@@ -17826,6 +18019,7 @@ host-suffix, moon.fm, global
 host-suffix, moonbbs.com, global
 host-suffix, moonbbs.info, global
 host-suffix, moonbingo.com, global
+host-suffix, moonshot.ai, global
 host-suffix, mooo.com, global
 host-suffix, moov.hk, global
 host-suffix, moozporn.com, global
@@ -17967,6 +18161,9 @@ host-suffix, mradx.net, global
 host-suffix, mray.club, global
 host-suffix, mrbasic.com, global
 host-suffix, mrbdsm.com, global
+host-suffix, mrbeast.store, global
+host-suffix, mrbeastburger.com, global
+host-suffix, mrbeastjobs.com, global
 host-suffix, mrbonus.com, global
 host-suffix, mrchewsasianbeaver.com, global
 host-suffix, mrcong.com, global
@@ -17988,8 +18185,11 @@ host-suffix, ms-studiosmedia.com, global
 host-suffix, ms365surfaceoffer.com, global
 host-suffix, ms4dre.com, global
 host-suffix, msa-it.org, global
+host-suffix, msads.net, global
+host-suffix, msauth.net, global
 host-suffix, mschallenge2018.com, global
 host-suffix, msdn.com, global
+host-suffix, msecnd.net, global
 host-suffix, msedge.net, global
 host-suffix, msflj.vip, global
 host-suffix, msft.info, global
@@ -18000,6 +18200,7 @@ host-suffix, msftconnecttest.com, global
 host-suffix, msfteducation.ca, global
 host-suffix, msftncsi.com, global
 host-suffix, msftnet.org, global
+host-suffix, msftstatic.com, global
 host-suffix, msgamesresearch.com, global
 host-suffix, msgamestudios.com, global
 host-suffix, msguancha.com, global
@@ -18018,6 +18219,7 @@ host-suffix, msnewskids.com, global
 host-suffix, msnewskids.net, global
 host-suffix, msnewskids.org, global
 host-suffix, msnkids.com, global
+host-suffix, msocdn.com, global
 host-suffix, msocsp.com, global
 host-suffix, msoopent.com, global
 host-suffix, mspairlift.com, global
@@ -18069,6 +18271,7 @@ host-suffix, mulheresafoder.com, global
 host-suffix, mullvad.net, global
 host-suffix, mult34.com, global
 host-suffix, multicurrencycashpassport.com, global
+host-suffix, multifon.ru, global
 host-suffix, multiply.com, global
 host-suffix, multiplydiversity.com, global
 host-suffix, multipornfor.me, global
@@ -18147,6 +18350,7 @@ host-suffix, my903.com, global
 host-suffix, my9nj.com, global
 host-suffix, myaccountglobalcash.com, global
 host-suffix, myactimes.com, global
+host-suffix, myadx.net, global
 host-suffix, myamateurgirls.net, global
 host-suffix, myamateurtv.com, global
 host-suffix, myanmar-porn.com, global
@@ -18355,8 +18559,6 @@ host-suffix, mytrannycams.com, global
 host-suffix, mytrk.link, global
 host-suffix, mytving.com, global
 host-suffix, mytvsuper.com, global
-host-suffix, mytvsuperlimited.hb.omtrdc.net, global
-host-suffix, mytvsuperlimited.sc.omtrdc.net, global
 host-suffix, myvisaluxuryhotels.com, global
 host-suffix, myvodafone.com.au, global
 host-suffix, myvodafone.com.ws, global
@@ -18372,6 +18574,8 @@ host-suffix, myyoungwifeisnude.com, global
 host-suffix, myz.info, global
 host-suffix, mzed.com, global
 host-suffix, mzl.la, global
+host-suffix, mzstatic.com, global
+host-suffix, n0vadesktop.com, global
 host-suffix, n15zev3w.shop, global
 host-suffix, n26.com, global
 host-suffix, n3ro.lol, global
@@ -18421,6 +18625,7 @@ host-suffix, namgyalmonastery.org, global
 host-suffix, namsisi.com, global
 host-suffix, namu.wiki, global
 host-suffix, nan-net.com, global
+host-suffix, nano.org, global
 host-suffix, nanonamad.com, global
 host-suffix, nanopool.org, global
 host-suffix, nantobank.co.jp, global
@@ -18457,6 +18662,7 @@ host-suffix, nationthailand.com, global
 host-suffix, nationwide.com, global
 host-suffix, nativeincolour.com.au, global
 host-suffix, naturalvoices.com, global
+host-suffix, nature.com, global
 host-suffix, naturemag.org, global
 host-suffix, naughty.com, global
 host-suffix, naughtyamerica.com, global
@@ -18491,8 +18697,11 @@ host-suffix, nbcnews.com, global
 host-suffix, nbcolympics.com, global
 host-suffix, nbcsports.com, global
 host-suffix, nbcudigitaladops.com, global
+host-suffix, nbcumv.com, global
 host-suffix, nbcuni.com, global
+host-suffix, nbcunicareers.com, global
 host-suffix, nbcuniversal.com, global
+host-suffix, nbcuniversalprivacy.com, global
 host-suffix, nbdh15.buzz, global
 host-suffix, nbpicture.xyz, global
 host-suffix, nbtvpn.com, global
@@ -18822,6 +19031,7 @@ host-suffix, nhentai.xxx, global
 host-suffix, nhentaihaven.com, global
 host-suffix, nhentaihaven.org, global
 host-suffix, nheos.com, global
+host-suffix, nhk, global
 host-suffix, nhk-ondemand.jp, global
 host-suffix, nhk.jp, global
 host-suffix, nhk.or.jp, global
@@ -18830,7 +19040,6 @@ host-suffix, nhncorp.jp, global
 host-suffix, nianticlabs.com, global
 host-suffix, nic.gov, global
 host-suffix, nic.ru, global
-host-suffix, nic.yandex, global
 host-suffix, niceanimegames.com, global
 host-suffix, nicegram.app, global
 host-suffix, nicegram.cloud, global
@@ -18842,6 +19051,7 @@ host-suffix, nichepornsites.com, global
 host-suffix, nichost.ru, global
 host-suffix, nickscipio.com, global
 host-suffix, nicky.xxx, global
+host-suffix, nico, global
 host-suffix, nico-bank.ru, global
 host-suffix, nico.ms, global
 host-suffix, nicochannel.jp, global
@@ -18870,6 +19080,7 @@ host-suffix, nijimiss.moe, global
 host-suffix, nijinchu.com, global
 host-suffix, nijioma.blog, global
 host-suffix, nijiyome.jp, global
+host-suffix, nike, global
 host-suffix, nike-air-max.com, global
 host-suffix, nike-dunksb.com, global
 host-suffix, nike-fr.com, global
@@ -18883,6 +19094,7 @@ host-suffix, nike.com.br, global
 host-suffix, nike.com.hk, global
 host-suffix, nike.gy, global
 host-suffix, nike.hk, global
+host-suffix, nike.host, global
 host-suffix, nike.shop, global
 host-suffix, nike.us, global
 host-suffix, nike.xn--hxt814e, global
@@ -19172,6 +19384,7 @@ host-suffix, notion.site, global
 host-suffix, notion.so, global
 host-suffix, notionusercontent.com, global
 host-suffix, nottinghampost.com, global
+host-suffix, nousresearch.com, global
 host-suffix, novafile.com, global
 host-suffix, novelai.net, global
 host-suffix, novelasia.com, global
@@ -19249,6 +19462,7 @@ host-suffix, ntdtv.cz, global
 host-suffix, ntdtv.fr, global
 host-suffix, ntdtv.jp, global
 host-suffix, ntdtv.kr, global
+host-suffix, ntdtv.org, global
 host-suffix, ntdtv.ru, global
 host-suffix, ntdtv.se, global
 host-suffix, ntdtvla.com, global
@@ -19397,7 +19611,6 @@ host-suffix, nuuporn.com, global
 host-suffix, nuuvem.com, global
 host-suffix, nuvid.com, global
 host-suffix, nuzcom.com, global
-host-suffix, nvda.d2.sc.omtrdc.net, global
 host-suffix, nvdst.com, global
 host-suffix, nverxs.xyz, global
 host-suffix, nvidia.asia, global
@@ -19438,7 +19651,6 @@ host-suffix, nvidia.pl, global
 host-suffix, nvidia.ro, global
 host-suffix, nvidia.ru, global
 host-suffix, nvidia.se, global
-host-suffix, nvidia.tt.omtrdc.net, global
 host-suffix, nvidia.tw, global
 host-suffix, nvidiaforhp.com, global
 host-suffix, nvidiagrid.net, global
@@ -19486,6 +19698,7 @@ host-suffix, o365weve.com, global
 host-suffix, o3o.ca, global
 host-suffix, o3t.ru, global
 host-suffix, o3team.ru, global
+host-suffix, o7.com, global
 host-suffix, oaistatic.com, global
 host-suffix, oaistatsig.com, global
 host-suffix, oaiusercontent.com, global
@@ -19545,12 +19758,17 @@ host-suffix, odycdn.com, global
 host-suffix, odysee.com, global
 host-suffix, odysee.live, global
 host-suffix, odysee.tv, global
+host-suffix, oecd-ilibrary.org, global
 host-suffix, oed.com, global
 host-suffix, oekakiskey.com, global
 host-suffix, oex.com, global
 host-suffix, offbeatchina.com, global
 host-suffix, offcloud.com, global
 host-suffix, offerairjordanlebron.com, global
+host-suffix, office, global
+host-suffix, office.com, global
+host-suffix, office.net, global
+host-suffix, office365.com, global
 host-suffix, office365love.com, global
 host-suffix, office365tw.com, global
 host-suffix, officeoftibet.com, global
@@ -19589,6 +19807,7 @@ host-suffix, oizoblog.com, global
 host-suffix, ok.me, global
 host-suffix, ok.ru, global
 host-suffix, ok.xxx, global
+host-suffix, okaapps.com, global
 host-suffix, okayfreedom.com, global
 host-suffix, okazudouga.tokyo, global
 host-suffix, okbank.ru, global
@@ -19651,10 +19870,12 @@ host-suffix, omnitalk.org, global
 host-suffix, omnitek.tv, global
 host-suffix, omniture.com, global
 host-suffix, omny.fm, global
+host-suffix, omobi.cc, global
 host-suffix, omoplanet.com, global
 host-suffix, omorashi.jp, global
 host-suffix, omorashi.org, global
 host-suffix, omscr.com, global
+host-suffix, omtrdc.net, global
 host-suffix, omy.sg, global
 host-suffix, on-media.ru, global
 host-suffix, on.cc, global
@@ -19692,6 +19913,7 @@ host-suffix, oneme.ru, global
 host-suffix, onemoment.cc, global
 host-suffix, onemozilla.org, global
 host-suffix, onenote.com, global
+host-suffix, onenote.net, global
 host-suffix, onepornlist.com, global
 host-suffix, onesiterip.com, global
 host-suffix, onesto.re, global
@@ -19709,6 +19931,7 @@ host-suffix, onion.city, global
 host-suffix, onion.ly, global
 host-suffix, onionshare.org, global
 host-suffix, onkakao.net, global
+host-suffix, onlime.ru, global
 host-suffix, online-deals.net, global
 host-suffix, online-instagram.com, global
 host-suffix, onlineapplestore.com, global
@@ -19773,6 +19996,8 @@ host-suffix, opac-project.eu, global
 host-suffix, open.com.hk, global
 host-suffix, openai.com, global
 host-suffix, openai.org, global
+host-suffix, openaifoundation.org, global
+host-suffix, openaimerge.com, global
 host-suffix, openallweb.com, global
 host-suffix, openamt.com, global
 host-suffix, openapiplatform.com, global
@@ -19844,6 +20069,8 @@ host-suffix, opticsforthecloud.net, global
 host-suffix, optifine.net, global
 host-suffix, optimumssl.com, global
 host-suffix, opus-gaming.com, global
+host-suffix, oracle, global
+host-suffix, oracle.com, global
 host-suffix, oraclecloud.com, global
 host-suffix, oraclefoundation.org, global
 host-suffix, oracleimg.com, global
@@ -19889,6 +20116,7 @@ host-suffix, orzqwq.com, global
 host-suffix, osaipo.jp, global
 host-suffix, osakamotion.net, global
 host-suffix, osano.com, global
+host-suffix, osapublishing.org, global
 host-suffix, osbusiness.net, global
 host-suffix, osdn.net, global
 host-suffix, osfoora.com, global
@@ -19932,6 +20160,7 @@ host-suffix, otto.de, global
 host-suffix, otzo.com, global
 host-suffix, oudoll.com, global
 host-suffix, ouo.io, global
+host-suffix, oup.com, global
 host-suffix, ouplaw.com, global
 host-suffix, our-notes.jp, global
 host-suffix, ourdearamy.com, global
@@ -19951,6 +20180,7 @@ host-suffix, outdoorpublicsex.com, global
 host-suffix, outingsapp.com, global
 host-suffix, outletbeatsshop.com, global
 host-suffix, outletnike.com, global
+host-suffix, outlook.com, global
 host-suffix, over-blog.com, global
 host-suffix, over18arcade.com, global
 host-suffix, overapple.com, global
@@ -19962,6 +20192,7 @@ host-suffix, overplay.net, global
 host-suffix, overseas.weibo.com, global
 host-suffix, overthumbs.com, global
 host-suffix, ovi.com, global
+host-suffix, ovid.com, global
 host-suffix, ovpn.com, global
 host-suffix, ow.ly, global
 host-suffix, owind.com, global
@@ -19972,12 +20203,15 @@ host-suffix, owncube.cloud, global
 host-suffix, owncube.com, global
 host-suffix, owxd.xyz, global
 host-suffix, oxfordaasc.com, global
+host-suffix, oxfordartonline.com, global
+host-suffix, oxfordbibliographies.com, global
 host-suffix, oxfordclinicalpsych.com, global
 host-suffix, oxforddnb.com, global
 host-suffix, oxfordfirstsource.com, global
 host-suffix, oxfordhandbooks.com, global
 host-suffix, oxfordlawtrove.com, global
 host-suffix, oxfordmedicine.com, global
+host-suffix, oxfordmusiconline.com, global
 host-suffix, oxfordpoliticstrove.com, global
 host-suffix, oxfordre.com, global
 host-suffix, oxfordreference.com, global
@@ -20087,6 +20321,7 @@ host-suffix, paljorpublications.com, global
 host-suffix, palmislife.com, global
 host-suffix, paltalk.com, global
 host-suffix, palworldgame.com, global
+host-suffix, panasonic, global
 host-suffix, panasonic.com, global
 host-suffix, panasonic.jp, global
 host-suffix, pancakeswap.finance, global
@@ -20331,6 +20566,7 @@ host-suffix, paysitesreviews.net, global
 host-suffix, paywb.com, global
 host-suffix, paywb.ru, global
 host-suffix, payypal.com, global
+host-suffix, payzonaecom.com, global
 host-suffix, pbabes.com, global
 host-suffix, pbjar1205.pro, global
 host-suffix, pbs.org, global
@@ -20341,6 +20577,7 @@ host-suffix, pbxes.org, global
 host-suffix, pc.com, global
 host-suffix, pca.st, global
 host-suffix, pcanywhere.net, global
+host-suffix, pccw, global
 host-suffix, pccw.com, global
 host-suffix, pccwglobal.com, global
 host-suffix, pccwsolutions.com, global
@@ -20537,6 +20774,7 @@ host-suffix, piapp.com.tw, global
 host-suffix, piapro.net, global
 host-suffix, pica-id.com, global
 host-suffix, picacg2022.com, global
+host-suffix, picacgp.com, global
 host-suffix, picacgy.com, global
 host-suffix, picacn.xyz, global
 host-suffix, picacomic.com, global
@@ -20572,6 +20810,8 @@ host-suffix, pigav.com, global
 host-suffix, pikabu.monster, global
 host-suffix, pikhtabank.ru, global
 host-suffix, pikpak.io, global
+host-suffix, pikpak.me, global
+host-suffix, pikpakdrive.com, global
 host-suffix, piksel.com, global
 host-suffix, pillbeatsblackfridaysale.com, global
 host-suffix, pimg.tw, global
@@ -20748,11 +20988,14 @@ host-suffix, playpcesor.com, global
 host-suffix, playporngame.com, global
 host-suffix, playporngames.com, global
 host-suffix, playpornogames.com, global
+host-suffix, playriftbound.com, global
+host-suffix, playruneterra.com, global
 host-suffix, plays.com.tw, global
 host-suffix, playsexgames.xxx, global
 host-suffix, playsexygame.com, global
 host-suffix, playshow.io, global
 host-suffix, playshowtv.com, global
+host-suffix, playstation, global
 host-suffix, playstation.com, global
 host-suffix, playstation.com.hk, global
 host-suffix, playstation.net, global
@@ -20793,6 +21036,7 @@ host-suffix, pmatehunter.com, global
 host-suffix, pmates.com, global
 host-suffix, pmem.org, global
 host-suffix, pmem.us, global
+host-suffix, pnas.org, global
 host-suffix, po-kaki-to.com, global
 host-suffix, po18.tw, global
 host-suffix, po2b.com, global
@@ -20827,6 +21071,7 @@ host-suffix, pokedex3d.com, global
 host-suffix, pokemon-moon.com, global
 host-suffix, pokemon-sun.com, global
 host-suffix, pokemon-sunmoon.com, global
+host-suffix, pokemon-unitepgame.com, global
 host-suffix, pokemon.com, global
 host-suffix, pokemonbank.com, global
 host-suffix, pokemonblackwhite.com, global
@@ -20886,6 +21131,7 @@ host-suffix, poringa.net, global
 host-suffix, porkahd.co, global
 host-suffix, porkbun.com, global
 host-suffix, porm.club, global
+host-suffix, porn, global
 host-suffix, porn-bokep.com, global
 host-suffix, porn-comic.com, global
 host-suffix, porn-discounts.com, global
@@ -21430,6 +21676,7 @@ host-suffix, projectbaseline.com, global
 host-suffix, projectcircuitbreaker.com, global
 host-suffix, projecteuclid.org, global
 host-suffix, projectjav.com, global
+host-suffix, projectmoon.studio, global
 host-suffix, projectmurphy.net, global
 host-suffix, projectpoint.com, global
 host-suffix, projectpoint.net, global
@@ -21445,6 +21692,7 @@ host-suffix, property.com.au, global
 host-suffix, propertysex.com, global
 host-suffix, proporn.com, global
 host-suffix, proptiger.com, global
+host-suffix, proquest.com, global
 host-suffix, pros.ee, global
 host-suffix, prosciana.com, global
 host-suffix, proseries.com, global
@@ -21528,6 +21776,7 @@ host-suffix, publicsexhub.com, global
 host-suffix, publicsuffix.org, global
 host-suffix, publishproxy.com, global
 host-suffix, pubmatic.co.jp, global
+host-suffix, pubmatic.com, global
 host-suffix, pubu.com.tw, global
 host-suffix, pubu.tw, global
 host-suffix, puffin.com, global
@@ -21679,6 +21928,7 @@ host-suffix, qmzdd.com, global
 host-suffix, qnap.com, global
 host-suffix, qnapsupport.net, global
 host-suffix, qobuz.com, global
+host-suffix, qoder.com, global
 host-suffix, qombol.com, global
 host-suffix, qoo-app.com, global
 host-suffix, qoo10.jp, global
@@ -21728,11 +21978,13 @@ host-suffix, qualysguard.qpdp1.net, global
 host-suffix, quanben-xiaoshuo.com, global
 host-suffix, quanben.io, global
 host-suffix, quannengshen.org, global
+host-suffix, quantil.com, global
 host-suffix, quantumbooter.net, global
 host-suffix, quantumult.app, global
 host-suffix, quatrowireless.com, global
 host-suffix, quatrum.com.br, global
 host-suffix, quay.io, global
+host-suffix, questionablequesting.com, global
 host-suffix, questvisual.com, global
 host-suffix, quicinc.com, global
 host-suffix, quickbook.com.br, global
@@ -21786,6 +22038,9 @@ host-suffix, qwant.de, global
 host-suffix, qwant.fr, global
 host-suffix, qwant.it, global
 host-suffix, qwapi.com, global
+host-suffix, qwen.ai, global
+host-suffix, qwen.com, global
+host-suffix, qwenlm.ai, global
 host-suffix, qx.net, global
 host-suffix, qxbbs.org, global
 host-suffix, qxvideos-cdn.com, global
@@ -21887,6 +22142,7 @@ host-suffix, rapidvpn.com, global
 host-suffix, raponlinereview.com, global
 host-suffix, rarbg.is, global
 host-suffix, rarbg.me, global
+host-suffix, rarbg.to, global
 host-suffix, rarbgaccess.org, global
 host-suffix, rarbgaccessed.org, global
 host-suffix, rarbgget.org, global
@@ -21959,6 +22215,7 @@ host-suffix, rcinet.ca, global
 host-suffix, rcl07.xyz, global
 host-suffix, rclon.com, global
 host-suffix, rd.com, global
+host-suffix, rdatasrv.net, global
 host-suffix, rdb.ru, global
 host-suffix, rdio.com, global
 host-suffix, rdrom.ru, global
@@ -22091,6 +22348,7 @@ host-suffix, redditmedia.com, global
 host-suffix, redditspace.com, global
 host-suffix, redditstatic.com, global
 host-suffix, redditstatus.com, global
+host-suffix, reddituploads.com, global
 host-suffix, redfaptube.com, global
 host-suffix, redgifs.com, global
 host-suffix, redhat.com, global
@@ -22134,6 +22392,7 @@ host-suffix, regex101.com, global
 host-suffix, regiongold.com, global
 host-suffix, registerhulu.com, global
 host-suffix, registeridm.com, global
+host-suffix, regprivate.ru, global
 host-suffix, reimu.net, global
 host-suffix, reiporno.com, global
 host-suffix, relateiq.com, global
@@ -22143,6 +22402,7 @@ host-suffix, releaseinternational.org, global
 host-suffix, religionnews.com, global
 host-suffix, religioustolerance.org, global
 host-suffix, remirepo.net, global
+host-suffix, remna.dev, global
 host-suffix, remna.st, global
 host-suffix, rencapbank.ru, global
 host-suffix, renchead.com, global
@@ -22160,6 +22420,7 @@ host-suffix, rentry.co, global
 host-suffix, renyurenquan.org, global
 host-suffix, renzhe.cloud, global
 host-suffix, repe21.com, global
+host-suffix, replit.com, global
 host-suffix, repo.new, global
 host-suffix, report-megafon.ru, global
 host-suffix, repotama.com, global
@@ -22229,6 +22490,7 @@ host-suffix, rfaweb.org, global
 host-suffix, rferl.org, global
 host-suffix, rfi.fr, global
 host-suffix, rfi.my, global
+host-suffix, rgmerch.io, global
 host-suffix, rgpub.io, global
 host-suffix, rhodeislandbmw.com, global
 host-suffix, rhyw.me, global
@@ -22246,19 +22508,25 @@ host-suffix, rime.im, global
 host-suffix, rimg.com.tw, global
 host-suffix, rinvdh7.xyz, global
 host-suffix, riot-games.com, global
+host-suffix, riot-store.co.kr, global
 host-suffix, riot.com, global
 host-suffix, riot.im, global
 host-suffix, riot.net, global
+host-suffix, riotcdn.com, global
 host-suffix, riotcdn.net, global
+host-suffix, riotesports.com, global
+host-suffix, riotesportsdata.com, global
 host-suffix, riotforgegames.com, global
 host-suffix, riotgames.co.kr, global
 host-suffix, riotgames.com, global
 host-suffix, riotgames.info, global
+host-suffix, riotgames.io, global
 host-suffix, riotgames.jp, global
 host-suffix, riotgames.net, global
 host-suffix, riotgames.tv, global
 host-suffix, riotpin.com, global
 host-suffix, riotpoints.com, global
+host-suffix, riotsports.com, global
 host-suffix, ripple.com, global
 host-suffix, riseup.net, global
 host-suffix, risextube.com, global
@@ -22365,6 +22633,7 @@ host-suffix, rosemarydoll.com, global
 host-suffix, roshy.tv, global
 host-suffix, rossiyasegodnya.com, global
 host-suffix, rostaxi.org, global
+host-suffix, rostelecom-rb.ru, global
 host-suffix, rostelecom.ru, global
 host-suffix, rotten.com, global
 host-suffix, rou.video, global
@@ -22393,6 +22662,7 @@ host-suffix, rrtis.com, global
 host-suffix, rs1024.com, global
 host-suffix, rs2022.com, global
 host-suffix, rsb.ru, global
+host-suffix, rsc.org, global
 host-suffix, rsdlmonitor.com, global
 host-suffix, rsf-chinese.org, global
 host-suffix, rsf.org, global
@@ -22536,6 +22806,7 @@ host-suffix, rutracker.nl, global
 host-suffix, rutracker.org, global
 host-suffix, rutracker.wiki, global
 host-suffix, rutrecker.net, global
+host-suffix, rutrk.org, global
 host-suffix, rutube.ru, global
 host-suffix, rutube.sport, global
 host-suffix, rutubelist.ru, global
@@ -22556,6 +22827,7 @@ host-suffix, s-cashonmobile.com, global
 host-suffix, s-cute.com, global
 host-suffix, s-dc-msedge.net, global
 host-suffix, s-dragon.org, global
+host-suffix, s-microsoft.com, global
 host-suffix, s-msedge.net, global
 host-suffix, s-msft.com, global
 host-suffix, s-msn.com, global
@@ -22602,6 +22874,7 @@ host-suffix, safetycli.com, global
 host-suffix, saffrontech.com, global
 host-suffix, sagabank.co.jp, global
 host-suffix, sage-observability.tech, global
+host-suffix, sagepub.com, global
 host-suffix, sagernet.org, global
 host-suffix, sahabatsetiasmartone.com, global
 host-suffix, saiganak.com, global
@@ -22630,7 +22903,10 @@ host-suffix, sambaporno.com, global
 host-suffix, sambhota.org, global
 host-suffix, samebags.com, global
 host-suffix, samokat.ru, global
+host-suffix, samsung, global
 host-suffix, samsung.com, global
+host-suffix, samsungadhub.com, global
+host-suffix, samsungads.com, global
 host-suffix, samsungapps.com, global
 host-suffix, samsungcloud.com, global
 host-suffix, samsungconsent.com, global
@@ -22813,6 +23089,7 @@ host-suffix, schwab.com.sg, global
 host-suffix, schwabassetmanagement.com, global
 host-suffix, schwabcdn.com, global
 host-suffix, schwabplan.com, global
+host-suffix, sci-hub.ee, global
 host-suffix, sci-hub.it.nf, global
 host-suffix, sci-hub.mksa.top, global
 host-suffix, sci-hub.se, global
@@ -22821,6 +23098,7 @@ host-suffix, sci.hubg.org, global
 host-suffix, science.com, global
 host-suffix, science.org, global
 host-suffix, sciencedaily.com, global
+host-suffix, sciencedirect.com, global
 host-suffix, sciencedirectassets.com, global
 host-suffix, sciencemag.org, global
 host-suffix, sciencenets.com, global
@@ -22837,6 +23115,7 @@ host-suffix, scnshop.cc, global
 host-suffix, scnsrc.me, global
 host-suffix, scolle.net, global
 host-suffix, scoop.sh, global
+host-suffix, scopus.com, global
 host-suffix, scorecardresearch.com, global
 host-suffix, scoreclassics.com, global
 host-suffix, scorediscounts.club, global
@@ -22876,6 +23155,7 @@ host-suffix, seaporn.org, global
 host-suffix, seapuff.com, global
 host-suffix, search.com, global
 host-suffix, search.xxx, global
+host-suffix, searchgpt.com, global
 host-suffix, searchlightpictures.com, global
 host-suffix, searchtruth.com, global
 host-suffix, searx.me, global
@@ -22964,6 +23244,7 @@ host-suffix, sensualmothers.com, global
 host-suffix, sensueel.net, global
 host-suffix, sentry-cdn.com, global
 host-suffix, sentry.dev, global
+host-suffix, sentry.io, global
 host-suffix, senzuritv.net, global
 host-suffix, seo-dash.net, global
 host-suffix, seodirector.ai, global
@@ -22993,6 +23274,7 @@ host-suffix, services-exchange.com, global
 host-suffix, servicesforfree.com, global
 host-suffix, serviceshp.com, global
 host-suffix, servicetalk.io, global
+host-suffix, serving-sys.com, global
 host-suffix, serviporno.com, global
 host-suffix, sesawe.net, global
 host-suffix, sesawe.org, global
@@ -23230,6 +23512,7 @@ host-suffix, sgzhan.com, global
 host-suffix, sh-xuxingda.com, global
 host-suffix, sh83.xyz, global
 host-suffix, shadbase.com, global
+host-suffix, shadcn.com, global
 host-suffix, shadeyouvpn.com, global
 host-suffix, shadow.ma, global
 host-suffix, shadowcomplex.com, global
@@ -23266,7 +23549,9 @@ host-suffix, share-videos.se, global
 host-suffix, sharebee.com, global
 host-suffix, sharecool.org, global
 host-suffix, sharefile.com, global
+host-suffix, sharepoint.com, global
 host-suffix, sharepointonline.com, global
+host-suffix, sharethis.com, global
 host-suffix, sharif.edu, global
 host-suffix, sharif.ir, global
 host-suffix, sharizelvideos.com, global
@@ -23311,6 +23596,7 @@ host-suffix, shemalez.com, global
 host-suffix, shenshi-cha.com, global
 host-suffix, shenshou.org, global
 host-suffix, shenyun.com, global
+host-suffix, shenyun.org, global
 host-suffix, shenyuncreations.com, global
 host-suffix, shenyunperformingarts.org, global
 host-suffix, shenyunshop.com, global
@@ -23447,6 +23733,7 @@ host-suffix, shwebank.com, global
 host-suffix, shyav.com, global
 host-suffix, shymysex.com, global
 host-suffix, shywifeswap.com, global
+host-suffix, siam.org, global
 host-suffix, sibreal.org, global
 host-suffix, sibsoc.ru, global
 host-suffix, siddharthasintent.org, global
@@ -23456,6 +23743,7 @@ host-suffix, sider.ai, global
 host-suffix, siege-amazon.com, global
 host-suffix, sierrafriendsoftibet.org, global
 host-suffix, sierragames.com, global
+host-suffix, sifangclub.com, global
 host-suffix, sigcomm.org, global
 host-suffix, sigmoidoscopeexam.com, global
 host-suffix, sign.new, global
@@ -23595,14 +23883,15 @@ host-suffix, skills.sh, global
 host-suffix, skillshare.com, global
 host-suffix, skimtube.com, global
 host-suffix, skinstrip.net, global
+host-suffix, skinswap.com, global
 host-suffix, skk.moe, global
 host-suffix, skokka.com, global
 host-suffix, sksarab.top, global
 host-suffix, skunkgirl.cc, global
+host-suffix, sky, global
 host-suffix, sky.com, global
 host-suffix, skyassets.com, global
 host-suffix, skybet.com, global
-host-suffix, skydrive.wns.windows.com, global
 host-suffix, skyearth2.xyz, global
 host-suffix, skyking.com.tw, global
 host-suffix, skykiwi.com, global
@@ -23613,6 +23902,7 @@ host-suffix, skynet.be, global
 host-suffix, skyoceanrescue.com, global
 host-suffix, skyoceanrescue.de, global
 host-suffix, skyoceanrescue.it, global
+host-suffix, skype, global
 host-suffix, skype.com, global
 host-suffix, skype.net, global
 host-suffix, skypeassets.com, global
@@ -23759,6 +24049,7 @@ host-suffix, sngb.ru, global
 host-suffix, snjulebu.com, global
 host-suffix, snk-corp.co.jp, global
 host-suffix, snk-corp.info, global
+host-suffix, snkesports.com, global
 host-suffix, snkplaymore.info, global
 host-suffix, snmc.io, global
 host-suffix, snopyta.org, global
@@ -23793,6 +24084,7 @@ host-suffix, sockscap64.com, global
 host-suffix, sockslist.net, global
 host-suffix, socrec.org, global
 host-suffix, sod.co.jp, global
+host-suffix, softbank, global
 host-suffix, softbank-ipo.com, global
 host-suffix, softbank-jp.com, global
 host-suffix, softbank-robotics.com, global
@@ -23852,9 +24144,11 @@ host-suffix, sonatype.org, global
 host-suffix, sonematic.net, global
 host-suffix, sonemic.com, global
 host-suffix, songjianjun.com, global
+host-suffix, songofnunu.com, global
 host-suffix, sonicbbs.cc, global
 host-suffix, sonidodelaesperanza.org, global
 host-suffix, sonorousporn.com, global
+host-suffix, sony, global
 host-suffix, sony-africa.com, global
 host-suffix, sony-asia.com, global
 host-suffix, sony-europe.com, global
@@ -23881,6 +24175,7 @@ host-suffix, sony.co.kr, global
 host-suffix, sony.co.nz, global
 host-suffix, sony.co.th, global
 host-suffix, sony.co.uk, global
+host-suffix, sony.com, global
 host-suffix, sony.com.ar, global
 host-suffix, sony.com.au, global
 host-suffix, sony.com.bo, global
@@ -23940,6 +24235,7 @@ host-suffix, sonybuilding.jp, global
 host-suffix, sonyclassics.com, global
 host-suffix, sonydesign.com, global
 host-suffix, sonydna.com, global
+host-suffix, sonyentertainmentnetwork.com, global
 host-suffix, sonyglobalsolutions.jp, global
 host-suffix, sonyinteractive.com, global
 host-suffix, sonykigyo.jp, global
@@ -24016,6 +24312,7 @@ host-suffix, soyjak.st, global
 host-suffix, soylent.com, global
 host-suffix, soylentnews.org, global
 host-suffix, sp.cool, global
+host-suffix, spacebattles.com, global
 host-suffix, spacedesk.net, global
 host-suffix, spaceexplored.com, global
 host-suffix, spaceforce.mil, global
@@ -24045,6 +24342,7 @@ host-suffix, spatial.io, global
 host-suffix, spb.com, global
 host-suffix, spbexchange.ru, global
 host-suffix, spcc-sp.com, global
+host-suffix, spd-mgts.ru, global
 host-suffix, speakerdeck.com, global
 host-suffix, spearhead.kr, global
 host-suffix, specialtyheadphones.com, global
@@ -24077,6 +24375,7 @@ host-suffix, spicystory.net, global
 host-suffix, spicywriter.com, global
 host-suffix, spideroak.com, global
 host-suffix, spiderpool.com, global
+host-suffix, spiedigitallibrary.org, global
 host-suffix, spiegel.de, global
 host-suffix, spigotmc.org, global
 host-suffix, spike.com, global
@@ -24119,6 +24418,8 @@ host-suffix, spring06.top, global
 host-suffix, spring13.top, global
 host-suffix, spring4u.info, global
 host-suffix, springboardplatform.com, global
+host-suffix, springer.com, global
+host-suffix, springerlink.com, global
 host-suffix, springernature.com, global
 host-suffix, springwood.me, global
 host-suffix, sprinklesapp.com, global
@@ -24312,6 +24613,7 @@ host-suffix, starlink.com, global
 host-suffix, starott.com, global
 host-suffix, starp2p.com, global
 host-suffix, starplus.com, global
+host-suffix, starrails.com, global
 host-suffix, starship-ent.com, global
 host-suffix, starsze.icu, global
 host-suffix, start.com, global
@@ -24353,20 +24655,40 @@ host-suffix, stc-server.com, global
 host-suffix, stc.com.sa, global
 host-suffix, stcroixmosquito.com, global
 host-suffix, stcroixmosquitoproject.com, global
+host-suffix, stdtime.gov.hk, global
 host-suffix, stealthex.io, global
+host-suffix, steam-api.com, global
 host-suffix, steam-chat.com, global
+host-suffix, steam.apac.qtlglb.com, global
+host-suffix, steam.cdn.on.net, global
+host-suffix, steam.cdn.orcon.net.nz, global
+host-suffix, steam.cdn.slingshot.co.nz, global
+host-suffix, steam.cdn.webra.ru, global
+host-suffix, steam.eca.qtlglb.com, global
+host-suffix, steam.naeu.qtlglb.com, global
+host-suffix, steam.ru.qtlglb.com, global
+host-suffix, steam.tv, global
 host-suffix, steamcommunity.com, global
+host-suffix, steamconnecttest.com, global
 host-suffix, steamcontent.com, global
 host-suffix, steamcontent.tnkjmec.com, global
+host-suffix, steamdb.info, global
+host-suffix, steamdeck.com, global
 host-suffix, steamgames.com, global
+host-suffix, steaminventoryhelper.com, global
 host-suffix, steamladder.com, global
+host-suffix, steamofporn.com, global
+host-suffix, steamos.cloud, global
+host-suffix, steampeek.hu, global
 host-suffix, steampowered.com, global
 host-suffix, steampowered.com.8686c.com, global
+host-suffix, steamserver.net, global
 host-suffix, steamstat.us, global
 host-suffix, steamstatic.com, global
 host-suffix, steamstatic.com.8686c.com, global
 host-suffix, steamunlocked.net, global
 host-suffix, steamusercontent.com, global
+host-suffix, steamygamer.com, global
 host-suffix, steel-storm.com, global
 host-suffix, steelbrick.com, global
 host-suffix, steemit.com, global
@@ -24374,6 +24696,7 @@ host-suffix, steemitwallet.com, global
 host-suffix, steezylist.com, global
 host-suffix, steganos.com, global
 host-suffix, steganos.net, global
+host-suffix, stel.com, global
 host-suffix, stellasora.global, global
 host-suffix, stellasora.jp, global
 host-suffix, stepchina.com, global
@@ -24428,7 +24751,6 @@ host-suffix, streamable.com, global
 host-suffix, streamate.com, global
 host-suffix, streamguys1.com, global
 host-suffix, streamhentaimovies.com, global
-host-suffix, streaming.mediaservices.windows.net, global
 host-suffix, streamingdisney.net, global
 host-suffix, streamingporn.xyz, global
 host-suffix, streamingthe.net, global
@@ -24750,6 +25072,7 @@ host-suffix, t-msedge.net, global
 host-suffix, t-ofp.ru, global
 host-suffix, t-pulse.ru, global
 host-suffix, t-splines.com, global
+host-suffix, t-static-wv.ru, global
 host-suffix, t-static.ru, global
 host-suffix, t-stekovka.ru, global
 host-suffix, t-tech.dev, global
@@ -24766,8 +25089,10 @@ host-suffix, t66y.com, global
 host-suffix, t91y.com, global
 host-suffix, taa-usa.org, global
 host-suffix, taaze.tw, global
+host-suffix, tabbit.ai, global
 host-suffix, tableauxmly.com, global
 host-suffix, tablesgenerator.com, global
+host-suffix, taboola.com, global
 host-suffix, tabooporn.tv, global
 host-suffix, tabooporns.com, global
 host-suffix, tabootube.xxx, global
@@ -24845,10 +25170,12 @@ host-suffix, tanc.org, global
 host-suffix, tandberg-china.com, global
 host-suffix, tandberg.com, global
 host-suffix, tandf.co.uk, global
+host-suffix, tandfonline.com, global
 host-suffix, tanflix.com, global
 host-suffix, tangben.com, global
 host-suffix, tangren.us, global
 host-suffix, tanks.gg, global
+host-suffix, tantaly.com, global
 host-suffix, taoil-cn.sbs, global
 host-suffix, taoism.net, global
 host-suffix, taolun.info, global
@@ -24869,6 +25196,7 @@ host-suffix, taragana.com, global
 host-suffix, tarantool.io, global
 host-suffix, tarantoolplus.ru, global
 host-suffix, tardigrade.io, global
+host-suffix, target, global
 host-suffix, target.com, global
 host-suffix, targetimg1.com, global
 host-suffix, tarkov.com, global
@@ -24896,6 +25224,7 @@ host-suffix, taylorandfrancis.com, global
 host-suffix, taylorfrancis.com, global
 host-suffix, tb-esim.ru, global
 host-suffix, tb.pro, global
+host-suffix, tb.ru, global
 host-suffix, tbank-online.com, global
 host-suffix, tbank.ru, global
 host-suffix, tbcollege.org, global
@@ -24937,6 +25266,7 @@ host-suffix, teacherfucksteens.com, global
 host-suffix, teachmyass.com, global
 host-suffix, teachparentstech.org, global
 host-suffix, teamamericany.com, global
+host-suffix, teamfighttactics.com, global
 host-suffix, teamneedforspeed.com, global
 host-suffix, teamskeet.com, global
 host-suffix, teamspeak-services.com, global
@@ -25028,6 +25358,7 @@ host-suffix, telegramdownload.com, global
 host-suffix, telegraph.co.uk, global
 host-suffix, telekom.com, global
 host-suffix, telekom.de, global
+host-suffix, telemundo.com, global
 host-suffix, telerik.com, global
 host-suffix, telesco.pe, global
 host-suffix, telesec.de, global
@@ -25036,6 +25367,7 @@ host-suffix, telex.cc, global
 host-suffix, tellapart.com, global
 host-suffix, tellme.pw, global
 host-suffix, tellmewhygame.com, global
+host-suffix, tellstones.com, global
 host-suffix, temetube.xyz, global
 host-suffix, temp-mail.org, global
 host-suffix, templatemonster.com, global
@@ -25239,6 +25571,7 @@ host-suffix, thelancet.com, global
 host-suffix, theleakbay.com, global
 host-suffix, thelegendarystarfy.com, global
 host-suffix, thelittleslush.com, global
+host-suffix, themageseeker.com, global
 host-suffix, theman.in, global
 host-suffix, themarvelexperiencetour.com, global
 host-suffix, themathsfactor.com, global
@@ -25246,6 +25579,7 @@ host-suffix, themeforest.net, global
 host-suffix, themercury.com.au, global
 host-suffix, themessengeradelaide.com.au, global
 host-suffix, themilfmovies.com, global
+host-suffix, themostdangerousgames.com, global
 host-suffix, themoviedb.org, global
 host-suffix, thenationalpulse.com, global
 host-suffix, thenewgirlspooping.com, global
@@ -25340,6 +25674,7 @@ host-suffix, thinkdifferent.us, global
 host-suffix, thinkgeek.com, global
 host-suffix, thinkingtaiwan.com, global
 host-suffix, thinkofliving.com, global
+host-suffix, thinkorswim.com, global
 host-suffix, thinkquarterly.co.uk, global
 host-suffix, thinkquarterly.com, global
 host-suffix, thinkwithgoogle.com, global
@@ -25402,6 +25737,7 @@ host-suffix, thunderstore.org, global
 host-suffix, thywords.com, global
 host-suffix, thywords.com.tw, global
 host-suffix, thz7.net, global
+host-suffix, thzu.cc, global
 host-suffix, tiananmenduizhi.com, global
 host-suffix, tiananmenmother.org, global
 host-suffix, tiananmenuniv.com, global
@@ -25523,12 +25859,18 @@ host-suffix, tiktok.com, global
 host-suffix, tiktokcdn-eu.com, global
 host-suffix, tiktokcdn-us.com, global
 host-suffix, tiktokcdn.com, global
+host-suffix, tiktokd.net, global
+host-suffix, tiktokd.org, global
 host-suffix, tiktokeu-cdn.com, global
 host-suffix, tiktokglobalshopv.com, global
 host-suffix, tiktokminis.us, global
+host-suffix, tiktokrow-cdn.com, global
+host-suffix, tiktokshop.com, global
+host-suffix, tiktokstaticb.com, global
 host-suffix, tiktokv.com, global
 host-suffix, tiktokv.eu, global
 host-suffix, tiktokv.us, global
+host-suffix, tiktokvapp.com, global
 host-suffix, tiktokw.eu, global
 host-suffix, tiktokw.us, global
 host-suffix, tilda.cc, global
@@ -25552,6 +25894,7 @@ host-suffix, timesnownews.com, global
 host-suffix, timestalks.com, global
 host-suffix, timeweb.cloud, global
 host-suffix, timeweb.com, global
+host-suffix, timeweb.org, global
 host-suffix, timeweb.tech, global
 host-suffix, timewebcloud.kz, global
 host-suffix, timi1.me, global
@@ -25750,6 +26093,7 @@ host-suffix, torrentproject.se, global
 host-suffix, torrenty.org, global
 host-suffix, torrentz.eu, global
 host-suffix, torrindex.net, global
+host-suffix, tortoisegit.org, global
 host-suffix, tortoisesvn.net, global
 host-suffix, torvpn.com, global
 host-suffix, tospo-keiba.jp, global
@@ -25790,6 +26134,7 @@ host-suffix, tpi.org.tw, global
 host-suffix, tpornstars.com, global
 host-suffix, tr-west-1.myhuaweicloud.com, global
 host-suffix, tr.com, global
+host-suffix, trace-flow.ru, global
 host-suffix, tracfone.com, global
 host-suffix, tracker.gg, global
 host-suffix, tracker.network, global
@@ -25844,6 +26189,7 @@ host-suffix, travelinkcard.com, global
 host-suffix, trbcdn.net, global
 host-suffix, treemall.com.tw, global
 host-suffix, trello.com, global
+host-suffix, trellocdn.com, global
 host-suffix, trendmicro.com, global
 host-suffix, trendsmap.com, global
 host-suffix, trendyporn.com, global
@@ -26059,6 +26405,7 @@ host-suffix, turbobit.net, global
 host-suffix, turbogvideos.com, global
 host-suffix, turbohide.com, global
 host-suffix, turbopages.org, global
+host-suffix, turborepo.dev, global
 host-suffix, turborepo.org, global
 host-suffix, turbotax.com, global
 host-suffix, turbotwitter.com, global
@@ -26108,6 +26455,8 @@ host-suffix, tw.hao123.com, global
 host-suffix, tw.iqiyi.com, global
 host-suffix, tw.weibo.com, global
 host-suffix, tw01.org, global
+host-suffix, tw1.ru, global
+host-suffix, tw1.su, global
 host-suffix, tw985.com, global
 host-suffix, twaitter.com, global
 host-suffix, twapperkeeper.com, global
@@ -26118,6 +26467,7 @@ host-suffix, twbbs.net.tw, global
 host-suffix, twbbs.org, global
 host-suffix, twbbs.tw, global
 host-suffix, twblogger.com, global
+host-suffix, twc1.net, global
 host-suffix, twca.com.tw, global
 host-suffix, twcomix.com, global
 host-suffix, twcstorage.ru, global
@@ -26346,6 +26696,7 @@ host-suffix, ucozmail.com, global
 host-suffix, ucozmedia.com, global
 host-suffix, ucozmedia.ru, global
 host-suffix, ucoztemplates.com, global
+host-suffix, udacity.com, global
 host-suffix, udemy.com, global
 host-suffix, udemycdn.com, global
 host-suffix, uderzo.it, global
@@ -26357,6 +26708,7 @@ host-suffix, udndata.com, global
 host-suffix, udnfunlife.com, global
 host-suffix, udomain.hk, global
 host-suffix, udtrucksmeena.com, global
+host-suffix, udxfpp.com, global
 host-suffix, ueberamazon.de, global
 host-suffix, uflash.tv, global
 host-suffix, uforadio.com.tw, global
@@ -26375,6 +26727,7 @@ host-suffix, ui.com, global
 host-suffix, uicdn.com, global
 host-suffix, uighur.nl, global
 host-suffix, uighurbiz.net, global
+host-suffix, uimserv.net, global
 host-suffix, uiporn.com, global
 host-suffix, uisp.com, global
 host-suffix, ujapanesesex.com, global
@@ -26416,6 +26769,7 @@ host-suffix, umich.edu, global
 host-suffix, umschool.net, global
 host-suffix, umsoplaneta.com, global
 host-suffix, umsoplaneta.com.br, global
+host-suffix, un.org, global
 host-suffix, unblock-us.com, global
 host-suffix, unblock.cn.com, global
 host-suffix, unblockdmm.com, global
@@ -26432,6 +26786,7 @@ host-suffix, uncyclopedia.tw, global
 host-suffix, underhentai.net, global
 host-suffix, underlords.com, global
 host-suffix, underwoodammo.com, global
+host-suffix, undetectable.ai, global
 host-suffix, unext-info.jp, global
 host-suffix, unext.co.jp, global
 host-suffix, unext.jp, global
@@ -26454,11 +26809,18 @@ host-suffix, united.ru, global
 host-suffix, unitedsocialpress.com, global
 host-suffix, unity.com, global
 host-suffix, unity3d.com, global
+host-suffix, universalbeijingresort.com, global
+host-suffix, universalhorrorunleashed.com, global
+host-suffix, universalkidsresort.com, global
 host-suffix, universalorlando.com, global
+host-suffix, universalpictures.co.uk, global
 host-suffix, universalpictures.com, global
+host-suffix, universalpicturesathome.com, global
 host-suffix, universalpicturesinternational.com, global
+host-suffix, universalproductsexperiences.com, global
 host-suffix, universalscalablefirmware.org, global
 host-suffix, universalstudioshollywood.com, global
+host-suffix, universalukproject.co.uk, global
 host-suffix, universitypressscholarship.com, global
 host-suffix, unix100.com, global
 host-suffix, unknownspace.org, global
@@ -26494,6 +26856,7 @@ host-suffix, updatetube.com, global
 host-suffix, upfrontcfd.com, global
 host-suffix, upfrontfea.com, global
 host-suffix, upghsbc.com, global
+host-suffix, uphe.com, global
 host-suffix, upholdjustice.org, global
 host-suffix, upjav.cc, global
 host-suffix, uplay-istrip.com, global
@@ -26562,6 +26925,7 @@ host-suffix, usersdrive.com, global
 host-suffix, usertrust.com, global
 host-suffix, usfk.mil, global
 host-suffix, usgs.gov, global
+host-suffix, usj.co.jp, global
 host-suffix, usma.edu, global
 host-suffix, usmc.mil, global
 host-suffix, usocctn.com, global
@@ -26575,6 +26939,7 @@ host-suffix, usus.cc, global
 host-suffix, usvimosquito.com, global
 host-suffix, usvimosquitoproject.com, global
 host-suffix, utdstc.com, global
+host-suffix, utopia.cool, global
 host-suffix, utopianpal.com, global
 host-suffix, uu-gg.com, global
 host-suffix, uug22.com, global
@@ -26635,10 +27000,14 @@ host-suffix, v.gd, global
 host-suffix, v.ps, global
 host-suffix, v.recipes, global
 host-suffix, v.roucdn, global
+host-suffix, v0.app, global
+host-suffix, v0.com, global
+host-suffix, v0.dev, global
 host-suffix, v2.help, global
 host-suffix, v2.hysteria.network, global
 host-suffix, v2ex.co, global
 host-suffix, v2ex.com, global
+host-suffix, v2ex.pro, global
 host-suffix, v2fly.org, global
 host-suffix, v2mm.tech, global
 host-suffix, v2ph.com, global
@@ -26660,6 +27029,7 @@ host-suffix, vagrantcloud.com, global
 host-suffix, vagrantup.com, global
 host-suffix, valeursactuelles.com, global
 host-suffix, valor.com.br, global
+host-suffix, valorantesports.com, global
 host-suffix, valoreconomico.com.br, global
 host-suffix, valorinveste.com, global
 host-suffix, valorinveste.com.br, global
@@ -26821,13 +27191,17 @@ host-suffix, veporn.com, global
 host-suffix, vepornhd.club, global
 host-suffix, veporno.net, global
 host-suffix, veracrypt.fr, global
+host-suffix, vercel-analytics.com, global
 host-suffix, vercel-dns.com, global
+host-suffix, vercel-insights.com, global
 host-suffix, vercel-status.com, global
+host-suffix, vercel-storage.com, global
 host-suffix, vercel.app, global
 host-suffix, vercel.blog, global
 host-suffix, vercel.com, global
 host-suffix, vercel.dev, global
 host-suffix, vercel.events, global
+host-suffix, vercel.link, global
 host-suffix, vercel.live, global
 host-suffix, vercel.pub, global
 host-suffix, vercel.sh, global
@@ -26951,6 +27325,7 @@ host-suffix, viacomcbspressexpress.com, global
 host-suffix, viber.co, global
 host-suffix, viber.com, global
 host-suffix, viber.me, global
+host-suffix, vibes.ai, global
 host-suffix, vica.info, global
 host-suffix, victimsofcommunism.org, global
 host-suffix, vid.me, global
@@ -27213,6 +27588,7 @@ host-suffix, visualskins.com, global
 host-suffix, visualstudio-staging.com, global
 host-suffix, visualstudio.co, global
 host-suffix, visualstudio.co.uk, global
+host-suffix, visualstudio.com, global
 host-suffix, visualstudio.eu, global
 host-suffix, visualstudio.net, global
 host-suffix, vital247.org, global
@@ -27223,6 +27599,7 @@ host-suffix, vivahentai4u.net, global
 host-suffix, vivaldi.com, global
 host-suffix, vivatube.com, global
 host-suffix, vivaxnxx.com, global
+host-suffix, vivox.com, global
 host-suffix, vivthomas.com, global
 host-suffix, vixen.com, global
 host-suffix, vixengroup.com, global
@@ -27230,6 +27607,7 @@ host-suffix, vixvids.to, global
 host-suffix, vizvaz.com, global
 host-suffix, vjav.com, global
 host-suffix, vjmedia.com.hk, global
+host-suffix, vk-analytics.ru, global
 host-suffix, vk-apps.com, global
 host-suffix, vk-apps.ru, global
 host-suffix, vk-cdn.me, global
@@ -27325,6 +27703,7 @@ host-suffix, vmwservices.com, global
 host-suffix, vmwxw.com, global
 host-suffix, vn.hao123.com, global
 host-suffix, vnanchoi.ca, global
+host-suffix, vneshtbank.ru, global
 host-suffix, vnet.link, global
 host-suffix, vnware.net, global
 host-suffix, voa.gov, global
@@ -27371,9 +27750,12 @@ host-suffix, vodafone.com.tr, global
 host-suffix, vodafone.de, global
 host-suffix, vodafone.it, global
 host-suffix, vodafone.nl, global
+host-suffix, vodafoneziggo.nl, global
 host-suffix, voicettank.org, global
 host-suffix, vokevr.com, global
 host-suffix, vol.moe, global
+host-suffix, volna.top, global
+host-suffix, volvo, global
 host-suffix, volvo-truck.nl, global
 host-suffix, volvo.ca, global
 host-suffix, volvo.com, global
@@ -27712,6 +28094,7 @@ host-suffix, wallpaperswide.com, global
 host-suffix, wallproxy.com, global
 host-suffix, wallsttv.com, global
 host-suffix, wallzhihu.com, global
+host-suffix, walmart, global
 host-suffix, walmart-content.com, global
 host-suffix, walmart.com, global
 host-suffix, walmart.pharmacy, global
@@ -27841,7 +28224,9 @@ host-suffix, wealth.com.tw, global
 host-suffix, weareebay.com, global
 host-suffix, wearehairy.com, global
 host-suffix, wearn.com, global
+host-suffix, weather, global
 host-suffix, weather.com.hk, global
+host-suffix, weatherchannel, global
 host-suffix, weav.xyz, global
 host-suffix, web-instagram.net, global
 host-suffix, web.app, global
@@ -27873,7 +28258,9 @@ host-suffix, webex.com.mx, global
 host-suffix, webex.de, global
 host-suffix, webex.es, global
 host-suffix, webex.fr, global
+host-suffix, webflow-ext.com, global
 host-suffix, webflow.com, global
+host-suffix, webflow.io, global
 host-suffix, webfreer.com, global
 host-suffix, webgata.net, global
 host-suffix, webgirlsonline.net, global
@@ -27892,6 +28279,7 @@ host-suffix, webobjects.com, global
 host-suffix, webobjects.de, global
 host-suffix, webobjects.eu, global
 host-suffix, webobjects.net, global
+host-suffix, webofknowledge.com, global
 host-suffix, webofscience.com, global
 host-suffix, webpack.de, global
 host-suffix, webpass.net, global
@@ -27901,12 +28289,16 @@ host-suffix, webrush.net, global
 host-suffix, webs-tv.net, global
 host-suffix, websdr.org, global
 host-suffix, webshare.io, global
+host-suffix, website-files.com, global
 host-suffix, website.new, global
 host-suffix, websitepulse.com, global
 host-suffix, websnapr.com, global
+host-suffix, webtm.ru, global
 host-suffix, webtoons.com, global
 host-suffix, webtoonscorp.com, global
 host-suffix, webtype.com, global
+host-suffix, webvisor.com, global
+host-suffix, webvisor.org, global
 host-suffix, webwarper.net, global
 host-suffix, webworkerdaily.com, global
 host-suffix, wechatlawsuit.com, global
@@ -27958,6 +28350,7 @@ host-suffix, westernshugdensociety.org, global
 host-suffix, westernunion.ru, global
 host-suffix, westernwolves.com, global
 host-suffix, westkit.net, global
+host-suffix, westlaw.com, global
 host-suffix, westpoint.edu, global
 host-suffix, wet-ass-pussy.com, global
 host-suffix, wetandpuffy.com, global
@@ -28151,7 +28544,9 @@ host-suffix, wildeberies.ru, global
 host-suffix, wildeberris.ru, global
 host-suffix, wildfanny.com, global
 host-suffix, wildfreevideos.com, global
+host-suffix, wildriftesports.com, global
 host-suffix, wildxxxhardcore.com, global
+host-suffix, wiley.com, global
 host-suffix, wiliberes.ru, global
 host-suffix, willberiess.ru, global
 host-suffix, willberis.ru, global
@@ -28160,7 +28555,11 @@ host-suffix, willw.net, global
 host-suffix, willyporn.com, global
 host-suffix, wilsoncenter.org, global
 host-suffix, wimpmusic.com, global
+host-suffix, windows, global
 host-suffix, windows-int.net, global
+host-suffix, windows-ppe.net, global
+host-suffix, windows.com, global
+host-suffix, windows.net, global
 host-suffix, windows.nl, global
 host-suffix, windows8.hk, global
 host-suffix, windowsazure.com, global
@@ -28171,6 +28570,7 @@ host-suffix, windowsphone.com, global
 host-suffix, windowsphoneme.com, global
 host-suffix, windowssearch.com, global
 host-suffix, windowsuem.com, global
+host-suffix, windowsupdate.com, global
 host-suffix, windscribe.com, global
 host-suffix, windsurf.build, global
 host-suffix, windsurf.com, global
@@ -28224,6 +28624,7 @@ host-suffix, wixapps.net, global
 host-suffix, wixipedia.net, global
 host-suffix, wixmp.com, global
 host-suffix, wixsite.com, global
+host-suffix, wixstatic.com, global
 host-suffix, wiz-s.jp, global
 host-suffix, wizcrafts.net, global
 host-suffix, wjbk.org, global
@@ -28313,6 +28714,7 @@ host-suffix, worldofwarships.asia, global
 host-suffix, worldofwarships.com, global
 host-suffix, worldpopulationreview.com, global
 host-suffix, worldpornvideos.com, global
+host-suffix, worldscientific.com, global
 host-suffix, worldsecureemail.com, global
 host-suffix, worldsecuresystems.com, global
 host-suffix, worldseriesofwarzone.com, global
@@ -28361,6 +28763,7 @@ host-suffix, wsjmediakit.com, global
 host-suffix, wsjplus.com, global
 host-suffix, wsjshop.com, global
 host-suffix, wsjwine.com, global
+host-suffix, wsot2022.com, global
 host-suffix, wtbn.org, global
 host-suffix, wtfpass.com, global
 host-suffix, wtfpeople.com, global
@@ -28481,7 +28884,9 @@ host-suffix, xbookcn.com, global
 host-suffix, xbookcn.net, global
 host-suffix, xbooks.work, global
 host-suffix, xbooru.com, global
+host-suffix, xbox, global
 host-suffix, xbox.co, global
+host-suffix, xbox.com, global
 host-suffix, xbox.eu, global
 host-suffix, xbox.org, global
 host-suffix, xbox360.co, global
@@ -28491,6 +28896,7 @@ host-suffix, xbox360.org, global
 host-suffix, xboxab.com, global
 host-suffix, xboxgamepass.com, global
 host-suffix, xboxgamestudios.com, global
+host-suffix, xboxlive.com, global
 host-suffix, xboxone.co, global
 host-suffix, xboxone.com, global
 host-suffix, xboxone.eu, global
@@ -28582,6 +28988,7 @@ host-suffix, xiaohu8.com, global
 host-suffix, xiaolan.me, global
 host-suffix, xiaoma.org, global
 host-suffix, xiaomi.eu, global
+host-suffix, xiaomiflash.com, global
 host-suffix, xiaoou.io, global
 host-suffix, xiaoou.tv, global
 host-suffix, xiaoshuobb.life, global
@@ -28671,6 +29078,7 @@ host-suffix, xn--202-4g6em5t.com, global
 host-suffix, xn--203-4g6em5t.com, global
 host-suffix, xn--204-4g6em5t.com, global
 host-suffix, xn--205-4g6em5t.com, global
+host-suffix, xn--2vxsp6vi4j.com, global
 host-suffix, xn--3et96bj49ahpq.com, global
 host-suffix, xn--4gq171p.com, global
 host-suffix, xn--4vq475g.com, global
@@ -28708,11 +29116,14 @@ host-suffix, xn--av-o44ep1d.com, global
 host-suffix, xn--b1aechhj6bof8g5a.site, global
 host-suffix, xn--c1acbl2abdlkab1og.xn--p1ai, global
 host-suffix, xn--cck4d8b3009a.com, global
+host-suffix, xn--cckwcxetd, global
+host-suffix, xn--cg4bki, global
 host-suffix, xn--czq75pvv1aj5c.org, global
 host-suffix, xn--d1abkf4ap.fun, global
 host-suffix, xn--d1acpjx3f.xn--p1ai, global
 host-suffix, xn--d1aqf.xn--p1ai, global
 host-suffix, xn--d4ty0ojsqzfd.com, global
+host-suffix, xn--e1aapchhekkk.xn--p1ai, global
 host-suffix, xn--e1adjldbbpv.xn--90ais, global
 host-suffix, xn--e1aigb.xn--p1ai, global
 host-suffix, xn--fiq80y.hk, global
@@ -28744,6 +29155,7 @@ host-suffix, xn--hckl3e1e8a8ajin0czf.net, global
 host-suffix, xn--hhr917d3fecva.xyz, global
 host-suffix, xn--hxtr4rozx.xn--czr694b, global
 host-suffix, xn--i2ru8q2qg.com, global
+host-suffix, xn--jlq480n2rg, global
 host-suffix, xn--kcrv3utim32hx9f6qe.com, global
 host-suffix, xn--kput3imi374g.xn--hxt814e, global
 host-suffix, xn--m1abbbgjah.lol, global
@@ -28776,6 +29188,7 @@ host-suffix, xn--qoq462m.com, global
 host-suffix, xn--r8jwklh769h2mc880dk1o431a.com, global
 host-suffix, xn--r8jwklh769hk43amcfoyl3z3a.com, global
 host-suffix, xn--ruq8a011kt6y.xn--hxt814e, global
+host-suffix, xn--sgt856gbjl.cc, global
 host-suffix, xn--sjqr38j.com, global
 host-suffix, xn--tiq30f9x7a5ym3tz.com, global
 host-suffix, xn--tkry91n.com, global
@@ -29116,8 +29529,10 @@ host-suffix, yaburi.men, global
 host-suffix, yaddal.tv, global
 host-suffix, yadi.sk, global
 host-suffix, yadori.club, global
+host-suffix, yads.tech, global
 host-suffix, yaeby.info, global
 host-suffix, yaeby.pro, global
+host-suffix, yahoo, global
 host-suffix, yahoo-news.com.hk, global
 host-suffix, yahoo.ae, global
 host-suffix, yahoo.am, global
@@ -29281,12 +29696,15 @@ host-suffix, yam.org.tw, global
 host-suffix, yamagatabank.co.jp, global
 host-suffix, yamaguchibank.co.jp, global
 host-suffix, yamanashibank.co.jp, global
+host-suffix, yamaxun, global
 host-suffix, yamaxun.cn, global
 host-suffix, yamaxun.com, global
 host-suffix, yammer.com, global
 host-suffix, yamoon.club, global
 host-suffix, yande.re, global
+host-suffix, yandex, global
 host-suffix, yandex-bank.net, global
+host-suffix, yandex-metrica.ru, global
 host-suffix, yandex-team.com, global
 host-suffix, yandex-team.ru, global
 host-suffix, yandex.aero, global
@@ -29336,10 +29754,12 @@ host-suffix, yandexdataschool.com, global
 host-suffix, yandexdataschool.ru, global
 host-suffix, yandexgo.com, global
 host-suffix, yandexlyceum.ru, global
+host-suffix, yandexmetrica.com, global
 host-suffix, yandexwebcache.net, global
 host-suffix, yandexwebcache.org, global
 host-suffix, yanghengjun.com, global
 host-suffix, yangjianli.com, global
+host-suffix, yango-ads.com, global
 host-suffix, yango-b2b.com, global
 host-suffix, yango-team.com, global
 host-suffix, yango-tech.com, global
@@ -29353,7 +29773,9 @@ host-suffix, yango.qa, global
 host-suffix, yango.taxi, global
 host-suffix, yango.tech, global
 host-suffix, yangofellowship.com, global
+host-suffix, yangzhi.app, global
 host-suffix, yangzhi.org, global
+host-suffix, yantaqu.com, global
 host-suffix, yaohubaba.com, global
 host-suffix, yaoimangaonline.com, global
 host-suffix, yaoiotaku.com, global
@@ -29375,9 +29797,11 @@ host-suffix, yaya.cyou, global
 host-suffix, yayabay.com, global
 host-suffix, yayadizhi.xyz, global
 host-suffix, yazhouse8.com, global
+host-suffix, yb-payment.ru, global
 host-suffix, yb.uncn.jp, global
 host-suffix, yccdn.ru, global
 host-suffix, yclients.com, global
+host-suffix, yclients.ru, global
 host-suffix, ycombinator.com, global
 host-suffix, ydb.tech, global
 host-suffix, ydn.com.tw, global
@@ -29471,6 +29895,7 @@ host-suffix, yorozoonews.jp, global
 host-suffix, yoshisnewisland.com, global
 host-suffix, yostar-pictures.co.jp, global
 host-suffix, yostar.co.jp, global
+host-suffix, yostar.net, global
 host-suffix, yostarplat.com, global
 host-suffix, yota.ru, global
 host-suffix, yotagamer.ru, global
@@ -29814,6 +30239,7 @@ host-suffix, ytht.net, global
 host-suffix, ytimg.com, global
 host-suffix, ytn.co.kr, global
 host-suffix, ytprivate.com, global
+host-suffix, yuanming.net, global
 host-suffix, yuanzhengtang.org, global
 host-suffix, yucf.top, global
 host-suffix, yuenuge113.xyz, global
@@ -29875,6 +30301,7 @@ host-suffix, zaobao.sg, global
 host-suffix, zaochenbao.com, global
 host-suffix, zaozon.com, global
 host-suffix, zapper.fi, global
+host-suffix, zappos, global
 host-suffix, zapto.org, global
 host-suffix, zarplata.ru, global
 host-suffix, zatrahal.online, global
@@ -29924,6 +30351,7 @@ host-suffix, zendesk.com, global
 host-suffix, zengjinyan.org, global
 host-suffix, zenit-card.ru, global
 host-suffix, zenit.ru, global
+host-suffix, zenlesszonezero.com, global
 host-suffix, zenmate.com, global
 host-suffix, zenmux.ai, global
 host-suffix, zenodo.org, global
@@ -29980,6 +30408,7 @@ host-suffix, zi.media, global
 host-suffix, zi5.me, global
 host-suffix, zibacity.com, global
 host-suffix, ziddu.com, global
+host-suffix, ziggo.nl, global
 host-suffix, ziglang.org, global
 host-suffix, zigzag.kr, global
 host-suffix, zillionk.com, global

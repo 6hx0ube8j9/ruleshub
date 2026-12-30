@@ -1,27 +1,14 @@
 # Surfboard Domain-Set: global
 1password.drift.click
-adobeereg.com
 agb9r0ad.qllfkl.com
 analytics.ytt.yt
-angle.com.tw
 api-p.videomarket.jp
 api.waqi.info
-apple.com.akadns.net
-appleworldwidedeveloper.hb-api.omtrdc.net
-appleworldwidedeveloper.sc.omtrdc.net
 aqi.aqicn.org
-asahishimbun.sc.omtrdc.net
-assets1.xboxlive.com
-assets2.xboxlive.com
-az416426.vo.msecnd.net
-az668014.vo.msecnd.net
-az764295.vo.msecnd.net
 bbc.gscontxt.net
 bbs.boingboing.net
-beatselectronicsllc.tt.omtrdc.net
 beck-online.beck.de
 blizzard.nefficient.co.kr
-boxinc.sc.omtrdc.net
 bybit.ada.support
 cbsi.live.ott.irdeto.com
 cbsplaylistserver.aws.syncbak.com
@@ -29,15 +16,12 @@ cbsservice.aws.syncbak.com
 cdn-spotify-experiments.conductrics.com
 cdn.js7k.com
 cisco.evergage.com
-cloud.oracle.com
 clubhouse.pubnubapi.com
 community.oneplus.com
-configuration-lb.ls-apple.com.akadns.net
-courier-push-apple.com.akadns.net
+courses.myecnu.org
 crl.versign.net
 databank.worldbank.org
 datarouter.apps.netherrealm.com
-dc.services.visualstudio.com
 dl.begellhouse.com
 elib.maruzen.co.jp
 faronics.kayako.com
@@ -51,16 +35,14 @@ hbolb.onwardsmg.com
 hbounify-prod.evergent.com
 holoxx.f5.si
 hpstore.corpmerchandise.com
+http-intake.logs.us5.datadoghq.com
 hub.slarker.me
 i.jeded.com
 imperial.insendi.com
-lgelectronics.122.2o7.net
-linkedin.sc.omtrdc.net
+licdn.cn.cdn20.com
 live-patreon-marketing.pantheonsite.io
-login.microsoftonline.com
 medone-education.thieme.com
 muse.jhu.edu
-nationalaustraliaban.tt.omtrdc.net
 nbbb1bb7.pmhcjk.com
 ntp-c.colorado.edu
 ntp.time.nl
@@ -77,14 +59,14 @@ ntp7.ntp-servers.net
 ntppool1.time.nl
 ntppool2.time.nl
 ood.opsource.net
+openai.qualtrics.com
 practivate.adobe
 practivate.adobe.ipp
 practivate.adobe.newoa
 practivate.adobe.ntp
 public-us-pingsx.api.clonoth.com
-push-apple.com.akadns.net
 q676790b.pmhcjk.com
-qualcomm.sc.omtrdc.net
+report.ap.yandex-net.ru
 roovza-launches.appsflyersdk.com
 roovza.inapps.appsflyersdk.com
 roovza.launches.appsflyersdk.com
@@ -105,33 +87,29 @@ rsshub.rssforever.com
 rsshub.umzzz.com
 rsshub.woodland.cafe
 rsshub2.asailor.org
-rt.services.visualstudio.com
 sberpro.vedomosti.ru
 sentry.lbry.tech
-standchartbank.sc.omtrdc.net
-standchartbank.tt.omtrdc.net
 tesla-cdn.thron.com
-time.windows.com
+time.chu.nrc.ca
+time.hko.hk
+time.smg.gov.mo
+time.ufe.cz
 translomatic.foxfortmobile.com
 ubisoft.siteintercept.qualtrics.com
 ut1-time.colorado.edu
 utcnist.colorado.edu
 utcnist2.colorado.edu
 utcnist3.colorado.edu
-vmware.tt.omtrdc.net
-vscode.search.windows.net
 vsmarketplacebadge.apphb.com
 wetv.qq.com
 widgets.stripst.com
 wrds-www.wharton.upenn.edu
 ws.audioscrobbler.com
-www-cdn.icloud.com.akadns.net
 xbs.25mb.co.uk
 xbs.andrewkdinh.com
 xbs.eris.cc
 xbs.xv.rs
 xbsapi.cgrx.de
-yangzhi.app
 zftksc.cdn-settings.appsflyersdk.com
 zftksc.launches.appsflyersdk.com
 ztedevices.com
@@ -270,6 +248,7 @@ ztedevices.com
 .18comic-god.xyz
 .18comic.cc
 .18comic.company
+.18comic.ink
 .18comic.org
 .18comic.vip
 .18commic.com
@@ -455,6 +434,7 @@ ztedevices.com
 .2lipstube.com
 .2mdn-cn.net
 .2mdn.net
+.2o7.net
 .2shared.com
 .2w.ru
 .2waky.com
@@ -757,6 +737,7 @@ ztedevices.com
 .91av.one
 .91avfuli.com
 .91beiyong.com
+.91cy.app
 .91dasai.com
 .91dy.club
 .91fans.org
@@ -813,6 +794,7 @@ ztedevices.com
 .99quse.cc
 .99re.com
 .99thz.cc
+.99thz.com
 .9anime.cz
 .9anime.id
 .9anime.to
@@ -854,6 +836,7 @@ ztedevices.com
 .a7sex.com
 .aa1141.com
 .aa1142.com
+.aa77kk.com
 .aaagradeheadphones.com
 .aaapp.cyou
 .aabb1802.com
@@ -866,6 +849,7 @@ ztedevices.com
 .aamacau.com
 .aanaan.com
 .aapl.tw
+.aaplimg.com
 .aave.com
 .aavs.xyz
 .abank.com.mm
@@ -977,6 +961,7 @@ ztedevices.com
 .achievementanalytics.com
 .acjj.net
 .aclweb.org
+.acm.org
 .acmedia365.com
 .acmetoy.com
 .acmvalidations.com
@@ -985,6 +970,7 @@ ztedevices.com
 .acousticbrainz.org
 .acpica.com
 .acrobat.com
+.acs.org
 .actalis.com
 .actalis.it
 .actfortibet.org
@@ -1012,12 +998,15 @@ ztedevices.com
 .adcommerce.tv
 .addictedtocoffee.de
 .addison-wesley.ch
+.addthis.com
 .addthiscdn.com
+.addthisedge.com
 .addtoany.com
 .addtodropbox.com
 .addyoutube.com
 .adelaidebbs.com
 .adelaidenow.com.au
+.adfox.ru
 .adgoogle.net
 .adguard-dns.com
 .adguard-dns.io
@@ -1119,6 +1108,7 @@ ztedevices.com
 .adinst.com
 .admantx.com
 .admeld.com
+.admetrica.ru
 .admob-cn.com
 .admob.com
 .adobe-aemassets-value.com
@@ -1138,6 +1128,7 @@ ztedevices.com
 .adobedc.net
 .adobedemo.com
 .adobedtm.com
+.adobeereg.com
 .adobeexchange.com
 .adobeexperienceawards.com
 .adobegov.com
@@ -1150,6 +1141,7 @@ ztedevices.com
 .adobeplatinumclub.com
 .adobepress.ch
 .adobeprojectm.com
+.adobesc.com
 .adobesign.com
 .adobesigncdn.com
 .adobespark.com
@@ -1170,9 +1162,11 @@ ztedevices.com
 .adpornu.xyz
 .ads-pixiv.net
 .ads-twitter.com
+.adsadvisor.io
 .adsense.com
 .adsensecustomsearchads.com
 .adsenseformobileapps.com
+.adsgram.ai
 .adskcloud.com
 .adskcloud.net
 .adskeng.net
@@ -1182,6 +1176,7 @@ ztedevices.com
 .adtcc.com
 .adtidy.net
 .adtidy.org
+.adult
 .adult-doujin-free-information-bureau.officialblog.jp
 .adult-h.com
 .adult-home-videos.com
@@ -1211,6 +1206,7 @@ ztedevices.com
 .adultexpo.com.tw
 .adultfilmdatabase.com
 .adultfreex.com
+.adultfriendfinder.com
 .adultgamereviews.com
 .adultgames.games
 .adultgames.me
@@ -1287,8 +1283,11 @@ ztedevices.com
 .aga-expo.com
 .agag.tw
 .agdbank.com
+.age.tv
+.agedm.app
 .agedm.org
 .agedm.tv
+.agefans.com
 .agemys.org
 .agendaweek.com
 .agentclientprotocol.com
@@ -1328,6 +1327,7 @@ ztedevices.com
 .ai.studio
 .ai7995.site
 .ai91porn.cc
+.aiaa.org
 .aiasahi.jp
 .aibaobei.me
 .aicoin.com
@@ -1510,6 +1510,7 @@ ztedevices.com
 .akadeem.net
 .akademiye.org
 .akadns.com
+.akadns.net
 .akadns6.net
 .akaeai.com
 .akafms.net
@@ -1598,6 +1599,7 @@ ztedevices.com
 .alexlur.org
 .alfa.me
 .alfabank.ru
+.alfabank.sale
 .alfabank.st
 .alfadirect.ru
 .alfera.com.hk
@@ -1620,7 +1622,16 @@ ztedevices.com
 .aliassystems.com
 .aliasvisualizationstudio.com
 .aliaswavefront.com
+.alibabacloud.co.in
+.alibabacloud.com
+.alibabacloud.com.au
+.alibabacloud.com.hk
+.alibabacloud.com.my
+.alibabacloud.com.sg
+.alibabacloud.com.tw
+.alibabacloudsso.com
 .alicejapan.co.jp
+.alicloud.com
 .aliengu.com
 .alienware.ae
 .alienware.at
@@ -1851,6 +1862,7 @@ ztedevices.com
 .amatporn.com
 .amatura.com
 .amazingcuckold.com
+.amazon
 .amazon-adsystem.com
 .amazon-fashions.com
 .amazon-jp-recruiting.com
@@ -1940,6 +1952,7 @@ ztedevices.com
 .amcn.com
 .amcnetworks.com
 .amcplus.com
+.amd.com
 .amdfanstore.com
 .amdgaming.com
 .amdigital.co.uk
@@ -1982,6 +1995,7 @@ ztedevices.com
 .ampproject.com
 .ampproject.net
 .ampproject.org
+.ams.org
 .ams02.space
 .amsterdamhotescort.com
 .amsterdamluxescort.com
@@ -2049,6 +2063,7 @@ ztedevices.com
 .angelbeats.jp
 .angelfire.com
 .angelweb.jp
+.angle.com.tw
 .angola.org
 .angulardart.org
 .angularjs.org
@@ -2096,6 +2111,7 @@ ztedevices.com
 .annstores.net
 .anntw.com
 .annualpelvicexam.com
+.annualreviews.org
 .anobii.com
 .anon-v.com
 .anon-v.lol
@@ -2257,6 +2273,7 @@ ztedevices.com
 .appl.com
 .appl4e.com
 .appla.com
+.apple
 .apple-cloudkit.com
 .apple-darwin.com
 .apple-darwin.net
@@ -2584,10 +2601,12 @@ ztedevices.com
 .appstore.hk
 .appstore.my
 .appstore.ph
+.apptracer.ru
 .appule.com
 .appye.com
 .appyq.com
 .apress.com
+.aps.org
 .aptoide.com
 .apture.com
 .apyle.com
@@ -2604,6 +2623,7 @@ ztedevices.com
 .arabysexy.mobi
 .aranzadi.es
 .arcadewank.com
+.arcane.com
 .arcgis.com
 .arcgisonline.com
 .architectural-cadcam.com
@@ -2667,6 +2687,7 @@ ztedevices.com
 .arteldoc.com
 .arteldoc.tv
 .artemislena.eu
+.artificialanalysis.ai
 .artixlinux.org
 .artnudegalleries.com
 .artoferotica.info
@@ -2689,6 +2710,7 @@ ztedevices.com
 .asahi.com
 .asahicom.jp
 .asakonet.co.jp
+.ascelibrary.org
 .asdfg.jp
 .asebay.com
 .asexdoll.com
@@ -2751,8 +2773,11 @@ ztedevices.com
 .askstudent.com
 .askubuntu.com
 .askynz.net
+.asm.org
+.asme.org
 .asmhentai.com
 .asminternational.org
+.asmr.gay
 .asmrbuluo.com
 .asn-online.org
 .asobostudio.com
@@ -2778,6 +2803,7 @@ ztedevices.com
 .assoc-amazon.cn
 .associates-amazon.com
 .assylum.com
+.astm.org
 .asto.re
 .astrill.com
 .asus.com
@@ -3133,6 +3159,7 @@ ztedevices.com
 .avstar1.com
 .avstar2.com
 .avstar3.com
+.avstar4.com
 .avstar5.com
 .avstar6.com
 .avstar8.com
@@ -3149,11 +3176,13 @@ ztedevices.com
 .awabank.co.jp
 .awayoutgame.com
 .aweencore.com
+.awempire.com
 .awesomeent.co.kr
 .awesomeopensource.com
 .awetv.com
 .awflapp.top
 .awjq.cc
+.aws
 .aws-iot-hackathon.com
 .aws.com
 .aws.dev
@@ -3203,6 +3232,7 @@ ztedevices.com
 .azirevpn.com
 .aznude.com
 .azubu.tv
+.azure
 .azure-api.net
 .azure-devices-int.net
 .azure-devices.net
@@ -3335,6 +3365,7 @@ ztedevices.com
 .bandcamp.com
 .bandgirlz.com
 .bandisoft.com
+.bandletale.com
 .bandpage.com
 .bandwagonhost.com
 .bang-dream.com
@@ -3422,6 +3453,7 @@ ztedevices.com
 .bb-chat.tv
 .bb33.net
 .bbbaihu.vip
+.bbc
 .bbc-anal.com
 .bbc-reporting-api.app
 .bbc.co
@@ -3505,7 +3537,9 @@ ztedevices.com
 .beanfun.com
 .bearteach.com
 .beascoremodel.com
+.beastgames.com
 .beastiegals.com
+.beastphilanthropy.org
 .beastysexlinks.com
 .beastythumbs.com
 .beatbd.com
@@ -3792,6 +3826,7 @@ ztedevices.com
 .beget.cloud
 .beget.com
 .beget.de
+.beget.email
 .beget.hosting
 .beget.pro
 .beget.ru
@@ -4046,6 +4081,7 @@ ztedevices.com
 .bili999.com
 .bilibili.tv
 .bilinovel.com
+.biliplus.com
 .biliworld.com
 .bill-safe.com
 .billmelater.com
@@ -4088,6 +4124,7 @@ ztedevices.com
 .binance.vision
 .binanceapi.com
 .binancecnt.com
+.binancefuture.com
 .binanceru.net
 .binancezh.be
 .binancezh.biz
@@ -4096,12 +4133,15 @@ ztedevices.com
 .binancezh.com
 .binancezh.info
 .binancezh.ink
+.binancezh.kim
+.binancezh.link
 .binancezh.live
 .binancezh.mobi
 .binancezh.net
 .binancezh.pro
 .binancezh.sh
 .binancezh.top
+.bing
 .bing.com
 .bing.net
 .bing123.com
@@ -4112,6 +4152,7 @@ ztedevices.com
 .bingoporno.com
 .bingparachute.com
 .bingsandbox.com
+.bingstatic.com
 .bingvisualsearch.com
 .bingworld.com
 .bingx.com
@@ -4228,7 +4269,6 @@ ztedevices.com
 .blizzak-juken.jp
 .blizzard.com
 .blizzardgearstore.com
-.blob.core.windows.net
 .blockcast.it
 .blockchain.com
 .blockchair.com
@@ -4335,6 +4375,7 @@ ztedevices.com
 .blogtd.org
 .blogterest.net
 .bloodshed.net
+.bloomberg
 .bloomberg.cn
 .bloomberg.co.jp
 .bloomberg.co.kr
@@ -4408,7 +4449,10 @@ ztedevices.com
 .bmfinn.com
 .bmi.ir
 .bmia.org
+.bmj.com
 .bml.info
+.bmonkeys.net
+.bmw
 .bmw-abudhabi.com
 .bmw-adventskalender.com
 .bmw-albania.com
@@ -4834,8 +4878,10 @@ ztedevices.com
 .bokep.net
 .bokepseks.org
 .bokepvidz.com
+.boldgrid.com
 .bolehvpn.net
 .bollywoodlife.com
+.bolt.new
 .boltdns.net
 .bonbonme.com
 .bonbonsex.com
@@ -4986,6 +5032,7 @@ ztedevices.com
 .bravoteens.com
 .bravotube.net
 .bravotube.tv
+.bravotv.com
 .brawlstars.com
 .brawlstarsgame.com
 .braze.com
@@ -5019,6 +5066,7 @@ ztedevices.com
 .brid.tv
 .bridge-studio.co.uk
 .bridgebim.com
+.bridgestone
 .bridgestone-asiapacific.com
 .bridgestone-bandag.com
 .bridgestone-brand.com
@@ -5094,8 +5142,10 @@ ztedevices.com
 .brookings.edu
 .brotli.org
 .brourou.com
+.browser-intake-datadoghq.com
 .browser.kagi.com
 .browser.run
+.browserleaks.com
 .browserleaks.org
 .brucewang.net
 .brutalbdsmtube.com
@@ -5113,6 +5163,7 @@ ztedevices.com
 .bsky.network
 .bsky.social
 .bspb.ru
+.bstatic.com
 .bsw.co.jp
 .bsw.jp
 .bsxm1213.pro
@@ -5300,6 +5351,9 @@ ztedevices.com
 .bybit.biz
 .bybit.cloud
 .bybit.com
+.bybit.eu
+.bybit.kz
+.bybit.org
 .bybitglobal.com
 .bycbe.com
 .bycsi.com
@@ -5315,6 +5369,7 @@ ztedevices.com
 .byspotify.com
 .bystrobank.ru
 .bystys.tech
+.bytedapm.com
 .byteoversea.com
 .bytick.com
 .bzazi.com
@@ -5342,6 +5397,7 @@ ztedevices.com
 .cachefly.com
 .cachefly.net
 .cachinese.com
+.cachix.org
 .cacnw.com
 .cactusvpn.com
 .cad-mep.com
@@ -5381,6 +5437,7 @@ ztedevices.com
 .calgon.pt
 .calgon.ru
 .calgon.tv
+.calgoncarbon-china.com
 .calgoncarbon.com
 .calgonit.com
 .calibre-ebook.com
@@ -5404,6 +5461,7 @@ ztedevices.com
 .cambaddies.com
 .cambb.xxx
 .cambiaip.org
+.cambridge.org
 .cambridgedigital.net
 .cambridgemaths.org
 .cambridgeschoolshakespeare.com
@@ -5458,6 +5516,7 @@ ztedevices.com
 .candypleasure.com
 .cangku.moe
 .canny.io
+.canon
 .canon-cee.com
 .canon-cmos-sensors.com
 .canon-cna.com
@@ -5581,6 +5640,7 @@ ztedevices.com
 .cartoonsexfantazy.com
 .cartoontube.com
 .cartoonville.net
+.cas.org
 .casadeltibetbcn.org
 .casatibet.org.mx
 .cash.app
@@ -5704,6 +5764,7 @@ ztedevices.com
 .cdjp.org
 .cdkworkshop.com
 .cdmatech.com
+.cdn-apple.com
 .cdn-cookieyes.com
 .cdn-telegram.org
 .cdn-terapeak.com
@@ -5787,6 +5848,7 @@ ztedevices.com
 .ceramics-cadcam.com
 .cerdas.com
 .cerebras.ai
+.cern
 .cern.ch
 .cert-gib.com
 .cert-gib.ru
@@ -6131,6 +6193,7 @@ ztedevices.com
 .circle19.org
 .circlethebayfortibet.org
 .cirosantilli.com
+.cisco
 .cisco-returns.com
 .cisco-warrantyfinder.com
 .cisco.com
@@ -6212,12 +6275,15 @@ ztedevices.com
 .clannad-movie.jp
 .claravenger.com
 .clarionproject.org
+.clarity.ms
+.clarivate.com
 .clash.com
 .clashmi.app
 .clashmini.com
 .clashofclans.com
 .clashparty.org
 .clashroyale.com
+.clashroyaleapp.com
 .clashverge.dev
 .clashyun.com
 .clasporno.org
@@ -6258,6 +6324,7 @@ ztedevices.com
 .clickserve.cc-dt.com
 .clien.net
 .climate-server.com
+.cline.bot
 .clinica-tibet.ru
 .clinical-videos.com
 .clinicalkey.com
@@ -6344,6 +6411,7 @@ ztedevices.com
 .cloudproxy.app
 .cloudrobotics.com
 .cloudvolumes.com
+.cloudwp.dev
 .cloudyzgirl.com
 .cloupia.com
 .cloupia.net
@@ -6380,21 +6448,37 @@ ztedevices.com
 .cna.com.tw
 .cnabc.com
 .cnbc.com
+.cnbccouncils.com
+.cnbcfm.com
+.cnbeta.com
 .cnbeta.com.tw
+.cnbetacdn.com
 .cncrivals.com
 .cnd.org
+.cnet.co.kr
 .cnet.com
+.cnet.de
+.cnetfrance.fr
 .cnews.com.tw
 .cnineu.com
+.cnivogue.com.au
+.cnix-gov-cn.com
 .cnn.com
 .cnn.io
 .cnn.it
+.cnnamador.com
 .cnnarabic.com
+.cnnikebrand.com
 .cnnlabs.com
 .cnnmoney.ch
+.cnnmoney.com
+.cnnmoneystream.com
+.cnnpolitics.com
+.cnpmjs.org
 .cnpolitics.org
 .cnproxy.com
 .cnyes.com
+.cnzjp.xyz
 .co.tv
 .coalmetbank.ru
 .coat.co.jp
@@ -6513,6 +6597,7 @@ ztedevices.com
 .comm-verse.com
 .commandandconquer.com
 .commandarms.com
+.commandcode.ai
 .comments.app
 .commentshk.com
 .commerceos.com
@@ -6531,6 +6616,7 @@ ztedevices.com
 .compass-system.com
 .compass-systems.com
 .compass.is
+.competetft.com
 .compileheart.com
 .componentkit.org
 .compose-spec.io
@@ -6569,9 +6655,9 @@ ztedevices.com
 .contactossexoecuador.com
 .containersonaws.com
 .contechacademy.com
-.content.office.net
 .contentful.com
 .contest.com
+.context7.com
 .convio.net
 .conviva.com
 .convrgencegame.com
@@ -6800,6 +6886,7 @@ ztedevices.com
 .cts.com.tw
 .ctv.com.tw
 .ctwant.com
+.ctyun.online
 .cu.ru
 .cubeatic.com
 .cubicmotion.com
@@ -6883,7 +6970,9 @@ ztedevices.com
 .cve.org
 .cw.com.tw
 .cwcams.com
+.cxacg.com
 .cxense.com
+.cxhub.ru
 .cy22.tv
 .cyber-bay.info
 .cyber-bay.org
@@ -6898,6 +6987,7 @@ ztedevices.com
 .cyberx.com
 .cyclingnews.com
 .cygames.co.jp
+.cygames.com
 .cygames.jp
 .cygwin.com
 .cylink.pro
@@ -6944,6 +7034,7 @@ ztedevices.com
 .dadi360.com
 .dafabet.com
 .dafagood.com
+.dafahao.com
 .dafanhao-app.com
 .dafoh.org
 .daft.sex
@@ -6997,6 +7088,7 @@ ztedevices.com
 .damnhotz.com
 .damplips.com
 .dandalinvoa.com
+.dandanplay.com
 .dandanplay.net
 .dandanzan.cc
 .dandanzan.com
@@ -7128,6 +7220,7 @@ ztedevices.com
 .deasians.com
 .debank.com
 .debian.org
+.debot.ai
 .debug.com
 .debugproject.com
 .decentr.net
@@ -7180,6 +7273,7 @@ ztedevices.com
 .delicious.com
 .delicious.com.au
 .delivery-club.ru
+.dell
 .dell.ac
 .dell.am
 .dell.at
@@ -7334,6 +7428,7 @@ ztedevices.com
 .delltechnologies.com
 .delltechnologiescapital.com
 .delltechnologiesworld.com
+.delta-dubbing.online
 .deltacredit.ru
 .deluxe.com.hk
 .delvenetworks.com
@@ -7681,7 +7776,6 @@ ztedevices.com
 .disney.io
 .disney.it
 .disney.my
-.disney.my.sentry.io
 .disney.nl
 .disney.no
 .disney.ph
@@ -7731,7 +7825,6 @@ ztedevices.com
 .disneypeoplesurveys.com
 .disneyplus.bn5x.net
 .disneyplus.com
-.disneyplus.com.ssl.sc.omtrdc.net
 .disneyprivacycenter.com
 .disneyredirects.com
 .disneysrivieraresort.com
@@ -7796,7 +7889,6 @@ ztedevices.com
 .dm-event.net
 .dm530.net
 .dma.mil
-.dmc.nico
 .dmcdn.net
 .dmed.technology
 .dmgmediaprivacy.co.uk
@@ -8351,7 +8443,6 @@ ztedevices.com
 .e621.net
 .ea-anz-press.com
 .ea.com
-.ea.tt.omtrdc.net
 .eaaccess.com
 .eablackbox.com
 .eac-cdn.com
@@ -8600,6 +8691,7 @@ ztedevices.com
 .ebookforipad.com
 .ebookservice.tw
 .ebsco.com
+.ebscohost.com
 .ebtcbank.com
 .ebuyer.com
 .ebuyheadphones.com
@@ -8634,6 +8726,7 @@ ztedevices.com
 .edcity.hk
 .edditstatic.com
 .edengay.net
+.edge.steam-dns.top.comcast.net
 .edgecastcdn.net
 .edgedatg.com
 .edgefonts.net
@@ -8682,6 +8775,7 @@ ztedevices.com
 .ehwiki.org
 .eic-av.com
 .eighteen-store18x.jp
+.eilieili.cc
 .einstein.com
 .eireinikotaerukai.com
 .eisbb.com
@@ -8716,6 +8810,7 @@ ztedevices.com
 .elephanttubenew.com
 .elevenlabs.com
 .elevenlabs.io
+.elevenlabsusercontent.com
 .elgaronline.com
 .elgoog.im
 .elifesciences.org
@@ -8765,6 +8860,8 @@ ztedevices.com
 .emby.men
 .emc.com
 .emcs.org
+.emea-competitiveops.com
+.emerald.com
 .emergingsolutions.com
 .emilylau.org.hk
 .emojipedia.org
@@ -8837,6 +8934,7 @@ ztedevices.com
 .enfasmart.com
 .engadget.com
 .engagedaily.org
+.engineeringvillage.com
 .englishforeveryone.org
 .englishfromengland.co.uk
 .englishpen.org
@@ -9063,10 +9161,8 @@ ztedevices.com
 .esperanzagomez.org
 .espn.co.uk
 .espn.com
-.espn.hb.omtrdc.net
 .espn.net
 .espncdn.com
-.espndotcom.tt.omtrdc.net
 .espnqa.com
 .esports.gg
 .esposasymaridos.com
@@ -9628,6 +9724,7 @@ ztedevices.com
 .fantom.network
 .fantv.hk
 .fanyue.info
+.fanza.jp
 .fap-xxx.com
 .fap18.net
 .fap666.com
@@ -9689,10 +9786,12 @@ ztedevices.com
 .fastlane.ci
 .fastlane.tools
 .fastly-edge.com
+.fastly-insights.com
 .fastly-terrarium.com
 .fastly.com
 .fastly.io
 .fastly.net
+.fastlydns.net
 .fastlylabs.com
 .fastlylb.net
 .fastmail.com
@@ -9765,6 +9864,7 @@ ztedevices.com
 .fc2web.com
 .fcacebook.com
 .fcaebook.com
+.fce.gg
 .fcebook.com
 .fcebookk.com
 .fcfacebook.com
@@ -9782,6 +9882,7 @@ ztedevices.com
 .feacbooke.com
 .feacebook.com
 .feanonlinear.com
+.feastables.com
 .featurecam.com
 .fecbbok.com
 .fecbooc.com
@@ -9841,7 +9942,9 @@ ztedevices.com
 .ff-02.com
 .ff.im
 .ffacebook.com
+.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 .ffddff.com
+.ffe390afd658c19dcbf707e0597b846d.de
 .fffdm.com
 .fffff.at
 .fffucked.com
@@ -9857,6 +9960,7 @@ ztedevices.com
 .fgmtv.net
 .fgmtv.org
 .fhreports.net
+.fi11.com
 .fi11av1.com
 .fi11tv1.com
 .fiat24.com
@@ -10066,6 +10170,7 @@ ztedevices.com
 .flgjustice.org
 .fli8.xyz
 .flic.kr
+.flickr
 .flickr.com
 .flickr.net
 .flickrhivemind.net
@@ -10142,6 +10247,7 @@ ztedevices.com
 .fnmt.es
 .foampositeshoes.com
 .fochk.org
+.focusfeatures.com
 .focustaiwan.tw
 .focusvpn.com
 .fofg-europe.net
@@ -10164,6 +10270,7 @@ ztedevices.com
 .foolsmountain.com
 .fooooo.com
 .footprintdns.com
+.footseen.com
 .footstockings.com
 .footwear-cadcam.com
 .footwiball.com
@@ -10215,6 +10322,8 @@ ztedevices.com
 .fountmedia.io
 .fourthinternational.org
 .fourthns.systems
+.fout.jp
+.fox
 .fox-corporation.com
 .fox-news.com
 .fox.com
@@ -10878,6 +10987,7 @@ ztedevices.com
 .gamme.com.tw
 .gamousa.com
 .gandhara.ru
+.gandi.net
 .ganges.com
 .ganjing.com
 .ganjing.world
@@ -11070,6 +11180,7 @@ ztedevices.com
 .genotek.ru
 .genshin-porn.com
 .genshinh.com
+.genshinimpact.com
 .gentoo.org
 .genymotion.com
 .geobasket.ru
@@ -11298,6 +11409,7 @@ ztedevices.com
 .githubassets.com
 .githubcopilot.com
 .githubhackathon.com
+.githubhelp.com
 .githubmemory.com
 .githubnext.com
 .githubpreview.dev
@@ -11389,6 +11501,7 @@ ztedevices.com
 .gmiddle.net
 .gmll.org
 .gmnetworks.net
+.gmo
 .gmo-aozora.com
 .gmo-app.jp
 .gmo-c.jp
@@ -11419,6 +11532,7 @@ ztedevices.com
 .gmoney.org
 .gmopg.jp
 .gmosign.com
+.gmossp-sp.jp
 .gmossp.jp
 .gmp4.com
 .gmx.net
@@ -11441,7 +11555,6 @@ ztedevices.com
 .go.com
 .go.dev
 .go.jp
-.go.sony.com
 .go141.com
 .go2av.com
 .go5.dev
@@ -11455,6 +11568,7 @@ ztedevices.com
 .gobuildx.net
 .gobuyonlinestore.net
 .gockhuatviet.com
+.godaddy
 .godaddy.com
 .godaddy.net
 .godbolt.org
@@ -11860,6 +11974,8 @@ ztedevices.com
 .gopivotal.net
 .goporngate.com
 .goproxing.net
+.goq.co.jp
+.goqsystem.com
 .goragay.com
 .gordonmoore.com
 .goreforum.com
@@ -11916,6 +12032,8 @@ ztedevices.com
 .grabpussy.com
 .gradconnection.com
 .gradeuptube.com
+.grafana.com
+.grafana.net
 .grafolio.com
 .graias.com
 .graiasmovies.com
@@ -11985,6 +12103,7 @@ ztedevices.com
 .gridaware.app
 .grindr.com
 .grok.com
+.grokbot.com
 .grokipedia.com
 .grooby.com
 .groq.com
@@ -12032,6 +12151,7 @@ ztedevices.com
 .guancha.org
 .guaneryu.com
 .guangming.com.my
+.guangming.org
 .guangnianvpn.com
 .guaranitermal.com
 .guardarian.com
@@ -12039,6 +12159,7 @@ ztedevices.com
 .guardianapps.co.uk
 .guardianproject.info
 .guardster.com
+.gucci
 .gucci.com
 .guccimuseo.com
 .guccitimeless.com
@@ -12231,10 +12352,12 @@ ztedevices.com
 .hayabusa.media
 .hayday.com
 .haydaygame.com
+.hayu.com
 .hayya.ae
 .hbabit.com
 .hbfile.net
 .hbg.com
+.hbo
 .hbo-europe.com
 .hbo.ba
 .hbo.bg
@@ -12581,6 +12704,7 @@ ztedevices.com
 .hexdocs.pm
 .hexieshe.com
 .hexieshe.xyz
+.hextechmayhem.com
 .hexupload.net
 .hexxeh.net
 .hey.boo
@@ -12756,6 +12880,7 @@ ztedevices.com
 .hkptu.org
 .hkreadingcity.net
 .hkreporter.com
+.hkt
 .hkt-enterprise.com
 .hkt-eye.com
 .hkt.com
@@ -12855,6 +12980,8 @@ ztedevices.com
 .hongmaodan100.com
 .hongmeimei.com
 .hongzhi.li
+.honkaiimpact3.com
+.honkaistarrail.com
 .honnaka.jp
 .honven.xyz
 .hoodamateurs.com
@@ -12935,7 +13062,9 @@ ztedevices.com
 .hotjav.tv
 .hotladsworld.com
 .hotladyhere.com
+.hotmail
 .hotmail.co
+.hotmail.com
 .hotmail.eu
 .hotmail.net
 .hotmail.org
@@ -12978,6 +13107,7 @@ ztedevices.com
 .howtohackfacebook-account.com
 .hoxx.com
 .hoy.tv
+.hoyo.link
 .hoyolab.com
 .hoyoverse.com
 .hp-imagine.com
@@ -12988,6 +13118,7 @@ ztedevices.com
 .hp-printing.com
 .hp-webplatform.com
 .hp-ww.com
+.hp.com
 .hp.company
 .hp.io
 .hp3d.com
@@ -13010,6 +13141,7 @@ ztedevices.com
 .hpcodewarsbcn.com
 .hpcomputers.com
 .hpcomputerservices.com
+.hpconnected.com
 .hpconnected.net
 .hpconnected.org
 .hpconnected.us
@@ -13087,6 +13219,7 @@ ztedevices.com
 .hpspeaker.com
 .hpsprocket.com
 .hpsso.com
+.hpstore-china.com
 .hpstore-emea.com
 .hpstore.com
 .hpstorethailand.com
@@ -13131,6 +13264,7 @@ ztedevices.com
 .hrw.org
 .hrweb.org
 .hsappstatic.net
+.hsbc
 .hsbc-alternatives.de
 .hsbc-transactionservices.de
 .hsbc-zertifikate.de
@@ -13178,6 +13312,7 @@ ztedevices.com
 .hsex.men
 .hsex.tv
 .hsfacebook.com
+.hshsxkj.com
 .hsjp.net
 .hsm-works.com
 .hsm-xpress.com
@@ -13226,6 +13361,7 @@ ztedevices.com
 .huashangnews.com
 .huashundg.com
 .huasing.org
+.huati.cc
 .huaxia-news.com
 .huaxiabao.org
 .huaxin-lls.xyz
@@ -13269,9 +13405,7 @@ ztedevices.com
 .huloo.cc
 .huloo.tv
 .hulu.com
-.hulu.hb.omtrdc.net
 .hulu.jp
-.hulu.sc.omtrdc.net
 .hulu.tv
 .hulu.us
 .huluaction.com
@@ -13374,6 +13508,7 @@ ztedevices.com
 .i-cable.com
 .i-cablecomm.com
 .i-meihua.com
+.i-mobile.co.jp
 .i-o-u.info
 .i-part.com.tw
 .i-scmp.com
@@ -13419,6 +13554,7 @@ ztedevices.com
 .iblist.com
 .ibllc.com
 .iblogserv-f.net
+.ibm
 .ibm.com
 .ibm.eu
 .ibm.net
@@ -13438,6 +13574,7 @@ ztedevices.com
 .ibyteimg.com
 .icams.com
 .icashpassport.com.mx
+.icbcmoscow.ru
 .iccf.com
 .icdf.org.tw
 .icedrive.net
@@ -13446,6 +13583,7 @@ ztedevices.com
 .iceporn.com
 .iceporncasting.com
 .icerocket.com
+.icevirtuallibrary.com
 .icfcdn.com
 .ichat.co.in
 .ichigocandy.com
@@ -13598,6 +13736,7 @@ ztedevices.com
 .ieee-uffc.org
 .ieee-vics.org
 .ieee.ca
+.ieee.org
 .ieee.tv
 .ieeeaps.org
 .ieeecsc.org
@@ -13649,6 +13788,7 @@ ztedevices.com
 .igfw.net
 .igfw.tech
 .igi-global.com
+.igkbroker.com
 .igmg.de
 .ign.com
 .ign.jp
@@ -13779,6 +13919,7 @@ ztedevices.com
 .illawarramercury.com.au
 .illgames.jp
 .illianacomputerrecycling.com
+.illumination.com
 .illusion.co.jp
 .illusion.jp
 .illusion111.com
@@ -13842,6 +13983,7 @@ ztedevices.com
 .imago-images.com
 .imaypb.com
 .imb.org
+.imdb
 .imdb.com
 .imdb.to
 .imessage.tv
@@ -13873,6 +14015,7 @@ ztedevices.com
 .imovie.eu
 .imoviegallery.com
 .imoviestage.com
+.impact-ad.jp
 .impact.org.au
 .impactdesignhub.com
 .impalastudios.com
@@ -13951,6 +14094,7 @@ ztedevices.com
 .infocert.it
 .infoglobo.com.br
 .infolinker.com.tw
+.infoq.com
 .infoq.jp
 .informer.com
 .informs.org
@@ -13994,6 +14138,7 @@ ztedevices.com
 .insecam.org
 .inshot.cc
 .inshot.com
+.inshotapp.com
 .inside-games.jp
 .inside.com.tw
 .insidefilms.com
@@ -14066,6 +14211,7 @@ ztedevices.com
 .instituteofwar.org
 .instructables.com
 .insuyo.xyz
+.int-azure-api.net
 .intagram.com
 .intagrm.com
 .intc.com
@@ -14295,6 +14441,7 @@ ztedevices.com
 .intimateinvasions.com
 .intporn.com
 .intramuscularinjection.info
+.intuit
 .intuit-gopayment.com
 .intuit.ca
 .intuit.co.uk
@@ -14327,6 +14474,7 @@ ztedevices.com
 .ioinformatics.org
 .iole.tv
 .iooog.sbs
+.iop.org
 .ios-icloud.com
 .iosinthecar.com
 .iotinactionevents.com
@@ -14579,6 +14727,8 @@ ztedevices.com
 .ithaisex.com
 .ithome.com.tw
 .itiger.com
+.itigergrowth.com
+.itigergrowtha.com
 .itigerup.com
 .itirex.ru
 .itisatrap.org
@@ -14635,6 +14785,7 @@ ztedevices.com
 .ivacy.com
 .iverycd.com
 .ivi.ru
+.ivi.tv
 .ivicdn.tv
 .ivintageporn.com
 .ivonblog.com
@@ -14682,6 +14833,7 @@ ztedevices.com
 .jadult.net
 .jafgrown.com
 .jamaat.org
+.jamanetwork.com
 .jambotube.com
 .jamestown.org
 .jamyangnorbu.com
@@ -14746,6 +14898,8 @@ ztedevices.com
 .jav789.com
 .jav889.xyz
 .jav9999.com
+.java
+.java.com
 .java.net
 .javakiba.org
 .javbabe.net
@@ -14794,6 +14948,7 @@ ztedevices.com
 .javhard.org
 .javhaven.com
 .javhay.net
+.javhd.com
 .javhd.icu
 .javhd.pro
 .javhd.today
@@ -14945,6 +15100,7 @@ ztedevices.com
 .jgg18.xyz
 .jgoodies.com
 .jhelab.org
+.jhxl.org
 .jhzyw.xyz
 .jiangweiping.com
 .jiaochuanba25.buzz
@@ -15145,6 +15301,7 @@ ztedevices.com
 .jsdelivr.net
 .jshell.net
 .jshint.com
+.jstor.org
 .jstv51.com
 .jstv52.com
 .jstv53.com
@@ -15220,6 +15377,7 @@ ztedevices.com
 .jwpcdn.com
 .jwplatform.com
 .jwplayer.com
+.jwpltx.com
 .jwpsrv.com
 .jwt.ms
 .jyxf.net
@@ -15301,6 +15459,7 @@ ztedevices.com
 .karayou.com
 .kards.com
 .karechat.ai
+.karger.com
 .karinahart.com
 .karing.app
 .karkhung.com
@@ -15311,6 +15470,7 @@ ztedevices.com
 .karta-banka-rf.ru
 .karupsha.com
 .karupspc.com
+.kaspersky-labs.com
 .kaspersky.be
 .kaspersky.ca
 .kaspersky.co.in
@@ -15444,12 +15604,14 @@ ztedevices.com
 .killwall.com
 .kilmeadeandfriends.com
 .kimchi.tv
+.kimi.ai
 .kimogirl.cc
 .kimootoko.net
 .kimosex.com
 .kimy.com.tw
 .kindgirls.com
 .kindindianporn.com
+.kindle
 .kindle.cn
 .kindle.co.jp
 .kindle.co.uk
@@ -15534,6 +15696,7 @@ ztedevices.com
 .kktv.com.tw
 .kktv.me
 .klik.me
+.kling.ai
 .klip.me
 .kmc-av.com
 .kmdhyy.com
@@ -15642,6 +15805,7 @@ ztedevices.com
 .kucoin.com
 .kucoin.plus
 .kui.name
+.kuke.com
 .kukuku.uk
 .kum.com
 .kumagai.com
@@ -15939,7 +16103,9 @@ ztedevices.com
 .lihksnap.com
 .like-video.com
 .like.com
+.like.video
 .likee.com
+.likee.video
 .likeeapp.ru
 .likeevideo.com
 .likeevideo.ru
@@ -15952,6 +16118,9 @@ ztedevices.com
 .liliav.com
 .lilith-soft.com
 .limbopro.xyz
+.limbuscompany.global
+.limbuscompanyapi.com
+.limbuscompanycdn.org
 .limedia.tw
 .limelight.com
 .limer.tw
@@ -16114,6 +16283,7 @@ ztedevices.com
 .localbitcoins.com
 .localbitcoinschain.com
 .localdomain.ws
+.localizecdn.com
 .localizejs.com
 .localizestatus.com
 .localpresshk.com
@@ -16148,6 +16318,7 @@ ztedevices.com
 .lolesports.com
 .lolfanart.net
 .lolhentai.net
+.loli.net
 .lolibus.cc
 .lolibus.top
 .lolipop.jp
@@ -16192,6 +16363,9 @@ ztedevices.com
 .lotuslight.org.hk
 .lotuslight.org.tw
 .louisvuitton.com
+.lovable.app
+.lovable.dev
+.lovableproject.com
 .lovart.ai
 .love-sextoys.co.uk
 .love4porn.com
@@ -16270,6 +16444,7 @@ ztedevices.com
 .luke54.com
 .luke54.org
 .lululu.one
+.lunchly.com
 .lunchwithpype.com
 .luoli.info
 .luotihg-tv.buzz
@@ -16316,6 +16491,7 @@ ztedevices.com
 .m8008.com
 .ma.hao123.com
 .ma1lib.org
+.maa.plus
 .mabbank.com
 .mac-mini.com
 .mac.com
@@ -16491,6 +16667,7 @@ ztedevices.com
 .mangacopy.com
 .mangafox.com
 .mangafox.me
+.mangafuna.xyz
 .mangafunb.fun
 .mangahasu.se
 .mangahentai.me
@@ -16560,6 +16737,7 @@ ztedevices.com
 .marketingcloud.com
 .marketo.co.uk
 .marketo.com
+.marketo.net
 .marketo.tv
 .marketodesigner.com
 .marketolive.com
@@ -16849,6 +17027,7 @@ ztedevices.com
 .mdyy.de
 .me-east-1.myhuaweicloud.com
 .me-gay.com
+.me.com
 .me.me
 .meadjohnson.com
 .meadjohnson.com.hk
@@ -16900,6 +17079,7 @@ ztedevices.com
 .megacamz.com
 .megaeth.com
 .megafilmporno.com
+.megafon.cloud
 .megafon.com
 .megafon.ru
 .megafonpro.ru
@@ -16909,6 +17089,7 @@ ztedevices.com
 .megamarket.tech
 .megamon.co.kr
 .megapay.nz
+.megapbx.ru
 .megaphone.fm
 .megapornfreehd.com
 .megaporno.com.br
@@ -16917,6 +17098,7 @@ ztedevices.com
 .megarotic.com
 .megas4.com
 .megasrv.de
+.megatech-it.ru
 .megatitsminka.com
 .megaupload.com
 .megavideo.com
@@ -16983,6 +17165,7 @@ ztedevices.com
 .met-nude.com
 .meta.ai
 .meta.com
+.metaaiusercontent.com
 .metaaivm.com
 .metabora.io
 .metabrainz.org
@@ -17029,6 +17212,7 @@ ztedevices.com
 .mgo.com
 .mgoon.com
 .mgstage.com
+.mgts.ru
 .mh4u.org
 .mhcb.ru
 .mhcbr.ru
@@ -17055,7 +17239,10 @@ ztedevices.com
 .mickey.tv
 .mickybells.com
 .micoach.com
+.microad.co.jp
+.microad.jp
 .microbit.org
+.microsoft
 .microsoft-falcon.io
 .microsoft-give.com
 .microsoft-int.com
@@ -17139,6 +17326,7 @@ ztedevices.com
 .microsoftnewskids.net
 .microsoftnewskids.org
 .microsoftonline-p.com
+.microsoftonline.com
 .microsoftpartnercommunity.com
 .microsoftpartnersolutions.com
 .microsoftpersonalcontent.com
@@ -17267,6 +17455,7 @@ ztedevices.com
 .mingw.org
 .mingwatch.com
 .minhhue.net
+.mini
 .mini-abudhabi.com
 .mini-antilles.fr
 .mini-bahrain.com
@@ -17429,6 +17618,7 @@ ztedevices.com
 .minilondon.co
 .minimarkham.ca
 .minimarkham.com
+.minimax.io
 .minimoncton.ca
 .minimoncton.com
 .minimontrealcentre.ca
@@ -17458,6 +17648,7 @@ ztedevices.com
 .miniso.co
 .miniso.co.id
 .miniso.co.tz
+.miniso.com
 .miniso.com.es
 .miniso.com.gr
 .miniso.com.mx
@@ -17556,6 +17747,7 @@ ztedevices.com
 .mist.vip
 .mistral.ai
 .mistresskym.com
+.mit
 .mit.edu
 .mit.net
 .mitao.bar
@@ -17630,6 +17822,7 @@ ztedevices.com
 .mobile01.com
 .mobilefacebook.com
 .mobileicq.com
+.mobileid.ru
 .mobileinternational.com
 .mobilemarketo.com
 .mobileme.dk
@@ -17825,6 +18018,7 @@ ztedevices.com
 .moonbbs.com
 .moonbbs.info
 .moonbingo.com
+.moonshot.ai
 .mooo.com
 .moov.hk
 .moozporn.com
@@ -17966,6 +18160,9 @@ ztedevices.com
 .mray.club
 .mrbasic.com
 .mrbdsm.com
+.mrbeast.store
+.mrbeastburger.com
+.mrbeastjobs.com
 .mrbonus.com
 .mrchewsasianbeaver.com
 .mrcong.com
@@ -17987,8 +18184,11 @@ ztedevices.com
 .ms365surfaceoffer.com
 .ms4dre.com
 .msa-it.org
+.msads.net
+.msauth.net
 .mschallenge2018.com
 .msdn.com
+.msecnd.net
 .msedge.net
 .msflj.vip
 .msft.info
@@ -17999,6 +18199,7 @@ ztedevices.com
 .msfteducation.ca
 .msftncsi.com
 .msftnet.org
+.msftstatic.com
 .msgamesresearch.com
 .msgamestudios.com
 .msguancha.com
@@ -18017,6 +18218,7 @@ ztedevices.com
 .msnewskids.net
 .msnewskids.org
 .msnkids.com
+.msocdn.com
 .msocsp.com
 .msoopent.com
 .mspairlift.com
@@ -18068,6 +18270,7 @@ ztedevices.com
 .mullvad.net
 .mult34.com
 .multicurrencycashpassport.com
+.multifon.ru
 .multiply.com
 .multiplydiversity.com
 .multipornfor.me
@@ -18146,6 +18349,7 @@ ztedevices.com
 .my9nj.com
 .myaccountglobalcash.com
 .myactimes.com
+.myadx.net
 .myamateurgirls.net
 .myamateurtv.com
 .myanmar-porn.com
@@ -18354,8 +18558,6 @@ ztedevices.com
 .mytrk.link
 .mytving.com
 .mytvsuper.com
-.mytvsuperlimited.hb.omtrdc.net
-.mytvsuperlimited.sc.omtrdc.net
 .myvisaluxuryhotels.com
 .myvodafone.com.au
 .myvodafone.com.ws
@@ -18371,6 +18573,8 @@ ztedevices.com
 .myz.info
 .mzed.com
 .mzl.la
+.mzstatic.com
+.n0vadesktop.com
 .n15zev3w.shop
 .n26.com
 .n3ro.lol
@@ -18420,6 +18624,7 @@ ztedevices.com
 .namsisi.com
 .namu.wiki
 .nan-net.com
+.nano.org
 .nanonamad.com
 .nanopool.org
 .nantobank.co.jp
@@ -18456,6 +18661,7 @@ ztedevices.com
 .nationwide.com
 .nativeincolour.com.au
 .naturalvoices.com
+.nature.com
 .naturemag.org
 .naughty.com
 .naughtyamerica.com
@@ -18490,8 +18696,11 @@ ztedevices.com
 .nbcolympics.com
 .nbcsports.com
 .nbcudigitaladops.com
+.nbcumv.com
 .nbcuni.com
+.nbcunicareers.com
 .nbcuniversal.com
+.nbcuniversalprivacy.com
 .nbdh15.buzz
 .nbpicture.xyz
 .nbtvpn.com
@@ -18821,6 +19030,7 @@ ztedevices.com
 .nhentaihaven.com
 .nhentaihaven.org
 .nheos.com
+.nhk
 .nhk-ondemand.jp
 .nhk.jp
 .nhk.or.jp
@@ -18829,7 +19039,6 @@ ztedevices.com
 .nianticlabs.com
 .nic.gov
 .nic.ru
-.nic.yandex
 .niceanimegames.com
 .nicegram.app
 .nicegram.cloud
@@ -18841,6 +19050,7 @@ ztedevices.com
 .nichost.ru
 .nickscipio.com
 .nicky.xxx
+.nico
 .nico-bank.ru
 .nico.ms
 .nicochannel.jp
@@ -18869,6 +19079,7 @@ ztedevices.com
 .nijinchu.com
 .nijioma.blog
 .nijiyome.jp
+.nike
 .nike-air-max.com
 .nike-dunksb.com
 .nike-fr.com
@@ -18882,6 +19093,7 @@ ztedevices.com
 .nike.com.hk
 .nike.gy
 .nike.hk
+.nike.host
 .nike.shop
 .nike.us
 .nike.xn--hxt814e
@@ -19171,6 +19383,7 @@ ztedevices.com
 .notion.so
 .notionusercontent.com
 .nottinghampost.com
+.nousresearch.com
 .novafile.com
 .novelai.net
 .novelasia.com
@@ -19248,6 +19461,7 @@ ztedevices.com
 .ntdtv.fr
 .ntdtv.jp
 .ntdtv.kr
+.ntdtv.org
 .ntdtv.ru
 .ntdtv.se
 .ntdtvla.com
@@ -19396,7 +19610,6 @@ ztedevices.com
 .nuuvem.com
 .nuvid.com
 .nuzcom.com
-.nvda.d2.sc.omtrdc.net
 .nvdst.com
 .nverxs.xyz
 .nvidia.asia
@@ -19437,7 +19650,6 @@ ztedevices.com
 .nvidia.ro
 .nvidia.ru
 .nvidia.se
-.nvidia.tt.omtrdc.net
 .nvidia.tw
 .nvidiaforhp.com
 .nvidiagrid.net
@@ -19485,6 +19697,7 @@ ztedevices.com
 .o3o.ca
 .o3t.ru
 .o3team.ru
+.o7.com
 .oaistatic.com
 .oaistatsig.com
 .oaiusercontent.com
@@ -19544,12 +19757,17 @@ ztedevices.com
 .odysee.com
 .odysee.live
 .odysee.tv
+.oecd-ilibrary.org
 .oed.com
 .oekakiskey.com
 .oex.com
 .offbeatchina.com
 .offcloud.com
 .offerairjordanlebron.com
+.office
+.office.com
+.office.net
+.office365.com
 .office365love.com
 .office365tw.com
 .officeoftibet.com
@@ -19588,6 +19806,7 @@ ztedevices.com
 .ok.me
 .ok.ru
 .ok.xxx
+.okaapps.com
 .okayfreedom.com
 .okazudouga.tokyo
 .okbank.ru
@@ -19650,10 +19869,12 @@ ztedevices.com
 .omnitek.tv
 .omniture.com
 .omny.fm
+.omobi.cc
 .omoplanet.com
 .omorashi.jp
 .omorashi.org
 .omscr.com
+.omtrdc.net
 .omy.sg
 .on-media.ru
 .on.cc
@@ -19691,6 +19912,7 @@ ztedevices.com
 .onemoment.cc
 .onemozilla.org
 .onenote.com
+.onenote.net
 .onepornlist.com
 .onesiterip.com
 .onesto.re
@@ -19708,6 +19930,7 @@ ztedevices.com
 .onion.ly
 .onionshare.org
 .onkakao.net
+.onlime.ru
 .online-deals.net
 .online-instagram.com
 .onlineapplestore.com
@@ -19772,6 +19995,8 @@ ztedevices.com
 .open.com.hk
 .openai.com
 .openai.org
+.openaifoundation.org
+.openaimerge.com
 .openallweb.com
 .openamt.com
 .openapiplatform.com
@@ -19843,6 +20068,8 @@ ztedevices.com
 .optifine.net
 .optimumssl.com
 .opus-gaming.com
+.oracle
+.oracle.com
 .oraclecloud.com
 .oraclefoundation.org
 .oracleimg.com
@@ -19888,6 +20115,7 @@ ztedevices.com
 .osaipo.jp
 .osakamotion.net
 .osano.com
+.osapublishing.org
 .osbusiness.net
 .osdn.net
 .osfoora.com
@@ -19931,6 +20159,7 @@ ztedevices.com
 .otzo.com
 .oudoll.com
 .ouo.io
+.oup.com
 .ouplaw.com
 .our-notes.jp
 .ourdearamy.com
@@ -19950,6 +20179,7 @@ ztedevices.com
 .outingsapp.com
 .outletbeatsshop.com
 .outletnike.com
+.outlook.com
 .over-blog.com
 .over18arcade.com
 .overapple.com
@@ -19961,6 +20191,7 @@ ztedevices.com
 .overseas.weibo.com
 .overthumbs.com
 .ovi.com
+.ovid.com
 .ovpn.com
 .ow.ly
 .owind.com
@@ -19971,12 +20202,15 @@ ztedevices.com
 .owncube.com
 .owxd.xyz
 .oxfordaasc.com
+.oxfordartonline.com
+.oxfordbibliographies.com
 .oxfordclinicalpsych.com
 .oxforddnb.com
 .oxfordfirstsource.com
 .oxfordhandbooks.com
 .oxfordlawtrove.com
 .oxfordmedicine.com
+.oxfordmusiconline.com
 .oxfordpoliticstrove.com
 .oxfordre.com
 .oxfordreference.com
@@ -20086,6 +20320,7 @@ ztedevices.com
 .palmislife.com
 .paltalk.com
 .palworldgame.com
+.panasonic
 .panasonic.com
 .panasonic.jp
 .pancakeswap.finance
@@ -20330,6 +20565,7 @@ ztedevices.com
 .paywb.com
 .paywb.ru
 .payypal.com
+.payzonaecom.com
 .pbabes.com
 .pbjar1205.pro
 .pbs.org
@@ -20340,6 +20576,7 @@ ztedevices.com
 .pc.com
 .pca.st
 .pcanywhere.net
+.pccw
 .pccw.com
 .pccwglobal.com
 .pccwsolutions.com
@@ -20536,6 +20773,7 @@ ztedevices.com
 .piapro.net
 .pica-id.com
 .picacg2022.com
+.picacgp.com
 .picacgy.com
 .picacn.xyz
 .picacomic.com
@@ -20571,6 +20809,8 @@ ztedevices.com
 .pikabu.monster
 .pikhtabank.ru
 .pikpak.io
+.pikpak.me
+.pikpakdrive.com
 .piksel.com
 .pillbeatsblackfridaysale.com
 .pimg.tw
@@ -20747,11 +20987,14 @@ ztedevices.com
 .playporngame.com
 .playporngames.com
 .playpornogames.com
+.playriftbound.com
+.playruneterra.com
 .plays.com.tw
 .playsexgames.xxx
 .playsexygame.com
 .playshow.io
 .playshowtv.com
+.playstation
 .playstation.com
 .playstation.com.hk
 .playstation.net
@@ -20792,6 +21035,7 @@ ztedevices.com
 .pmates.com
 .pmem.org
 .pmem.us
+.pnas.org
 .po-kaki-to.com
 .po18.tw
 .po2b.com
@@ -20826,6 +21070,7 @@ ztedevices.com
 .pokemon-moon.com
 .pokemon-sun.com
 .pokemon-sunmoon.com
+.pokemon-unitepgame.com
 .pokemon.com
 .pokemonbank.com
 .pokemonblackwhite.com
@@ -20885,6 +21130,7 @@ ztedevices.com
 .porkahd.co
 .porkbun.com
 .porm.club
+.porn
 .porn-bokep.com
 .porn-comic.com
 .porn-discounts.com
@@ -21429,6 +21675,7 @@ ztedevices.com
 .projectcircuitbreaker.com
 .projecteuclid.org
 .projectjav.com
+.projectmoon.studio
 .projectmurphy.net
 .projectpoint.com
 .projectpoint.net
@@ -21444,6 +21691,7 @@ ztedevices.com
 .propertysex.com
 .proporn.com
 .proptiger.com
+.proquest.com
 .pros.ee
 .prosciana.com
 .proseries.com
@@ -21527,6 +21775,7 @@ ztedevices.com
 .publicsuffix.org
 .publishproxy.com
 .pubmatic.co.jp
+.pubmatic.com
 .pubu.com.tw
 .pubu.tw
 .puffin.com
@@ -21678,6 +21927,7 @@ ztedevices.com
 .qnap.com
 .qnapsupport.net
 .qobuz.com
+.qoder.com
 .qombol.com
 .qoo-app.com
 .qoo10.jp
@@ -21727,11 +21977,13 @@ ztedevices.com
 .quanben-xiaoshuo.com
 .quanben.io
 .quannengshen.org
+.quantil.com
 .quantumbooter.net
 .quantumult.app
 .quatrowireless.com
 .quatrum.com.br
 .quay.io
+.questionablequesting.com
 .questvisual.com
 .quicinc.com
 .quickbook.com.br
@@ -21785,6 +22037,9 @@ ztedevices.com
 .qwant.fr
 .qwant.it
 .qwapi.com
+.qwen.ai
+.qwen.com
+.qwenlm.ai
 .qx.net
 .qxbbs.org
 .qxvideos-cdn.com
@@ -21886,6 +22141,7 @@ ztedevices.com
 .raponlinereview.com
 .rarbg.is
 .rarbg.me
+.rarbg.to
 .rarbgaccess.org
 .rarbgaccessed.org
 .rarbgget.org
@@ -21958,6 +22214,7 @@ ztedevices.com
 .rcl07.xyz
 .rclon.com
 .rd.com
+.rdatasrv.net
 .rdb.ru
 .rdio.com
 .rdrom.ru
@@ -22090,6 +22347,7 @@ ztedevices.com
 .redditspace.com
 .redditstatic.com
 .redditstatus.com
+.reddituploads.com
 .redfaptube.com
 .redgifs.com
 .redhat.com
@@ -22133,6 +22391,7 @@ ztedevices.com
 .regiongold.com
 .registerhulu.com
 .registeridm.com
+.regprivate.ru
 .reimu.net
 .reiporno.com
 .relateiq.com
@@ -22142,6 +22401,7 @@ ztedevices.com
 .religionnews.com
 .religioustolerance.org
 .remirepo.net
+.remna.dev
 .remna.st
 .rencapbank.ru
 .renchead.com
@@ -22159,6 +22419,7 @@ ztedevices.com
 .renyurenquan.org
 .renzhe.cloud
 .repe21.com
+.replit.com
 .repo.new
 .report-megafon.ru
 .repotama.com
@@ -22228,6 +22489,7 @@ ztedevices.com
 .rferl.org
 .rfi.fr
 .rfi.my
+.rgmerch.io
 .rgpub.io
 .rhodeislandbmw.com
 .rhyw.me
@@ -22245,19 +22507,25 @@ ztedevices.com
 .rimg.com.tw
 .rinvdh7.xyz
 .riot-games.com
+.riot-store.co.kr
 .riot.com
 .riot.im
 .riot.net
+.riotcdn.com
 .riotcdn.net
+.riotesports.com
+.riotesportsdata.com
 .riotforgegames.com
 .riotgames.co.kr
 .riotgames.com
 .riotgames.info
+.riotgames.io
 .riotgames.jp
 .riotgames.net
 .riotgames.tv
 .riotpin.com
 .riotpoints.com
+.riotsports.com
 .ripple.com
 .riseup.net
 .risextube.com
@@ -22364,6 +22632,7 @@ ztedevices.com
 .roshy.tv
 .rossiyasegodnya.com
 .rostaxi.org
+.rostelecom-rb.ru
 .rostelecom.ru
 .rotten.com
 .rou.video
@@ -22392,6 +22661,7 @@ ztedevices.com
 .rs1024.com
 .rs2022.com
 .rsb.ru
+.rsc.org
 .rsdlmonitor.com
 .rsf-chinese.org
 .rsf.org
@@ -22535,6 +22805,7 @@ ztedevices.com
 .rutracker.org
 .rutracker.wiki
 .rutrecker.net
+.rutrk.org
 .rutube.ru
 .rutube.sport
 .rutubelist.ru
@@ -22555,6 +22826,7 @@ ztedevices.com
 .s-cute.com
 .s-dc-msedge.net
 .s-dragon.org
+.s-microsoft.com
 .s-msedge.net
 .s-msft.com
 .s-msn.com
@@ -22601,6 +22873,7 @@ ztedevices.com
 .saffrontech.com
 .sagabank.co.jp
 .sage-observability.tech
+.sagepub.com
 .sagernet.org
 .sahabatsetiasmartone.com
 .saiganak.com
@@ -22629,7 +22902,10 @@ ztedevices.com
 .sambhota.org
 .samebags.com
 .samokat.ru
+.samsung
 .samsung.com
+.samsungadhub.com
+.samsungads.com
 .samsungapps.com
 .samsungcloud.com
 .samsungconsent.com
@@ -22812,6 +23088,7 @@ ztedevices.com
 .schwabassetmanagement.com
 .schwabcdn.com
 .schwabplan.com
+.sci-hub.ee
 .sci-hub.it.nf
 .sci-hub.mksa.top
 .sci-hub.se
@@ -22820,6 +23097,7 @@ ztedevices.com
 .science.com
 .science.org
 .sciencedaily.com
+.sciencedirect.com
 .sciencedirectassets.com
 .sciencemag.org
 .sciencenets.com
@@ -22836,6 +23114,7 @@ ztedevices.com
 .scnsrc.me
 .scolle.net
 .scoop.sh
+.scopus.com
 .scorecardresearch.com
 .scoreclassics.com
 .scorediscounts.club
@@ -22875,6 +23154,7 @@ ztedevices.com
 .seapuff.com
 .search.com
 .search.xxx
+.searchgpt.com
 .searchlightpictures.com
 .searchtruth.com
 .searx.me
@@ -22963,6 +23243,7 @@ ztedevices.com
 .sensueel.net
 .sentry-cdn.com
 .sentry.dev
+.sentry.io
 .senzuritv.net
 .seo-dash.net
 .seodirector.ai
@@ -22992,6 +23273,7 @@ ztedevices.com
 .servicesforfree.com
 .serviceshp.com
 .servicetalk.io
+.serving-sys.com
 .serviporno.com
 .sesawe.net
 .sesawe.org
@@ -23229,6 +23511,7 @@ ztedevices.com
 .sh-xuxingda.com
 .sh83.xyz
 .shadbase.com
+.shadcn.com
 .shadeyouvpn.com
 .shadow.ma
 .shadowcomplex.com
@@ -23265,7 +23548,9 @@ ztedevices.com
 .sharebee.com
 .sharecool.org
 .sharefile.com
+.sharepoint.com
 .sharepointonline.com
+.sharethis.com
 .sharif.edu
 .sharif.ir
 .sharizelvideos.com
@@ -23310,6 +23595,7 @@ ztedevices.com
 .shenshi-cha.com
 .shenshou.org
 .shenyun.com
+.shenyun.org
 .shenyuncreations.com
 .shenyunperformingarts.org
 .shenyunshop.com
@@ -23446,6 +23732,7 @@ ztedevices.com
 .shyav.com
 .shymysex.com
 .shywifeswap.com
+.siam.org
 .sibreal.org
 .sibsoc.ru
 .siddharthasintent.org
@@ -23455,6 +23742,7 @@ ztedevices.com
 .siege-amazon.com
 .sierrafriendsoftibet.org
 .sierragames.com
+.sifangclub.com
 .sigcomm.org
 .sigmoidoscopeexam.com
 .sign.new
@@ -23594,14 +23882,15 @@ ztedevices.com
 .skillshare.com
 .skimtube.com
 .skinstrip.net
+.skinswap.com
 .skk.moe
 .skokka.com
 .sksarab.top
 .skunkgirl.cc
+.sky
 .sky.com
 .skyassets.com
 .skybet.com
-.skydrive.wns.windows.com
 .skyearth2.xyz
 .skyking.com.tw
 .skykiwi.com
@@ -23612,6 +23901,7 @@ ztedevices.com
 .skyoceanrescue.com
 .skyoceanrescue.de
 .skyoceanrescue.it
+.skype
 .skype.com
 .skype.net
 .skypeassets.com
@@ -23758,6 +24048,7 @@ ztedevices.com
 .snjulebu.com
 .snk-corp.co.jp
 .snk-corp.info
+.snkesports.com
 .snkplaymore.info
 .snmc.io
 .snopyta.org
@@ -23792,6 +24083,7 @@ ztedevices.com
 .sockslist.net
 .socrec.org
 .sod.co.jp
+.softbank
 .softbank-ipo.com
 .softbank-jp.com
 .softbank-robotics.com
@@ -23851,9 +24143,11 @@ ztedevices.com
 .sonematic.net
 .sonemic.com
 .songjianjun.com
+.songofnunu.com
 .sonicbbs.cc
 .sonidodelaesperanza.org
 .sonorousporn.com
+.sony
 .sony-africa.com
 .sony-asia.com
 .sony-europe.com
@@ -23880,6 +24174,7 @@ ztedevices.com
 .sony.co.nz
 .sony.co.th
 .sony.co.uk
+.sony.com
 .sony.com.ar
 .sony.com.au
 .sony.com.bo
@@ -23939,6 +24234,7 @@ ztedevices.com
 .sonyclassics.com
 .sonydesign.com
 .sonydna.com
+.sonyentertainmentnetwork.com
 .sonyglobalsolutions.jp
 .sonyinteractive.com
 .sonykigyo.jp
@@ -24015,6 +24311,7 @@ ztedevices.com
 .soylent.com
 .soylentnews.org
 .sp.cool
+.spacebattles.com
 .spacedesk.net
 .spaceexplored.com
 .spaceforce.mil
@@ -24044,6 +24341,7 @@ ztedevices.com
 .spb.com
 .spbexchange.ru
 .spcc-sp.com
+.spd-mgts.ru
 .speakerdeck.com
 .spearhead.kr
 .specialtyheadphones.com
@@ -24076,6 +24374,7 @@ ztedevices.com
 .spicywriter.com
 .spideroak.com
 .spiderpool.com
+.spiedigitallibrary.org
 .spiegel.de
 .spigotmc.org
 .spike.com
@@ -24118,6 +24417,8 @@ ztedevices.com
 .spring13.top
 .spring4u.info
 .springboardplatform.com
+.springer.com
+.springerlink.com
 .springernature.com
 .springwood.me
 .sprinklesapp.com
@@ -24311,6 +24612,7 @@ ztedevices.com
 .starott.com
 .starp2p.com
 .starplus.com
+.starrails.com
 .starship-ent.com
 .starsze.icu
 .start.com
@@ -24352,20 +24654,40 @@ ztedevices.com
 .stc.com.sa
 .stcroixmosquito.com
 .stcroixmosquitoproject.com
+.stdtime.gov.hk
 .stealthex.io
+.steam-api.com
 .steam-chat.com
+.steam.apac.qtlglb.com
+.steam.cdn.on.net
+.steam.cdn.orcon.net.nz
+.steam.cdn.slingshot.co.nz
+.steam.cdn.webra.ru
+.steam.eca.qtlglb.com
+.steam.naeu.qtlglb.com
+.steam.ru.qtlglb.com
+.steam.tv
 .steamcommunity.com
+.steamconnecttest.com
 .steamcontent.com
 .steamcontent.tnkjmec.com
+.steamdb.info
+.steamdeck.com
 .steamgames.com
+.steaminventoryhelper.com
 .steamladder.com
+.steamofporn.com
+.steamos.cloud
+.steampeek.hu
 .steampowered.com
 .steampowered.com.8686c.com
+.steamserver.net
 .steamstat.us
 .steamstatic.com
 .steamstatic.com.8686c.com
 .steamunlocked.net
 .steamusercontent.com
+.steamygamer.com
 .steel-storm.com
 .steelbrick.com
 .steemit.com
@@ -24373,6 +24695,7 @@ ztedevices.com
 .steezylist.com
 .steganos.com
 .steganos.net
+.stel.com
 .stellasora.global
 .stellasora.jp
 .stepchina.com
@@ -24427,7 +24750,6 @@ ztedevices.com
 .streamate.com
 .streamguys1.com
 .streamhentaimovies.com
-.streaming.mediaservices.windows.net
 .streamingdisney.net
 .streamingporn.xyz
 .streamingthe.net
@@ -24749,6 +25071,7 @@ ztedevices.com
 .t-ofp.ru
 .t-pulse.ru
 .t-splines.com
+.t-static-wv.ru
 .t-static.ru
 .t-stekovka.ru
 .t-tech.dev
@@ -24765,8 +25088,10 @@ ztedevices.com
 .t91y.com
 .taa-usa.org
 .taaze.tw
+.tabbit.ai
 .tableauxmly.com
 .tablesgenerator.com
+.taboola.com
 .tabooporn.tv
 .tabooporns.com
 .tabootube.xxx
@@ -24844,10 +25169,12 @@ ztedevices.com
 .tandberg-china.com
 .tandberg.com
 .tandf.co.uk
+.tandfonline.com
 .tanflix.com
 .tangben.com
 .tangren.us
 .tanks.gg
+.tantaly.com
 .taoil-cn.sbs
 .taoism.net
 .taolun.info
@@ -24868,6 +25195,7 @@ ztedevices.com
 .tarantool.io
 .tarantoolplus.ru
 .tardigrade.io
+.target
 .target.com
 .targetimg1.com
 .tarkov.com
@@ -24895,6 +25223,7 @@ ztedevices.com
 .taylorfrancis.com
 .tb-esim.ru
 .tb.pro
+.tb.ru
 .tbank-online.com
 .tbank.ru
 .tbcollege.org
@@ -24936,6 +25265,7 @@ ztedevices.com
 .teachmyass.com
 .teachparentstech.org
 .teamamericany.com
+.teamfighttactics.com
 .teamneedforspeed.com
 .teamskeet.com
 .teamspeak-services.com
@@ -25027,6 +25357,7 @@ ztedevices.com
 .telegraph.co.uk
 .telekom.com
 .telekom.de
+.telemundo.com
 .telerik.com
 .telesco.pe
 .telesec.de
@@ -25035,6 +25366,7 @@ ztedevices.com
 .tellapart.com
 .tellme.pw
 .tellmewhygame.com
+.tellstones.com
 .temetube.xyz
 .temp-mail.org
 .templatemonster.com
@@ -25238,6 +25570,7 @@ ztedevices.com
 .theleakbay.com
 .thelegendarystarfy.com
 .thelittleslush.com
+.themageseeker.com
 .theman.in
 .themarvelexperiencetour.com
 .themathsfactor.com
@@ -25245,6 +25578,7 @@ ztedevices.com
 .themercury.com.au
 .themessengeradelaide.com.au
 .themilfmovies.com
+.themostdangerousgames.com
 .themoviedb.org
 .thenationalpulse.com
 .thenewgirlspooping.com
@@ -25339,6 +25673,7 @@ ztedevices.com
 .thinkgeek.com
 .thinkingtaiwan.com
 .thinkofliving.com
+.thinkorswim.com
 .thinkquarterly.co.uk
 .thinkquarterly.com
 .thinkwithgoogle.com
@@ -25401,6 +25736,7 @@ ztedevices.com
 .thywords.com
 .thywords.com.tw
 .thz7.net
+.thzu.cc
 .tiananmenduizhi.com
 .tiananmenmother.org
 .tiananmenuniv.com
@@ -25522,12 +25858,18 @@ ztedevices.com
 .tiktokcdn-eu.com
 .tiktokcdn-us.com
 .tiktokcdn.com
+.tiktokd.net
+.tiktokd.org
 .tiktokeu-cdn.com
 .tiktokglobalshopv.com
 .tiktokminis.us
+.tiktokrow-cdn.com
+.tiktokshop.com
+.tiktokstaticb.com
 .tiktokv.com
 .tiktokv.eu
 .tiktokv.us
+.tiktokvapp.com
 .tiktokw.eu
 .tiktokw.us
 .tilda.cc
@@ -25551,6 +25893,7 @@ ztedevices.com
 .timestalks.com
 .timeweb.cloud
 .timeweb.com
+.timeweb.org
 .timeweb.tech
 .timewebcloud.kz
 .timi1.me
@@ -25749,6 +26092,7 @@ ztedevices.com
 .torrenty.org
 .torrentz.eu
 .torrindex.net
+.tortoisegit.org
 .tortoisesvn.net
 .torvpn.com
 .tospo-keiba.jp
@@ -25789,6 +26133,7 @@ ztedevices.com
 .tpornstars.com
 .tr-west-1.myhuaweicloud.com
 .tr.com
+.trace-flow.ru
 .tracfone.com
 .tracker.gg
 .tracker.network
@@ -25843,6 +26188,7 @@ ztedevices.com
 .trbcdn.net
 .treemall.com.tw
 .trello.com
+.trellocdn.com
 .trendmicro.com
 .trendsmap.com
 .trendyporn.com
@@ -26058,6 +26404,7 @@ ztedevices.com
 .turbogvideos.com
 .turbohide.com
 .turbopages.org
+.turborepo.dev
 .turborepo.org
 .turbotax.com
 .turbotwitter.com
@@ -26107,6 +26454,8 @@ ztedevices.com
 .tw.iqiyi.com
 .tw.weibo.com
 .tw01.org
+.tw1.ru
+.tw1.su
 .tw985.com
 .twaitter.com
 .twapperkeeper.com
@@ -26117,6 +26466,7 @@ ztedevices.com
 .twbbs.org
 .twbbs.tw
 .twblogger.com
+.twc1.net
 .twca.com.tw
 .twcomix.com
 .twcstorage.ru
@@ -26345,6 +26695,7 @@ ztedevices.com
 .ucozmedia.com
 .ucozmedia.ru
 .ucoztemplates.com
+.udacity.com
 .udemy.com
 .udemycdn.com
 .uderzo.it
@@ -26356,6 +26707,7 @@ ztedevices.com
 .udnfunlife.com
 .udomain.hk
 .udtrucksmeena.com
+.udxfpp.com
 .ueberamazon.de
 .uflash.tv
 .uforadio.com.tw
@@ -26374,6 +26726,7 @@ ztedevices.com
 .uicdn.com
 .uighur.nl
 .uighurbiz.net
+.uimserv.net
 .uiporn.com
 .uisp.com
 .ujapanesesex.com
@@ -26415,6 +26768,7 @@ ztedevices.com
 .umschool.net
 .umsoplaneta.com
 .umsoplaneta.com.br
+.un.org
 .unblock-us.com
 .unblock.cn.com
 .unblockdmm.com
@@ -26431,6 +26785,7 @@ ztedevices.com
 .underhentai.net
 .underlords.com
 .underwoodammo.com
+.undetectable.ai
 .unext-info.jp
 .unext.co.jp
 .unext.jp
@@ -26453,11 +26808,18 @@ ztedevices.com
 .unitedsocialpress.com
 .unity.com
 .unity3d.com
+.universalbeijingresort.com
+.universalhorrorunleashed.com
+.universalkidsresort.com
 .universalorlando.com
+.universalpictures.co.uk
 .universalpictures.com
+.universalpicturesathome.com
 .universalpicturesinternational.com
+.universalproductsexperiences.com
 .universalscalablefirmware.org
 .universalstudioshollywood.com
+.universalukproject.co.uk
 .universitypressscholarship.com
 .unix100.com
 .unknownspace.org
@@ -26493,6 +26855,7 @@ ztedevices.com
 .upfrontcfd.com
 .upfrontfea.com
 .upghsbc.com
+.uphe.com
 .upholdjustice.org
 .upjav.cc
 .uplay-istrip.com
@@ -26561,6 +26924,7 @@ ztedevices.com
 .usertrust.com
 .usfk.mil
 .usgs.gov
+.usj.co.jp
 .usma.edu
 .usmc.mil
 .usocctn.com
@@ -26574,6 +26938,7 @@ ztedevices.com
 .usvimosquito.com
 .usvimosquitoproject.com
 .utdstc.com
+.utopia.cool
 .utopianpal.com
 .uu-gg.com
 .uug22.com
@@ -26634,10 +26999,14 @@ ztedevices.com
 .v.ps
 .v.recipes
 .v.roucdn
+.v0.app
+.v0.com
+.v0.dev
 .v2.help
 .v2.hysteria.network
 .v2ex.co
 .v2ex.com
+.v2ex.pro
 .v2fly.org
 .v2mm.tech
 .v2ph.com
@@ -26659,6 +27028,7 @@ ztedevices.com
 .vagrantup.com
 .valeursactuelles.com
 .valor.com.br
+.valorantesports.com
 .valoreconomico.com.br
 .valorinveste.com
 .valorinveste.com.br
@@ -26820,13 +27190,17 @@ ztedevices.com
 .vepornhd.club
 .veporno.net
 .veracrypt.fr
+.vercel-analytics.com
 .vercel-dns.com
+.vercel-insights.com
 .vercel-status.com
+.vercel-storage.com
 .vercel.app
 .vercel.blog
 .vercel.com
 .vercel.dev
 .vercel.events
+.vercel.link
 .vercel.live
 .vercel.pub
 .vercel.sh
@@ -26950,6 +27324,7 @@ ztedevices.com
 .viber.co
 .viber.com
 .viber.me
+.vibes.ai
 .vica.info
 .victimsofcommunism.org
 .vid.me
@@ -27212,6 +27587,7 @@ ztedevices.com
 .visualstudio-staging.com
 .visualstudio.co
 .visualstudio.co.uk
+.visualstudio.com
 .visualstudio.eu
 .visualstudio.net
 .vital247.org
@@ -27222,6 +27598,7 @@ ztedevices.com
 .vivaldi.com
 .vivatube.com
 .vivaxnxx.com
+.vivox.com
 .vivthomas.com
 .vixen.com
 .vixengroup.com
@@ -27229,6 +27606,7 @@ ztedevices.com
 .vizvaz.com
 .vjav.com
 .vjmedia.com.hk
+.vk-analytics.ru
 .vk-apps.com
 .vk-apps.ru
 .vk-cdn.me
@@ -27324,6 +27702,7 @@ ztedevices.com
 .vmwxw.com
 .vn.hao123.com
 .vnanchoi.ca
+.vneshtbank.ru
 .vnet.link
 .vnware.net
 .voa.gov
@@ -27370,9 +27749,12 @@ ztedevices.com
 .vodafone.de
 .vodafone.it
 .vodafone.nl
+.vodafoneziggo.nl
 .voicettank.org
 .vokevr.com
 .vol.moe
+.volna.top
+.volvo
 .volvo-truck.nl
 .volvo.ca
 .volvo.com
@@ -27711,6 +28093,7 @@ ztedevices.com
 .wallproxy.com
 .wallsttv.com
 .wallzhihu.com
+.walmart
 .walmart-content.com
 .walmart.com
 .walmart.pharmacy
@@ -27840,7 +28223,9 @@ ztedevices.com
 .weareebay.com
 .wearehairy.com
 .wearn.com
+.weather
 .weather.com.hk
+.weatherchannel
 .weav.xyz
 .web-instagram.net
 .web.app
@@ -27872,7 +28257,9 @@ ztedevices.com
 .webex.de
 .webex.es
 .webex.fr
+.webflow-ext.com
 .webflow.com
+.webflow.io
 .webfreer.com
 .webgata.net
 .webgirlsonline.net
@@ -27891,6 +28278,7 @@ ztedevices.com
 .webobjects.de
 .webobjects.eu
 .webobjects.net
+.webofknowledge.com
 .webofscience.com
 .webpack.de
 .webpass.net
@@ -27900,12 +28288,16 @@ ztedevices.com
 .webs-tv.net
 .websdr.org
 .webshare.io
+.website-files.com
 .website.new
 .websitepulse.com
 .websnapr.com
+.webtm.ru
 .webtoons.com
 .webtoonscorp.com
 .webtype.com
+.webvisor.com
+.webvisor.org
 .webwarper.net
 .webworkerdaily.com
 .wechatlawsuit.com
@@ -27957,6 +28349,7 @@ ztedevices.com
 .westernunion.ru
 .westernwolves.com
 .westkit.net
+.westlaw.com
 .westpoint.edu
 .wet-ass-pussy.com
 .wetandpuffy.com
@@ -28150,7 +28543,9 @@ ztedevices.com
 .wildeberris.ru
 .wildfanny.com
 .wildfreevideos.com
+.wildriftesports.com
 .wildxxxhardcore.com
+.wiley.com
 .wiliberes.ru
 .willberiess.ru
 .willberis.ru
@@ -28159,7 +28554,11 @@ ztedevices.com
 .willyporn.com
 .wilsoncenter.org
 .wimpmusic.com
+.windows
 .windows-int.net
+.windows-ppe.net
+.windows.com
+.windows.net
 .windows.nl
 .windows8.hk
 .windowsazure.com
@@ -28170,6 +28569,7 @@ ztedevices.com
 .windowsphoneme.com
 .windowssearch.com
 .windowsuem.com
+.windowsupdate.com
 .windscribe.com
 .windsurf.build
 .windsurf.com
@@ -28223,6 +28623,7 @@ ztedevices.com
 .wixipedia.net
 .wixmp.com
 .wixsite.com
+.wixstatic.com
 .wiz-s.jp
 .wizcrafts.net
 .wjbk.org
@@ -28312,6 +28713,7 @@ ztedevices.com
 .worldofwarships.com
 .worldpopulationreview.com
 .worldpornvideos.com
+.worldscientific.com
 .worldsecureemail.com
 .worldsecuresystems.com
 .worldseriesofwarzone.com
@@ -28360,6 +28762,7 @@ ztedevices.com
 .wsjplus.com
 .wsjshop.com
 .wsjwine.com
+.wsot2022.com
 .wtbn.org
 .wtfpass.com
 .wtfpeople.com
@@ -28480,7 +28883,9 @@ ztedevices.com
 .xbookcn.net
 .xbooks.work
 .xbooru.com
+.xbox
 .xbox.co
+.xbox.com
 .xbox.eu
 .xbox.org
 .xbox360.co
@@ -28490,6 +28895,7 @@ ztedevices.com
 .xboxab.com
 .xboxgamepass.com
 .xboxgamestudios.com
+.xboxlive.com
 .xboxone.co
 .xboxone.com
 .xboxone.eu
@@ -28581,6 +28987,7 @@ ztedevices.com
 .xiaolan.me
 .xiaoma.org
 .xiaomi.eu
+.xiaomiflash.com
 .xiaoou.io
 .xiaoou.tv
 .xiaoshuobb.life
@@ -28670,6 +29077,7 @@ ztedevices.com
 .xn--203-4g6em5t.com
 .xn--204-4g6em5t.com
 .xn--205-4g6em5t.com
+.xn--2vxsp6vi4j.com
 .xn--3et96bj49ahpq.com
 .xn--4gq171p.com
 .xn--4vq475g.com
@@ -28707,11 +29115,14 @@ ztedevices.com
 .xn--b1aechhj6bof8g5a.site
 .xn--c1acbl2abdlkab1og.xn--p1ai
 .xn--cck4d8b3009a.com
+.xn--cckwcxetd
+.xn--cg4bki
 .xn--czq75pvv1aj5c.org
 .xn--d1abkf4ap.fun
 .xn--d1acpjx3f.xn--p1ai
 .xn--d1aqf.xn--p1ai
 .xn--d4ty0ojsqzfd.com
+.xn--e1aapchhekkk.xn--p1ai
 .xn--e1adjldbbpv.xn--90ais
 .xn--e1aigb.xn--p1ai
 .xn--fiq80y.hk
@@ -28743,6 +29154,7 @@ ztedevices.com
 .xn--hhr917d3fecva.xyz
 .xn--hxtr4rozx.xn--czr694b
 .xn--i2ru8q2qg.com
+.xn--jlq480n2rg
 .xn--kcrv3utim32hx9f6qe.com
 .xn--kput3imi374g.xn--hxt814e
 .xn--m1abbbgjah.lol
@@ -28775,6 +29187,7 @@ ztedevices.com
 .xn--r8jwklh769h2mc880dk1o431a.com
 .xn--r8jwklh769hk43amcfoyl3z3a.com
 .xn--ruq8a011kt6y.xn--hxt814e
+.xn--sgt856gbjl.cc
 .xn--sjqr38j.com
 .xn--tiq30f9x7a5ym3tz.com
 .xn--tkry91n.com
@@ -29115,8 +29528,10 @@ ztedevices.com
 .yaddal.tv
 .yadi.sk
 .yadori.club
+.yads.tech
 .yaeby.info
 .yaeby.pro
+.yahoo
 .yahoo-news.com.hk
 .yahoo.ae
 .yahoo.am
@@ -29280,12 +29695,15 @@ ztedevices.com
 .yamagatabank.co.jp
 .yamaguchibank.co.jp
 .yamanashibank.co.jp
+.yamaxun
 .yamaxun.cn
 .yamaxun.com
 .yammer.com
 .yamoon.club
 .yande.re
+.yandex
 .yandex-bank.net
+.yandex-metrica.ru
 .yandex-team.com
 .yandex-team.ru
 .yandex.aero
@@ -29335,10 +29753,12 @@ ztedevices.com
 .yandexdataschool.ru
 .yandexgo.com
 .yandexlyceum.ru
+.yandexmetrica.com
 .yandexwebcache.net
 .yandexwebcache.org
 .yanghengjun.com
 .yangjianli.com
+.yango-ads.com
 .yango-b2b.com
 .yango-team.com
 .yango-tech.com
@@ -29352,7 +29772,9 @@ ztedevices.com
 .yango.taxi
 .yango.tech
 .yangofellowship.com
+.yangzhi.app
 .yangzhi.org
+.yantaqu.com
 .yaohubaba.com
 .yaoimangaonline.com
 .yaoiotaku.com
@@ -29374,9 +29796,11 @@ ztedevices.com
 .yayabay.com
 .yayadizhi.xyz
 .yazhouse8.com
+.yb-payment.ru
 .yb.uncn.jp
 .yccdn.ru
 .yclients.com
+.yclients.ru
 .ycombinator.com
 .ydb.tech
 .ydn.com.tw
@@ -29470,6 +29894,7 @@ ztedevices.com
 .yoshisnewisland.com
 .yostar-pictures.co.jp
 .yostar.co.jp
+.yostar.net
 .yostarplat.com
 .yota.ru
 .yotagamer.ru
@@ -29813,6 +30238,7 @@ ztedevices.com
 .ytimg.com
 .ytn.co.kr
 .ytprivate.com
+.yuanming.net
 .yuanzhengtang.org
 .yucf.top
 .yuenuge113.xyz
@@ -29874,6 +30300,7 @@ ztedevices.com
 .zaochenbao.com
 .zaozon.com
 .zapper.fi
+.zappos
 .zapto.org
 .zarplata.ru
 .zatrahal.online
@@ -29923,6 +30350,7 @@ ztedevices.com
 .zengjinyan.org
 .zenit-card.ru
 .zenit.ru
+.zenlesszonezero.com
 .zenmate.com
 .zenmux.ai
 .zenodo.org
@@ -29979,6 +30407,7 @@ ztedevices.com
 .zi5.me
 .zibacity.com
 .ziddu.com
+.ziggo.nl
 .ziglang.org
 .zigzag.kr
 .zillionk.com

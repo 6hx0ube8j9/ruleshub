@@ -2,28 +2,15 @@
 
 # --- TYPE: FULL ---
 full,1password.drift.click
-full,adobeereg.com
 full,agb9r0ad.qllfkl.com
 full,analytics.ytt.yt
-full,angle.com.tw
 full,api-p.videomarket.jp
 full,api.waqi.info
-full,apple.com.akadns.net
-full,appleworldwidedeveloper.hb-api.omtrdc.net
-full,appleworldwidedeveloper.sc.omtrdc.net
 full,aqi.aqicn.org
-full,asahishimbun.sc.omtrdc.net
-full,assets1.xboxlive.com
-full,assets2.xboxlive.com
-full,az416426.vo.msecnd.net
-full,az668014.vo.msecnd.net
-full,az764295.vo.msecnd.net
 full,bbc.gscontxt.net
 full,bbs.boingboing.net
-full,beatselectronicsllc.tt.omtrdc.net
 full,beck-online.beck.de
 full,blizzard.nefficient.co.kr
-full,boxinc.sc.omtrdc.net
 full,bybit.ada.support
 full,cbsi.live.ott.irdeto.com
 full,cbsplaylistserver.aws.syncbak.com
@@ -31,15 +18,12 @@ full,cbsservice.aws.syncbak.com
 full,cdn-spotify-experiments.conductrics.com
 full,cdn.js7k.com
 full,cisco.evergage.com
-full,cloud.oracle.com
 full,clubhouse.pubnubapi.com
 full,community.oneplus.com
-full,configuration-lb.ls-apple.com.akadns.net
-full,courier-push-apple.com.akadns.net
+full,courses.myecnu.org
 full,crl.versign.net
 full,databank.worldbank.org
 full,datarouter.apps.netherrealm.com
-full,dc.services.visualstudio.com
 full,dl.begellhouse.com
 full,elib.maruzen.co.jp
 full,faronics.kayako.com
@@ -53,16 +37,14 @@ full,hbolb.onwardsmg.com
 full,hbounify-prod.evergent.com
 full,holoxx.f5.si
 full,hpstore.corpmerchandise.com
+full,http-intake.logs.us5.datadoghq.com
 full,hub.slarker.me
 full,i.jeded.com
 full,imperial.insendi.com
-full,lgelectronics.122.2o7.net
-full,linkedin.sc.omtrdc.net
+full,licdn.cn.cdn20.com
 full,live-patreon-marketing.pantheonsite.io
-full,login.microsoftonline.com
 full,medone-education.thieme.com
 full,muse.jhu.edu
-full,nationalaustraliaban.tt.omtrdc.net
 full,nbbb1bb7.pmhcjk.com
 full,ntp-c.colorado.edu
 full,ntp.time.nl
@@ -79,14 +61,14 @@ full,ntp7.ntp-servers.net
 full,ntppool1.time.nl
 full,ntppool2.time.nl
 full,ood.opsource.net
+full,openai.qualtrics.com
 full,practivate.adobe
 full,practivate.adobe.ipp
 full,practivate.adobe.newoa
 full,practivate.adobe.ntp
 full,public-us-pingsx.api.clonoth.com
-full,push-apple.com.akadns.net
 full,q676790b.pmhcjk.com
-full,qualcomm.sc.omtrdc.net
+full,report.ap.yandex-net.ru
 full,roovza-launches.appsflyersdk.com
 full,roovza.inapps.appsflyersdk.com
 full,roovza.launches.appsflyersdk.com
@@ -107,33 +89,29 @@ full,rsshub.rssforever.com
 full,rsshub.umzzz.com
 full,rsshub.woodland.cafe
 full,rsshub2.asailor.org
-full,rt.services.visualstudio.com
 full,sberpro.vedomosti.ru
 full,sentry.lbry.tech
-full,standchartbank.sc.omtrdc.net
-full,standchartbank.tt.omtrdc.net
 full,tesla-cdn.thron.com
-full,time.windows.com
+full,time.chu.nrc.ca
+full,time.hko.hk
+full,time.smg.gov.mo
+full,time.ufe.cz
 full,translomatic.foxfortmobile.com
 full,ubisoft.siteintercept.qualtrics.com
 full,ut1-time.colorado.edu
 full,utcnist.colorado.edu
 full,utcnist2.colorado.edu
 full,utcnist3.colorado.edu
-full,vmware.tt.omtrdc.net
-full,vscode.search.windows.net
 full,vsmarketplacebadge.apphb.com
 full,wetv.qq.com
 full,widgets.stripst.com
 full,wrds-www.wharton.upenn.edu
 full,ws.audioscrobbler.com
-full,www-cdn.icloud.com.akadns.net
 full,xbs.25mb.co.uk
 full,xbs.andrewkdinh.com
 full,xbs.eris.cc
 full,xbs.xv.rs
 full,xbsapi.cgrx.de
-full,yangzhi.app
 full,zftksc.cdn-settings.appsflyersdk.com
 full,zftksc.launches.appsflyersdk.com
 full,ztedevices.com
@@ -274,6 +252,7 @@ suffix,18comic-god.club
 suffix,18comic-god.xyz
 suffix,18comic.cc
 suffix,18comic.company
+suffix,18comic.ink
 suffix,18comic.org
 suffix,18comic.vip
 suffix,18commic.com
@@ -459,6 +438,7 @@ suffix,2lib.org
 suffix,2lipstube.com
 suffix,2mdn-cn.net
 suffix,2mdn.net
+suffix,2o7.net
 suffix,2shared.com
 suffix,2w.ru
 suffix,2waky.com
@@ -761,6 +741,7 @@ suffix,91-cg.com
 suffix,91av.one
 suffix,91avfuli.com
 suffix,91beiyong.com
+suffix,91cy.app
 suffix,91dasai.com
 suffix,91dy.club
 suffix,91fans.org
@@ -817,6 +798,7 @@ suffix,99cn.info
 suffix,99quse.cc
 suffix,99re.com
 suffix,99thz.cc
+suffix,99thz.com
 suffix,9anime.cz
 suffix,9anime.id
 suffix,9anime.to
@@ -858,6 +840,7 @@ suffix,a4k.net
 suffix,a7sex.com
 suffix,aa1141.com
 suffix,aa1142.com
+suffix,aa77kk.com
 suffix,aaagradeheadphones.com
 suffix,aaapp.cyou
 suffix,aabb1802.com
@@ -870,6 +853,7 @@ suffix,aalah.me
 suffix,aamacau.com
 suffix,aanaan.com
 suffix,aapl.tw
+suffix,aaplimg.com
 suffix,aave.com
 suffix,aavs.xyz
 suffix,abank.com.mm
@@ -981,6 +965,7 @@ suffix,acheterfollowersinstagram.com
 suffix,achievementanalytics.com
 suffix,acjj.net
 suffix,aclweb.org
+suffix,acm.org
 suffix,acmedia365.com
 suffix,acmetoy.com
 suffix,acmvalidations.com
@@ -989,6 +974,7 @@ suffix,acnw.com.au
 suffix,acousticbrainz.org
 suffix,acpica.com
 suffix,acrobat.com
+suffix,acs.org
 suffix,actalis.com
 suffix,actalis.it
 suffix,actfortibet.org
@@ -1016,12 +1002,15 @@ suffix,adcex.com
 suffix,adcommerce.tv
 suffix,addictedtocoffee.de
 suffix,addison-wesley.ch
+suffix,addthis.com
 suffix,addthiscdn.com
+suffix,addthisedge.com
 suffix,addtoany.com
 suffix,addtodropbox.com
 suffix,addyoutube.com
 suffix,adelaidebbs.com
 suffix,adelaidenow.com.au
+suffix,adfox.ru
 suffix,adgoogle.net
 suffix,adguard-dns.com
 suffix,adguard-dns.io
@@ -1123,6 +1112,7 @@ suffix,adidasusnews.com
 suffix,adinst.com
 suffix,admantx.com
 suffix,admeld.com
+suffix,admetrica.ru
 suffix,admob-cn.com
 suffix,admob.com
 suffix,adobe-aemassets-value.com
@@ -1142,6 +1132,7 @@ suffix,adobecreativityawards.com
 suffix,adobedc.net
 suffix,adobedemo.com
 suffix,adobedtm.com
+suffix,adobeereg.com
 suffix,adobeexchange.com
 suffix,adobeexperienceawards.com
 suffix,adobegov.com
@@ -1154,6 +1145,7 @@ suffix,adobeoobe.com
 suffix,adobeplatinumclub.com
 suffix,adobepress.ch
 suffix,adobeprojectm.com
+suffix,adobesc.com
 suffix,adobesign.com
 suffix,adobesigncdn.com
 suffix,adobespark.com
@@ -1174,9 +1166,11 @@ suffix,adporn.cc
 suffix,adpornu.xyz
 suffix,ads-pixiv.net
 suffix,ads-twitter.com
+suffix,adsadvisor.io
 suffix,adsense.com
 suffix,adsensecustomsearchads.com
 suffix,adsenseformobileapps.com
+suffix,adsgram.ai
 suffix,adskcloud.com
 suffix,adskcloud.net
 suffix,adskeng.net
@@ -1186,6 +1180,7 @@ suffix,adskengpr.net
 suffix,adtcc.com
 suffix,adtidy.net
 suffix,adtidy.org
+suffix,adult
 suffix,adult-doujin-free-information-bureau.officialblog.jp
 suffix,adult-h.com
 suffix,adult-home-videos.com
@@ -1215,6 +1210,7 @@ suffix,adulters.org
 suffix,adultexpo.com.tw
 suffix,adultfilmdatabase.com
 suffix,adultfreex.com
+suffix,adultfriendfinder.com
 suffix,adultgamereviews.com
 suffix,adultgames.games
 suffix,adultgames.me
@@ -1291,8 +1287,11 @@ suffix,afriboyz.com
 suffix,aga-expo.com
 suffix,agag.tw
 suffix,agdbank.com
+suffix,age.tv
+suffix,agedm.app
 suffix,agedm.org
 suffix,agedm.tv
+suffix,agefans.com
 suffix,agemys.org
 suffix,agendaweek.com
 suffix,agentclientprotocol.com
@@ -1332,6 +1331,7 @@ suffix,ai.dev
 suffix,ai.studio
 suffix,ai7995.site
 suffix,ai91porn.cc
+suffix,aiaa.org
 suffix,aiasahi.jp
 suffix,aibaobei.me
 suffix,aicoin.com
@@ -1514,6 +1514,7 @@ suffix,akacrypto.net
 suffix,akadeem.net
 suffix,akademiye.org
 suffix,akadns.com
+suffix,akadns.net
 suffix,akadns6.net
 suffix,akaeai.com
 suffix,akafms.net
@@ -1602,6 +1603,7 @@ suffix,alexanderstreet.com
 suffix,alexlur.org
 suffix,alfa.me
 suffix,alfabank.ru
+suffix,alfabank.sale
 suffix,alfabank.st
 suffix,alfadirect.ru
 suffix,alfera.com.hk
@@ -1624,7 +1626,16 @@ suffix,aliassketchbookpro.com
 suffix,aliassystems.com
 suffix,aliasvisualizationstudio.com
 suffix,aliaswavefront.com
+suffix,alibabacloud.co.in
+suffix,alibabacloud.com
+suffix,alibabacloud.com.au
+suffix,alibabacloud.com.hk
+suffix,alibabacloud.com.my
+suffix,alibabacloud.com.sg
+suffix,alibabacloud.com.tw
+suffix,alibabacloudsso.com
 suffix,alicejapan.co.jp
+suffix,alicloud.com
 suffix,aliengu.com
 suffix,alienware.ae
 suffix,alienware.at
@@ -1855,6 +1866,7 @@ suffix,amatorialesesso.com
 suffix,amatporn.com
 suffix,amatura.com
 suffix,amazingcuckold.com
+suffix,amazon
 suffix,amazon-adsystem.com
 suffix,amazon-fashions.com
 suffix,amazon-jp-recruiting.com
@@ -1944,6 +1956,7 @@ suffix,amc.com
 suffix,amcn.com
 suffix,amcnetworks.com
 suffix,amcplus.com
+suffix,amd.com
 suffix,amdfanstore.com
 suffix,amdgaming.com
 suffix,amdigital.co.uk
@@ -1986,6 +1999,7 @@ suffix,amplitude.com
 suffix,ampproject.com
 suffix,ampproject.net
 suffix,ampproject.org
+suffix,ams.org
 suffix,ams02.space
 suffix,amsterdamhotescort.com
 suffix,amsterdamluxescort.com
@@ -2053,6 +2067,7 @@ suffix,angela-merkel.de
 suffix,angelbeats.jp
 suffix,angelfire.com
 suffix,angelweb.jp
+suffix,angle.com.tw
 suffix,angola.org
 suffix,angulardart.org
 suffix,angularjs.org
@@ -2100,6 +2115,7 @@ suffix,annatam.com
 suffix,annstores.net
 suffix,anntw.com
 suffix,annualpelvicexam.com
+suffix,annualreviews.org
 suffix,anobii.com
 suffix,anon-v.com
 suffix,anon-v.lol
@@ -2261,6 +2277,7 @@ suffix,appl-e.com
 suffix,appl.com
 suffix,appl4e.com
 suffix,appla.com
+suffix,apple
 suffix,apple-cloudkit.com
 suffix,apple-darwin.com
 suffix,apple-darwin.net
@@ -2588,10 +2605,12 @@ suffix,appstore.co.id
 suffix,appstore.hk
 suffix,appstore.my
 suffix,appstore.ph
+suffix,apptracer.ru
 suffix,appule.com
 suffix,appye.com
 suffix,appyq.com
 suffix,apress.com
+suffix,aps.org
 suffix,aptoide.com
 suffix,apture.com
 suffix,apyle.com
@@ -2608,6 +2627,7 @@ suffix,arabysexy.com
 suffix,arabysexy.mobi
 suffix,aranzadi.es
 suffix,arcadewank.com
+suffix,arcane.com
 suffix,arcgis.com
 suffix,arcgisonline.com
 suffix,architectural-cadcam.com
@@ -2671,6 +2691,7 @@ suffix,artel.watch
 suffix,arteldoc.com
 suffix,arteldoc.tv
 suffix,artemislena.eu
+suffix,artificialanalysis.ai
 suffix,artixlinux.org
 suffix,artnudegalleries.com
 suffix,artoferotica.info
@@ -2693,6 +2714,7 @@ suffix,asagaku.com
 suffix,asahi.com
 suffix,asahicom.jp
 suffix,asakonet.co.jp
+suffix,ascelibrary.org
 suffix,asdfg.jp
 suffix,asebay.com
 suffix,asexdoll.com
@@ -2755,8 +2777,11 @@ suffix,asknudes.com
 suffix,askstudent.com
 suffix,askubuntu.com
 suffix,askynz.net
+suffix,asm.org
+suffix,asme.org
 suffix,asmhentai.com
 suffix,asminternational.org
+suffix,asmr.gay
 suffix,asmrbuluo.com
 suffix,asn-online.org
 suffix,asobostudio.com
@@ -2782,6 +2807,7 @@ suffix,assoass.com
 suffix,assoc-amazon.cn
 suffix,associates-amazon.com
 suffix,assylum.com
+suffix,astm.org
 suffix,asto.re
 suffix,astrill.com
 suffix,asus.com
@@ -3137,6 +3163,7 @@ suffix,avstar09.me
 suffix,avstar1.com
 suffix,avstar2.com
 suffix,avstar3.com
+suffix,avstar4.com
 suffix,avstar5.com
 suffix,avstar6.com
 suffix,avstar8.com
@@ -3153,11 +3180,13 @@ suffix,avyahoo.com
 suffix,awabank.co.jp
 suffix,awayoutgame.com
 suffix,aweencore.com
+suffix,awempire.com
 suffix,awesomeent.co.kr
 suffix,awesomeopensource.com
 suffix,awetv.com
 suffix,awflapp.top
 suffix,awjq.cc
+suffix,aws
 suffix,aws-iot-hackathon.com
 suffix,aws.com
 suffix,aws.dev
@@ -3207,6 +3236,7 @@ suffix,aziani.com
 suffix,azirevpn.com
 suffix,aznude.com
 suffix,azubu.tv
+suffix,azure
 suffix,azure-api.net
 suffix,azure-devices-int.net
 suffix,azure-devices.net
@@ -3339,6 +3369,7 @@ suffix,bandag.com
 suffix,bandcamp.com
 suffix,bandgirlz.com
 suffix,bandisoft.com
+suffix,bandletale.com
 suffix,bandpage.com
 suffix,bandwagonhost.com
 suffix,bang-dream.com
@@ -3426,6 +3457,7 @@ suffix,bazel.build
 suffix,bb-chat.tv
 suffix,bb33.net
 suffix,bbbaihu.vip
+suffix,bbc
 suffix,bbc-anal.com
 suffix,bbc-reporting-api.app
 suffix,bbc.co
@@ -3509,7 +3541,9 @@ suffix,beaconevents.com
 suffix,beanfun.com
 suffix,bearteach.com
 suffix,beascoremodel.com
+suffix,beastgames.com
 suffix,beastiegals.com
+suffix,beastphilanthropy.org
 suffix,beastysexlinks.com
 suffix,beastythumbs.com
 suffix,beatbd.com
@@ -3796,6 +3830,7 @@ suffix,beget.app
 suffix,beget.cloud
 suffix,beget.com
 suffix,beget.de
+suffix,beget.email
 suffix,beget.hosting
 suffix,beget.pro
 suffix,beget.ru
@@ -4050,6 +4085,7 @@ suffix,bili888.com
 suffix,bili999.com
 suffix,bilibili.tv
 suffix,bilinovel.com
+suffix,biliplus.com
 suffix,biliworld.com
 suffix,bill-safe.com
 suffix,billmelater.com
@@ -4092,6 +4128,7 @@ suffix,binance.us
 suffix,binance.vision
 suffix,binanceapi.com
 suffix,binancecnt.com
+suffix,binancefuture.com
 suffix,binanceru.net
 suffix,binancezh.be
 suffix,binancezh.biz
@@ -4100,12 +4137,15 @@ suffix,binancezh.co
 suffix,binancezh.com
 suffix,binancezh.info
 suffix,binancezh.ink
+suffix,binancezh.kim
+suffix,binancezh.link
 suffix,binancezh.live
 suffix,binancezh.mobi
 suffix,binancezh.net
 suffix,binancezh.pro
 suffix,binancezh.sh
 suffix,binancezh.top
+suffix,bing
 suffix,bing.com
 suffix,bing.net
 suffix,bing123.com
@@ -4116,6 +4156,7 @@ suffix,bingapistatistics.com
 suffix,bingoporno.com
 suffix,bingparachute.com
 suffix,bingsandbox.com
+suffix,bingstatic.com
 suffix,bingvisualsearch.com
 suffix,bingworld.com
 suffix,bingx.com
@@ -4232,7 +4273,6 @@ suffix,blip.tv
 suffix,blizzak-juken.jp
 suffix,blizzard.com
 suffix,blizzardgearstore.com
-suffix,blob.core.windows.net
 suffix,blockcast.it
 suffix,blockchain.com
 suffix,blockchair.com
@@ -4339,6 +4379,7 @@ suffix,blogtd.net
 suffix,blogtd.org
 suffix,blogterest.net
 suffix,bloodshed.net
+suffix,bloomberg
 suffix,bloomberg.cn
 suffix,bloomberg.co.jp
 suffix,bloomberg.co.kr
@@ -4412,7 +4453,10 @@ suffix,bmdru.com
 suffix,bmfinn.com
 suffix,bmi.ir
 suffix,bmia.org
+suffix,bmj.com
 suffix,bml.info
+suffix,bmonkeys.net
+suffix,bmw
 suffix,bmw-abudhabi.com
 suffix,bmw-adventskalender.com
 suffix,bmw-albania.com
@@ -4838,8 +4882,10 @@ suffix,boj.or.jp
 suffix,bokep.net
 suffix,bokepseks.org
 suffix,bokepvidz.com
+suffix,boldgrid.com
 suffix,bolehvpn.net
 suffix,bollywoodlife.com
+suffix,bolt.new
 suffix,boltdns.net
 suffix,bonbonme.com
 suffix,bonbonsex.com
@@ -4990,6 +5036,7 @@ suffix,bravoporn.com
 suffix,bravoteens.com
 suffix,bravotube.net
 suffix,bravotube.tv
+suffix,bravotv.com
 suffix,brawlstars.com
 suffix,brawlstarsgame.com
 suffix,braze.com
@@ -5023,6 +5070,7 @@ suffix,briarproject.org
 suffix,brid.tv
 suffix,bridge-studio.co.uk
 suffix,bridgebim.com
+suffix,bridgestone
 suffix,bridgestone-asiapacific.com
 suffix,bridgestone-bandag.com
 suffix,bridgestone-brand.com
@@ -5098,8 +5146,10 @@ suffix,bronto.com
 suffix,brookings.edu
 suffix,brotli.org
 suffix,brourou.com
+suffix,browser-intake-datadoghq.com
 suffix,browser.kagi.com
 suffix,browser.run
+suffix,browserleaks.com
 suffix,browserleaks.org
 suffix,brucewang.net
 suffix,brutalbdsmtube.com
@@ -5117,6 +5167,7 @@ suffix,bsky.chat
 suffix,bsky.network
 suffix,bsky.social
 suffix,bspb.ru
+suffix,bstatic.com
 suffix,bsw.co.jp
 suffix,bsw.jp
 suffix,bsxm1213.pro
@@ -5304,6 +5355,9 @@ suffix,bybit-global.com
 suffix,bybit.biz
 suffix,bybit.cloud
 suffix,bybit.com
+suffix,bybit.eu
+suffix,bybit.kz
+suffix,bybit.org
 suffix,bybitglobal.com
 suffix,bycbe.com
 suffix,bycsi.com
@@ -5319,6 +5373,7 @@ suffix,byrut.org
 suffix,byspotify.com
 suffix,bystrobank.ru
 suffix,bystys.tech
+suffix,bytedapm.com
 suffix,byteoversea.com
 suffix,bytick.com
 suffix,bzazi.com
@@ -5346,6 +5401,7 @@ suffix,cabletvdirectv.com
 suffix,cachefly.com
 suffix,cachefly.net
 suffix,cachinese.com
+suffix,cachix.org
 suffix,cacnw.com
 suffix,cactusvpn.com
 suffix,cad-mep.com
@@ -5385,6 +5441,7 @@ suffix,calgon.nl
 suffix,calgon.pt
 suffix,calgon.ru
 suffix,calgon.tv
+suffix,calgoncarbon-china.com
 suffix,calgoncarbon.com
 suffix,calgonit.com
 suffix,calibre-ebook.com
@@ -5408,6 +5465,7 @@ suffix,cam69.com
 suffix,cambaddies.com
 suffix,cambb.xxx
 suffix,cambiaip.org
+suffix,cambridge.org
 suffix,cambridgedigital.net
 suffix,cambridgemaths.org
 suffix,cambridgeschoolshakespeare.com
@@ -5462,6 +5520,7 @@ suffix,candycumcity.com
 suffix,candypleasure.com
 suffix,cangku.moe
 suffix,canny.io
+suffix,canon
 suffix,canon-cee.com
 suffix,canon-cmos-sensors.com
 suffix,canon-cna.com
@@ -5585,6 +5644,7 @@ suffix,cartoonscity.com
 suffix,cartoonsexfantazy.com
 suffix,cartoontube.com
 suffix,cartoonville.net
+suffix,cas.org
 suffix,casadeltibetbcn.org
 suffix,casatibet.org.mx
 suffix,cash.app
@@ -5708,6 +5768,7 @@ suffix,cdig.info
 suffix,cdjp.org
 suffix,cdkworkshop.com
 suffix,cdmatech.com
+suffix,cdn-apple.com
 suffix,cdn-cookieyes.com
 suffix,cdn-telegram.org
 suffix,cdn-terapeak.com
@@ -5791,6 +5852,7 @@ suffix,cepacol.com
 suffix,ceramics-cadcam.com
 suffix,cerdas.com
 suffix,cerebras.ai
+suffix,cern
 suffix,cern.ch
 suffix,cert-gib.com
 suffix,cert-gib.ru
@@ -6135,6 +6197,7 @@ suffix,cipfg.org
 suffix,circle19.org
 suffix,circlethebayfortibet.org
 suffix,cirosantilli.com
+suffix,cisco
 suffix,cisco-returns.com
 suffix,cisco-warrantyfinder.com
 suffix,cisco.com
@@ -6216,12 +6279,15 @@ suffix,clamwin.com
 suffix,clannad-movie.jp
 suffix,claravenger.com
 suffix,clarionproject.org
+suffix,clarity.ms
+suffix,clarivate.com
 suffix,clash.com
 suffix,clashmi.app
 suffix,clashmini.com
 suffix,clashofclans.com
 suffix,clashparty.org
 suffix,clashroyale.com
+suffix,clashroyaleapp.com
 suffix,clashverge.dev
 suffix,clashyun.com
 suffix,clasporno.org
@@ -6262,6 +6328,7 @@ suffix,clickedu.co.uk
 suffix,clickserve.cc-dt.com
 suffix,clien.net
 suffix,climate-server.com
+suffix,cline.bot
 suffix,clinica-tibet.ru
 suffix,clinical-videos.com
 suffix,clinicalkey.com
@@ -6348,6 +6415,7 @@ suffix,cloudn.me
 suffix,cloudproxy.app
 suffix,cloudrobotics.com
 suffix,cloudvolumes.com
+suffix,cloudwp.dev
 suffix,cloudyzgirl.com
 suffix,cloupia.com
 suffix,cloupia.net
@@ -6384,21 +6452,37 @@ suffix,cn6.eu
 suffix,cna.com.tw
 suffix,cnabc.com
 suffix,cnbc.com
+suffix,cnbccouncils.com
+suffix,cnbcfm.com
+suffix,cnbeta.com
 suffix,cnbeta.com.tw
+suffix,cnbetacdn.com
 suffix,cncrivals.com
 suffix,cnd.org
+suffix,cnet.co.kr
 suffix,cnet.com
+suffix,cnet.de
+suffix,cnetfrance.fr
 suffix,cnews.com.tw
 suffix,cnineu.com
+suffix,cnivogue.com.au
+suffix,cnix-gov-cn.com
 suffix,cnn.com
 suffix,cnn.io
 suffix,cnn.it
+suffix,cnnamador.com
 suffix,cnnarabic.com
+suffix,cnnikebrand.com
 suffix,cnnlabs.com
 suffix,cnnmoney.ch
+suffix,cnnmoney.com
+suffix,cnnmoneystream.com
+suffix,cnnpolitics.com
+suffix,cnpmjs.org
 suffix,cnpolitics.org
 suffix,cnproxy.com
 suffix,cnyes.com
+suffix,cnzjp.xyz
 suffix,co.tv
 suffix,coalmetbank.ru
 suffix,coat.co.jp
@@ -6517,6 +6601,7 @@ suffix,comixzilla.com
 suffix,comm-verse.com
 suffix,commandandconquer.com
 suffix,commandarms.com
+suffix,commandcode.ai
 suffix,comments.app
 suffix,commentshk.com
 suffix,commerceos.com
@@ -6535,6 +6620,7 @@ suffix,comparitech.com
 suffix,compass-system.com
 suffix,compass-systems.com
 suffix,compass.is
+suffix,competetft.com
 suffix,compileheart.com
 suffix,componentkit.org
 suffix,compose-spec.io
@@ -6573,9 +6659,9 @@ suffix,contactmagazine.net
 suffix,contactossexoecuador.com
 suffix,containersonaws.com
 suffix,contechacademy.com
-suffix,content.office.net
 suffix,contentful.com
 suffix,contest.com
+suffix,context7.com
 suffix,convio.net
 suffix,conviva.com
 suffix,convrgencegame.com
@@ -6804,6 +6890,7 @@ suffix,ctowc.org
 suffix,cts.com.tw
 suffix,ctv.com.tw
 suffix,ctwant.com
+suffix,ctyun.online
 suffix,cu.ru
 suffix,cubeatic.com
 suffix,cubicmotion.com
@@ -6887,7 +6974,9 @@ suffix,cutt.ly
 suffix,cve.org
 suffix,cw.com.tw
 suffix,cwcams.com
+suffix,cxacg.com
 suffix,cxense.com
+suffix,cxhub.ru
 suffix,cy22.tv
 suffix,cyber-bay.info
 suffix,cyber-bay.org
@@ -6902,6 +6991,7 @@ suffix,cybertrust.ne.jp
 suffix,cyberx.com
 suffix,cyclingnews.com
 suffix,cygames.co.jp
+suffix,cygames.com
 suffix,cygames.jp
 suffix,cygwin.com
 suffix,cylink.pro
@@ -6948,6 +7038,7 @@ suffix,daddyslilangel.com
 suffix,dadi360.com
 suffix,dafabet.com
 suffix,dafagood.com
+suffix,dafahao.com
 suffix,dafanhao-app.com
 suffix,dafoh.org
 suffix,daft.sex
@@ -7001,6 +7092,7 @@ suffix,damduc.org
 suffix,damnhotz.com
 suffix,damplips.com
 suffix,dandalinvoa.com
+suffix,dandanplay.com
 suffix,dandanplay.net
 suffix,dandanzan.cc
 suffix,dandanzan.com
@@ -7132,6 +7224,7 @@ suffix,dealtree.org
 suffix,deasians.com
 suffix,debank.com
 suffix,debian.org
+suffix,debot.ai
 suffix,debug.com
 suffix,debugproject.com
 suffix,decentr.net
@@ -7184,6 +7277,7 @@ suffix,delets.online
 suffix,delicious.com
 suffix,delicious.com.au
 suffix,delivery-club.ru
+suffix,dell
 suffix,dell.ac
 suffix,dell.am
 suffix,dell.at
@@ -7338,6 +7432,7 @@ suffix,delltechcenter.com
 suffix,delltechnologies.com
 suffix,delltechnologiescapital.com
 suffix,delltechnologiesworld.com
+suffix,delta-dubbing.online
 suffix,deltacredit.ru
 suffix,deluxe.com.hk
 suffix,delvenetworks.com
@@ -7685,7 +7780,6 @@ suffix,disney.in
 suffix,disney.io
 suffix,disney.it
 suffix,disney.my
-suffix,disney.my.sentry.io
 suffix,disney.nl
 suffix,disney.no
 suffix,disney.ph
@@ -7735,7 +7829,6 @@ suffix,disneynow.com
 suffix,disneypeoplesurveys.com
 suffix,disneyplus.bn5x.net
 suffix,disneyplus.com
-suffix,disneyplus.com.ssl.sc.omtrdc.net
 suffix,disneyprivacycenter.com
 suffix,disneyredirects.com
 suffix,disneysrivieraresort.com
@@ -7800,7 +7893,6 @@ suffix,dlyoutube.com
 suffix,dm-event.net
 suffix,dm530.net
 suffix,dma.mil
-suffix,dmc.nico
 suffix,dmcdn.net
 suffix,dmed.technology
 suffix,dmgmediaprivacy.co.uk
@@ -8355,7 +8447,6 @@ suffix,e53w.com
 suffix,e621.net
 suffix,ea-anz-press.com
 suffix,ea.com
-suffix,ea.tt.omtrdc.net
 suffix,eaaccess.com
 suffix,eablackbox.com
 suffix,eac-cdn.com
@@ -8604,6 +8695,7 @@ suffix,ebookee.com
 suffix,ebookforipad.com
 suffix,ebookservice.tw
 suffix,ebsco.com
+suffix,ebscohost.com
 suffix,ebtcbank.com
 suffix,ebuyer.com
 suffix,ebuyheadphones.com
@@ -8638,6 +8730,7 @@ suffix,edbi.ir
 suffix,edcity.hk
 suffix,edditstatic.com
 suffix,edengay.net
+suffix,edge.steam-dns.top.comcast.net
 suffix,edgecastcdn.net
 suffix,edgedatg.com
 suffix,edgefonts.net
@@ -8686,6 +8779,7 @@ suffix,ehv.cc
 suffix,ehwiki.org
 suffix,eic-av.com
 suffix,eighteen-store18x.jp
+suffix,eilieili.cc
 suffix,einstein.com
 suffix,eireinikotaerukai.com
 suffix,eisbb.com
@@ -8720,6 +8814,7 @@ suffix,elephanttube.com
 suffix,elephanttubenew.com
 suffix,elevenlabs.com
 suffix,elevenlabs.io
+suffix,elevenlabsusercontent.com
 suffix,elgaronline.com
 suffix,elgoog.im
 suffix,elifesciences.org
@@ -8769,6 +8864,8 @@ suffix,embs.org
 suffix,emby.men
 suffix,emc.com
 suffix,emcs.org
+suffix,emea-competitiveops.com
+suffix,emerald.com
 suffix,emergingsolutions.com
 suffix,emilylau.org.hk
 suffix,emojipedia.org
@@ -8841,6 +8938,7 @@ suffix,enfamil.pt
 suffix,enfasmart.com
 suffix,engadget.com
 suffix,engagedaily.org
+suffix,engineeringvillage.com
 suffix,englishforeveryone.org
 suffix,englishfromengland.co.uk
 suffix,englishpen.org
@@ -9067,10 +9165,8 @@ suffix,espadoldettol.com.ar
 suffix,esperanzagomez.org
 suffix,espn.co.uk
 suffix,espn.com
-suffix,espn.hb.omtrdc.net
 suffix,espn.net
 suffix,espncdn.com
-suffix,espndotcom.tt.omtrdc.net
 suffix,espnqa.com
 suffix,esports.gg
 suffix,esposasymaridos.com
@@ -9632,6 +9728,7 @@ suffix,fantom.foundation
 suffix,fantom.network
 suffix,fantv.hk
 suffix,fanyue.info
+suffix,fanza.jp
 suffix,fap-xxx.com
 suffix,fap18.net
 suffix,fap666.com
@@ -9693,10 +9790,12 @@ suffix,fastindianporn.com
 suffix,fastlane.ci
 suffix,fastlane.tools
 suffix,fastly-edge.com
+suffix,fastly-insights.com
 suffix,fastly-terrarium.com
 suffix,fastly.com
 suffix,fastly.io
 suffix,fastly.net
+suffix,fastlydns.net
 suffix,fastlylabs.com
 suffix,fastlylb.net
 suffix,fastmail.com
@@ -9769,6 +9868,7 @@ suffix,fc2ppv.tv
 suffix,fc2web.com
 suffix,fcacebook.com
 suffix,fcaebook.com
+suffix,fce.gg
 suffix,fcebook.com
 suffix,fcebookk.com
 suffix,fcfacebook.com
@@ -9786,6 +9886,7 @@ suffix,feacbook.com
 suffix,feacbooke.com
 suffix,feacebook.com
 suffix,feanonlinear.com
+suffix,feastables.com
 suffix,featurecam.com
 suffix,fecbbok.com
 suffix,fecbooc.com
@@ -9845,7 +9946,9 @@ suffix,fevernet.com
 suffix,ff-02.com
 suffix,ff.im
 suffix,ffacebook.com
+suffix,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 suffix,ffddff.com
+suffix,ffe390afd658c19dcbf707e0597b846d.de
 suffix,fffdm.com
 suffix,fffff.at
 suffix,fffucked.com
@@ -9861,6 +9964,7 @@ suffix,fgirl.ch
 suffix,fgmtv.net
 suffix,fgmtv.org
 suffix,fhreports.net
+suffix,fi11.com
 suffix,fi11av1.com
 suffix,fi11tv1.com
 suffix,fiat24.com
@@ -10070,6 +10174,7 @@ suffix,flgg.us
 suffix,flgjustice.org
 suffix,fli8.xyz
 suffix,flic.kr
+suffix,flickr
 suffix,flickr.com
 suffix,flickr.net
 suffix,flickrhivemind.net
@@ -10146,6 +10251,7 @@ suffix,fnlondon.com
 suffix,fnmt.es
 suffix,foampositeshoes.com
 suffix,fochk.org
+suffix,focusfeatures.com
 suffix,focustaiwan.tw
 suffix,focusvpn.com
 suffix,fofg-europe.net
@@ -10168,6 +10274,7 @@ suffix,foofle.com
 suffix,foolsmountain.com
 suffix,fooooo.com
 suffix,footprintdns.com
+suffix,footseen.com
 suffix,footstockings.com
 suffix,footwear-cadcam.com
 suffix,footwiball.com
@@ -10219,6 +10326,8 @@ suffix,foundationdns.org
 suffix,fountmedia.io
 suffix,fourthinternational.org
 suffix,fourthns.systems
+suffix,fout.jp
+suffix,fox
 suffix,fox-corporation.com
 suffix,fox-news.com
 suffix,fox.com
@@ -10882,6 +10991,7 @@ suffix,gamma.app
 suffix,gamme.com.tw
 suffix,gamousa.com
 suffix,gandhara.ru
+suffix,gandi.net
 suffix,ganges.com
 suffix,ganjing.com
 suffix,ganjing.world
@@ -11074,6 +11184,7 @@ suffix,genotek.health
 suffix,genotek.ru
 suffix,genshin-porn.com
 suffix,genshinh.com
+suffix,genshinimpact.com
 suffix,gentoo.org
 suffix,genymotion.com
 suffix,geobasket.ru
@@ -11302,6 +11413,7 @@ suffix,githubapp.com
 suffix,githubassets.com
 suffix,githubcopilot.com
 suffix,githubhackathon.com
+suffix,githubhelp.com
 suffix,githubmemory.com
 suffix,githubnext.com
 suffix,githubpreview.dev
@@ -11393,6 +11505,7 @@ suffix,gmiddle.com
 suffix,gmiddle.net
 suffix,gmll.org
 suffix,gmnetworks.net
+suffix,gmo
 suffix,gmo-aozora.com
 suffix,gmo-app.jp
 suffix,gmo-c.jp
@@ -11423,6 +11536,7 @@ suffix,gmodules.com
 suffix,gmoney.org
 suffix,gmopg.jp
 suffix,gmosign.com
+suffix,gmossp-sp.jp
 suffix,gmossp.jp
 suffix,gmp4.com
 suffix,gmx.net
@@ -11445,7 +11559,6 @@ suffix,go-to-zlibrary.se
 suffix,go.com
 suffix,go.dev
 suffix,go.jp
-suffix,go.sony.com
 suffix,go141.com
 suffix,go2av.com
 suffix,go5.dev
@@ -11459,6 +11572,7 @@ suffix,goblox.com
 suffix,gobuildx.net
 suffix,gobuyonlinestore.net
 suffix,gockhuatviet.com
+suffix,godaddy
 suffix,godaddy.com
 suffix,godaddy.net
 suffix,godbolt.org
@@ -11864,6 +11978,8 @@ suffix,gopivotal.com
 suffix,gopivotal.net
 suffix,goporngate.com
 suffix,goproxing.net
+suffix,goq.co.jp
+suffix,goqsystem.com
 suffix,goragay.com
 suffix,gordonmoore.com
 suffix,goreforum.com
@@ -11920,6 +12036,8 @@ suffix,grabhentai.com
 suffix,grabpussy.com
 suffix,gradconnection.com
 suffix,gradeuptube.com
+suffix,grafana.com
+suffix,grafana.net
 suffix,grafolio.com
 suffix,graias.com
 suffix,graiasmovies.com
@@ -11989,6 +12107,7 @@ suffix,greginhollywood.com
 suffix,gridaware.app
 suffix,grindr.com
 suffix,grok.com
+suffix,grokbot.com
 suffix,grokipedia.com
 suffix,grooby.com
 suffix,groq.com
@@ -12036,6 +12155,7 @@ suffix,guambmw.com
 suffix,guancha.org
 suffix,guaneryu.com
 suffix,guangming.com.my
+suffix,guangming.org
 suffix,guangnianvpn.com
 suffix,guaranitermal.com
 suffix,guardarian.com
@@ -12043,6 +12163,7 @@ suffix,guardianapis.com
 suffix,guardianapps.co.uk
 suffix,guardianproject.info
 suffix,guardster.com
+suffix,gucci
 suffix,gucci.com
 suffix,guccimuseo.com
 suffix,guccitimeless.com
@@ -12235,10 +12356,12 @@ suffix,hayabusa.io
 suffix,hayabusa.media
 suffix,hayday.com
 suffix,haydaygame.com
+suffix,hayu.com
 suffix,hayya.ae
 suffix,hbabit.com
 suffix,hbfile.net
 suffix,hbg.com
+suffix,hbo
 suffix,hbo-europe.com
 suffix,hbo.ba
 suffix,hbo.bg
@@ -12585,6 +12708,7 @@ suffix,hexatronik.com
 suffix,hexdocs.pm
 suffix,hexieshe.com
 suffix,hexieshe.xyz
+suffix,hextechmayhem.com
 suffix,hexupload.net
 suffix,hexxeh.net
 suffix,hey.boo
@@ -12760,6 +12884,7 @@ suffix,hkporn.net
 suffix,hkptu.org
 suffix,hkreadingcity.net
 suffix,hkreporter.com
+suffix,hkt
 suffix,hkt-enterprise.com
 suffix,hkt-eye.com
 suffix,hkt.com
@@ -12859,6 +12984,8 @@ suffix,hongkongpost.gov.hk
 suffix,hongmaodan100.com
 suffix,hongmeimei.com
 suffix,hongzhi.li
+suffix,honkaiimpact3.com
+suffix,honkaistarrail.com
 suffix,honnaka.jp
 suffix,honven.xyz
 suffix,hoodamateurs.com
@@ -12939,7 +13066,9 @@ suffix,hotindianxxxsex.com
 suffix,hotjav.tv
 suffix,hotladsworld.com
 suffix,hotladyhere.com
+suffix,hotmail
 suffix,hotmail.co
+suffix,hotmail.com
 suffix,hotmail.eu
 suffix,hotmail.net
 suffix,hotmail.org
@@ -12982,6 +13111,7 @@ suffix,howtogetmo.co.uk
 suffix,howtohackfacebook-account.com
 suffix,hoxx.com
 suffix,hoy.tv
+suffix,hoyo.link
 suffix,hoyolab.com
 suffix,hoyoverse.com
 suffix,hp-imagine.com
@@ -12992,6 +13122,7 @@ suffix,hp-mns.com
 suffix,hp-printing.com
 suffix,hp-webplatform.com
 suffix,hp-ww.com
+suffix,hp.com
 suffix,hp.company
 suffix,hp.io
 suffix,hp3d.com
@@ -13014,6 +13145,7 @@ suffix,hpcmw.net
 suffix,hpcodewarsbcn.com
 suffix,hpcomputers.com
 suffix,hpcomputerservices.com
+suffix,hpconnected.com
 suffix,hpconnected.net
 suffix,hpconnected.org
 suffix,hpconnected.us
@@ -13091,6 +13223,7 @@ suffix,hpsoftware.com
 suffix,hpspeaker.com
 suffix,hpsprocket.com
 suffix,hpsso.com
+suffix,hpstore-china.com
 suffix,hpstore-emea.com
 suffix,hpstore.com
 suffix,hpstorethailand.com
@@ -13135,6 +13268,7 @@ suffix,hrtsea.com
 suffix,hrw.org
 suffix,hrweb.org
 suffix,hsappstatic.net
+suffix,hsbc
 suffix,hsbc-alternatives.de
 suffix,hsbc-transactionservices.de
 suffix,hsbc-zertifikate.de
@@ -13182,6 +13316,7 @@ suffix,hsex.icu
 suffix,hsex.men
 suffix,hsex.tv
 suffix,hsfacebook.com
+suffix,hshsxkj.com
 suffix,hsjp.net
 suffix,hsm-works.com
 suffix,hsm-xpress.com
@@ -13230,6 +13365,7 @@ suffix,huarun.win
 suffix,huashangnews.com
 suffix,huashundg.com
 suffix,huasing.org
+suffix,huati.cc
 suffix,huaxia-news.com
 suffix,huaxiabao.org
 suffix,huaxin-lls.xyz
@@ -13273,9 +13409,7 @@ suffix,hulkshare.com
 suffix,huloo.cc
 suffix,huloo.tv
 suffix,hulu.com
-suffix,hulu.hb.omtrdc.net
 suffix,hulu.jp
-suffix,hulu.sc.omtrdc.net
 suffix,hulu.tv
 suffix,hulu.us
 suffix,huluaction.com
@@ -13378,6 +13512,7 @@ suffix,i-book.net
 suffix,i-cable.com
 suffix,i-cablecomm.com
 suffix,i-meihua.com
+suffix,i-mobile.co.jp
 suffix,i-o-u.info
 suffix,i-part.com.tw
 suffix,i-scmp.com
@@ -13423,6 +13558,7 @@ suffix,ibkrguides.com
 suffix,iblist.com
 suffix,ibllc.com
 suffix,iblogserv-f.net
+suffix,ibm
 suffix,ibm.com
 suffix,ibm.eu
 suffix,ibm.net
@@ -13442,6 +13578,7 @@ suffix,ibytedtos.com
 suffix,ibyteimg.com
 suffix,icams.com
 suffix,icashpassport.com.mx
+suffix,icbcmoscow.ru
 suffix,iccf.com
 suffix,icdf.org.tw
 suffix,icedrive.net
@@ -13450,6 +13587,7 @@ suffix,icegaytube.tv
 suffix,iceporn.com
 suffix,iceporncasting.com
 suffix,icerocket.com
+suffix,icevirtuallibrary.com
 suffix,icfcdn.com
 suffix,ichat.co.in
 suffix,ichigocandy.com
@@ -13602,6 +13740,7 @@ suffix,ieee-tems.org
 suffix,ieee-uffc.org
 suffix,ieee-vics.org
 suffix,ieee.ca
+suffix,ieee.org
 suffix,ieee.tv
 suffix,ieeeaps.org
 suffix,ieeecsc.org
@@ -13653,6 +13792,7 @@ suffix,igetnaughty.com
 suffix,igfw.net
 suffix,igfw.tech
 suffix,igi-global.com
+suffix,igkbroker.com
 suffix,igmg.de
 suffix,ign.com
 suffix,ign.jp
@@ -13783,6 +13923,7 @@ suffix,ilife.wang
 suffix,illawarramercury.com.au
 suffix,illgames.jp
 suffix,illianacomputerrecycling.com
+suffix,illumination.com
 suffix,illusion.co.jp
 suffix,illusion.jp
 suffix,illusion111.com
@@ -13846,6 +13987,7 @@ suffix,imagineecommerce.com
 suffix,imago-images.com
 suffix,imaypb.com
 suffix,imb.org
+suffix,imdb
 suffix,imdb.com
 suffix,imdb.to
 suffix,imessage.tv
@@ -13877,6 +14019,7 @@ suffix,imore.com
 suffix,imovie.eu
 suffix,imoviegallery.com
 suffix,imoviestage.com
+suffix,impact-ad.jp
 suffix,impact.org.au
 suffix,impactdesignhub.com
 suffix,impalastudios.com
@@ -13955,6 +14098,7 @@ suffix,infocert.digital
 suffix,infocert.it
 suffix,infoglobo.com.br
 suffix,infolinker.com.tw
+suffix,infoq.com
 suffix,infoq.jp
 suffix,informer.com
 suffix,informs.org
@@ -13998,6 +14142,7 @@ suffix,insder.co
 suffix,insecam.org
 suffix,inshot.cc
 suffix,inshot.com
+suffix,inshotapp.com
 suffix,inside-games.jp
 suffix,inside.com.tw
 suffix,insidefilms.com
@@ -14070,6 +14215,7 @@ suffix,institut-tibetain.org
 suffix,instituteofwar.org
 suffix,instructables.com
 suffix,insuyo.xyz
+suffix,int-azure-api.net
 suffix,intagram.com
 suffix,intagrm.com
 suffix,intc.com
@@ -14299,6 +14445,7 @@ suffix,inthenameofconfuciusmovie.com
 suffix,intimateinvasions.com
 suffix,intporn.com
 suffix,intramuscularinjection.info
+suffix,intuit
 suffix,intuit-gopayment.com
 suffix,intuit.ca
 suffix,intuit.co.uk
@@ -14331,6 +14478,7 @@ suffix,ioffergift.com
 suffix,ioinformatics.org
 suffix,iole.tv
 suffix,iooog.sbs
+suffix,iop.org
 suffix,ios-icloud.com
 suffix,iosinthecar.com
 suffix,iotinactionevents.com
@@ -14583,6 +14731,8 @@ suffix,itgonglun.com
 suffix,ithaisex.com
 suffix,ithome.com.tw
 suffix,itiger.com
+suffix,itigergrowth.com
+suffix,itigergrowtha.com
 suffix,itigerup.com
 suffix,itirex.ru
 suffix,itisatrap.org
@@ -14639,6 +14789,7 @@ suffix,iutunes.com
 suffix,ivacy.com
 suffix,iverycd.com
 suffix,ivi.ru
+suffix,ivi.tv
 suffix,ivicdn.tv
 suffix,ivintageporn.com
 suffix,ivonblog.com
@@ -14686,6 +14837,7 @@ suffix,jade-net-home.com
 suffix,jadult.net
 suffix,jafgrown.com
 suffix,jamaat.org
+suffix,jamanetwork.com
 suffix,jambotube.com
 suffix,jamestown.org
 suffix,jamyangnorbu.com
@@ -14750,6 +14902,8 @@ suffix,jav777.cc
 suffix,jav789.com
 suffix,jav889.xyz
 suffix,jav9999.com
+suffix,java
+suffix,java.com
 suffix,java.net
 suffix,javakiba.org
 suffix,javbabe.net
@@ -14798,6 +14952,7 @@ suffix,javhard.net
 suffix,javhard.org
 suffix,javhaven.com
 suffix,javhay.net
+suffix,javhd.com
 suffix,javhd.icu
 suffix,javhd.pro
 suffix,javhd.today
@@ -14949,6 +15104,7 @@ suffix,jfrog.org
 suffix,jgg18.xyz
 suffix,jgoodies.com
 suffix,jhelab.org
+suffix,jhxl.org
 suffix,jhzyw.xyz
 suffix,jiangweiping.com
 suffix,jiaochuanba25.buzz
@@ -15149,6 +15305,7 @@ suffix,jsdelivr.com
 suffix,jsdelivr.net
 suffix,jshell.net
 suffix,jshint.com
+suffix,jstor.org
 suffix,jstv51.com
 suffix,jstv52.com
 suffix,jstv53.com
@@ -15224,6 +15381,7 @@ suffix,jword.jp
 suffix,jwpcdn.com
 suffix,jwplatform.com
 suffix,jwplayer.com
+suffix,jwpltx.com
 suffix,jwpsrv.com
 suffix,jwt.ms
 suffix,jyxf.net
@@ -15305,6 +15463,7 @@ suffix,karanpc.com
 suffix,karayou.com
 suffix,kards.com
 suffix,karechat.ai
+suffix,karger.com
 suffix,karinahart.com
 suffix,karing.app
 suffix,karkhung.com
@@ -15315,6 +15474,7 @@ suffix,karmapa.org
 suffix,karta-banka-rf.ru
 suffix,karupsha.com
 suffix,karupspc.com
+suffix,kaspersky-labs.com
 suffix,kaspersky.be
 suffix,kaspersky.ca
 suffix,kaspersky.co.in
@@ -15448,12 +15608,14 @@ suffix,killercb.ru
 suffix,killwall.com
 suffix,kilmeadeandfriends.com
 suffix,kimchi.tv
+suffix,kimi.ai
 suffix,kimogirl.cc
 suffix,kimootoko.net
 suffix,kimosex.com
 suffix,kimy.com.tw
 suffix,kindgirls.com
 suffix,kindindianporn.com
+suffix,kindle
 suffix,kindle.cn
 suffix,kindle.co.jp
 suffix,kindle.co.uk
@@ -15538,6 +15700,7 @@ suffix,kktix.com
 suffix,kktv.com.tw
 suffix,kktv.me
 suffix,klik.me
+suffix,kling.ai
 suffix,klip.me
 suffix,kmc-av.com
 suffix,kmdhyy.com
@@ -15646,6 +15809,7 @@ suffix,kubernetes.io
 suffix,kucoin.com
 suffix,kucoin.plus
 suffix,kui.name
+suffix,kuke.com
 suffix,kukuku.uk
 suffix,kum.com
 suffix,kumagai.com
@@ -15943,7 +16107,9 @@ suffix,lihkg.com
 suffix,lihksnap.com
 suffix,like-video.com
 suffix,like.com
+suffix,like.video
 suffix,likee.com
+suffix,likee.video
 suffix,likeeapp.ru
 suffix,likeevideo.com
 suffix,likeevideo.ru
@@ -15956,6 +16122,9 @@ suffix,lilhumpers.com
 suffix,liliav.com
 suffix,lilith-soft.com
 suffix,limbopro.xyz
+suffix,limbuscompany.global
+suffix,limbuscompanyapi.com
+suffix,limbuscompanycdn.org
 suffix,limedia.tw
 suffix,limelight.com
 suffix,limer.tw
@@ -16118,6 +16287,7 @@ suffix,lobstertube.com
 suffix,localbitcoins.com
 suffix,localbitcoinschain.com
 suffix,localdomain.ws
+suffix,localizecdn.com
 suffix,localizejs.com
 suffix,localizestatus.com
 suffix,localpresshk.com
@@ -16152,6 +16322,7 @@ suffix,lolespor.com
 suffix,lolesports.com
 suffix,lolfanart.net
 suffix,lolhentai.net
+suffix,loli.net
 suffix,lolibus.cc
 suffix,lolibus.top
 suffix,lolipop.jp
@@ -16196,6 +16367,9 @@ suffix,lotsawahouse.org
 suffix,lotuslight.org.hk
 suffix,lotuslight.org.tw
 suffix,louisvuitton.com
+suffix,lovable.app
+suffix,lovable.dev
+suffix,lovableproject.com
 suffix,lovart.ai
 suffix,love-sextoys.co.uk
 suffix,love4porn.com
@@ -16274,6 +16448,7 @@ suffix,ludepress.com
 suffix,luke54.com
 suffix,luke54.org
 suffix,lululu.one
+suffix,lunchly.com
 suffix,lunchwithpype.com
 suffix,luoli.info
 suffix,luotihg-tv.buzz
@@ -16320,6 +16495,7 @@ suffix,m5ir5np1.shop
 suffix,m8008.com
 suffix,ma.hao123.com
 suffix,ma1lib.org
+suffix,maa.plus
 suffix,mabbank.com
 suffix,mac-mini.com
 suffix,mac.com
@@ -16495,6 +16671,7 @@ suffix,mangabz.com
 suffix,mangacopy.com
 suffix,mangafox.com
 suffix,mangafox.me
+suffix,mangafuna.xyz
 suffix,mangafunb.fun
 suffix,mangahasu.se
 suffix,mangahentai.me
@@ -16564,6 +16741,7 @@ suffix,marketing-nirvana.com
 suffix,marketingcloud.com
 suffix,marketo.co.uk
 suffix,marketo.com
+suffix,marketo.net
 suffix,marketo.tv
 suffix,marketodesigner.com
 suffix,marketolive.com
@@ -16853,6 +17031,7 @@ suffix,mdtt-tv.sbs
 suffix,mdyy.de
 suffix,me-east-1.myhuaweicloud.com
 suffix,me-gay.com
+suffix,me.com
 suffix,me.me
 suffix,meadjohnson.com
 suffix,meadjohnson.com.hk
@@ -16904,6 +17083,7 @@ suffix,megaad.nz
 suffix,megacamz.com
 suffix,megaeth.com
 suffix,megafilmporno.com
+suffix,megafon.cloud
 suffix,megafon.com
 suffix,megafon.ru
 suffix,megafonpro.ru
@@ -16913,6 +17093,7 @@ suffix,megamarket.ru
 suffix,megamarket.tech
 suffix,megamon.co.kr
 suffix,megapay.nz
+suffix,megapbx.ru
 suffix,megaphone.fm
 suffix,megapornfreehd.com
 suffix,megaporno.com.br
@@ -16921,6 +17102,7 @@ suffix,megaproxy.com
 suffix,megarotic.com
 suffix,megas4.com
 suffix,megasrv.de
+suffix,megatech-it.ru
 suffix,megatitsminka.com
 suffix,megaupload.com
 suffix,megavideo.com
@@ -16987,6 +17169,7 @@ suffix,messytube.com
 suffix,met-nude.com
 suffix,meta.ai
 suffix,meta.com
+suffix,metaaiusercontent.com
 suffix,metaaivm.com
 suffix,metabora.io
 suffix,metabrainz.org
@@ -17033,6 +17216,7 @@ suffix,mgo-images.com
 suffix,mgo.com
 suffix,mgoon.com
 suffix,mgstage.com
+suffix,mgts.ru
 suffix,mh4u.org
 suffix,mhcb.ru
 suffix,mhcbr.ru
@@ -17059,7 +17243,10 @@ suffix,michinokubank.co.jp
 suffix,mickey.tv
 suffix,mickybells.com
 suffix,micoach.com
+suffix,microad.co.jp
+suffix,microad.jp
 suffix,microbit.org
+suffix,microsoft
 suffix,microsoft-falcon.io
 suffix,microsoft-give.com
 suffix,microsoft-int.com
@@ -17143,6 +17330,7 @@ suffix,microsoftnewskids.com
 suffix,microsoftnewskids.net
 suffix,microsoftnewskids.org
 suffix,microsoftonline-p.com
+suffix,microsoftonline.com
 suffix,microsoftpartnercommunity.com
 suffix,microsoftpartnersolutions.com
 suffix,microsoftpersonalcontent.com
@@ -17271,6 +17459,7 @@ suffix,mingshengbao.com
 suffix,mingw.org
 suffix,mingwatch.com
 suffix,minhhue.net
+suffix,mini
 suffix,mini-abudhabi.com
 suffix,mini-antilles.fr
 suffix,mini-bahrain.com
@@ -17433,6 +17622,7 @@ suffix,minilondon.ca
 suffix,minilondon.co
 suffix,minimarkham.ca
 suffix,minimarkham.com
+suffix,minimax.io
 suffix,minimoncton.ca
 suffix,minimoncton.com
 suffix,minimontrealcentre.ca
@@ -17462,6 +17652,7 @@ suffix,miniso.ca
 suffix,miniso.co
 suffix,miniso.co.id
 suffix,miniso.co.tz
+suffix,miniso.com
 suffix,miniso.com.es
 suffix,miniso.com.gr
 suffix,miniso.com.mx
@@ -17560,6 +17751,7 @@ suffix,misskeyusercontent.jp
 suffix,mist.vip
 suffix,mistral.ai
 suffix,mistresskym.com
+suffix,mit
 suffix,mit.edu
 suffix,mit.net
 suffix,mitao.bar
@@ -17634,6 +17826,7 @@ suffix,mobile.de
 suffix,mobile01.com
 suffix,mobilefacebook.com
 suffix,mobileicq.com
+suffix,mobileid.ru
 suffix,mobileinternational.com
 suffix,mobilemarketo.com
 suffix,mobileme.dk
@@ -17829,6 +18022,7 @@ suffix,moon.fm
 suffix,moonbbs.com
 suffix,moonbbs.info
 suffix,moonbingo.com
+suffix,moonshot.ai
 suffix,mooo.com
 suffix,moov.hk
 suffix,moozporn.com
@@ -17970,6 +18164,9 @@ suffix,mradx.net
 suffix,mray.club
 suffix,mrbasic.com
 suffix,mrbdsm.com
+suffix,mrbeast.store
+suffix,mrbeastburger.com
+suffix,mrbeastjobs.com
 suffix,mrbonus.com
 suffix,mrchewsasianbeaver.com
 suffix,mrcong.com
@@ -17991,8 +18188,11 @@ suffix,ms-studiosmedia.com
 suffix,ms365surfaceoffer.com
 suffix,ms4dre.com
 suffix,msa-it.org
+suffix,msads.net
+suffix,msauth.net
 suffix,mschallenge2018.com
 suffix,msdn.com
+suffix,msecnd.net
 suffix,msedge.net
 suffix,msflj.vip
 suffix,msft.info
@@ -18003,6 +18203,7 @@ suffix,msftconnecttest.com
 suffix,msfteducation.ca
 suffix,msftncsi.com
 suffix,msftnet.org
+suffix,msftstatic.com
 suffix,msgamesresearch.com
 suffix,msgamestudios.com
 suffix,msguancha.com
@@ -18021,6 +18222,7 @@ suffix,msnewskids.com
 suffix,msnewskids.net
 suffix,msnewskids.org
 suffix,msnkids.com
+suffix,msocdn.com
 suffix,msocsp.com
 suffix,msoopent.com
 suffix,mspairlift.com
@@ -18072,6 +18274,7 @@ suffix,mulheresafoder.com
 suffix,mullvad.net
 suffix,mult34.com
 suffix,multicurrencycashpassport.com
+suffix,multifon.ru
 suffix,multiply.com
 suffix,multiplydiversity.com
 suffix,multipornfor.me
@@ -18150,6 +18353,7 @@ suffix,my903.com
 suffix,my9nj.com
 suffix,myaccountglobalcash.com
 suffix,myactimes.com
+suffix,myadx.net
 suffix,myamateurgirls.net
 suffix,myamateurtv.com
 suffix,myanmar-porn.com
@@ -18358,8 +18562,6 @@ suffix,mytrannycams.com
 suffix,mytrk.link
 suffix,mytving.com
 suffix,mytvsuper.com
-suffix,mytvsuperlimited.hb.omtrdc.net
-suffix,mytvsuperlimited.sc.omtrdc.net
 suffix,myvisaluxuryhotels.com
 suffix,myvodafone.com.au
 suffix,myvodafone.com.ws
@@ -18375,6 +18577,8 @@ suffix,myyoungwifeisnude.com
 suffix,myz.info
 suffix,mzed.com
 suffix,mzl.la
+suffix,mzstatic.com
+suffix,n0vadesktop.com
 suffix,n15zev3w.shop
 suffix,n26.com
 suffix,n3ro.lol
@@ -18424,6 +18628,7 @@ suffix,namgyalmonastery.org
 suffix,namsisi.com
 suffix,namu.wiki
 suffix,nan-net.com
+suffix,nano.org
 suffix,nanonamad.com
 suffix,nanopool.org
 suffix,nantobank.co.jp
@@ -18460,6 +18665,7 @@ suffix,nationthailand.com
 suffix,nationwide.com
 suffix,nativeincolour.com.au
 suffix,naturalvoices.com
+suffix,nature.com
 suffix,naturemag.org
 suffix,naughty.com
 suffix,naughtyamerica.com
@@ -18494,8 +18700,11 @@ suffix,nbcnews.com
 suffix,nbcolympics.com
 suffix,nbcsports.com
 suffix,nbcudigitaladops.com
+suffix,nbcumv.com
 suffix,nbcuni.com
+suffix,nbcunicareers.com
 suffix,nbcuniversal.com
+suffix,nbcuniversalprivacy.com
 suffix,nbdh15.buzz
 suffix,nbpicture.xyz
 suffix,nbtvpn.com
@@ -18825,6 +19034,7 @@ suffix,nhentai.xxx
 suffix,nhentaihaven.com
 suffix,nhentaihaven.org
 suffix,nheos.com
+suffix,nhk
 suffix,nhk-ondemand.jp
 suffix,nhk.jp
 suffix,nhk.or.jp
@@ -18833,7 +19043,6 @@ suffix,nhncorp.jp
 suffix,nianticlabs.com
 suffix,nic.gov
 suffix,nic.ru
-suffix,nic.yandex
 suffix,niceanimegames.com
 suffix,nicegram.app
 suffix,nicegram.cloud
@@ -18845,6 +19054,7 @@ suffix,nichepornsites.com
 suffix,nichost.ru
 suffix,nickscipio.com
 suffix,nicky.xxx
+suffix,nico
 suffix,nico-bank.ru
 suffix,nico.ms
 suffix,nicochannel.jp
@@ -18873,6 +19083,7 @@ suffix,nijimiss.moe
 suffix,nijinchu.com
 suffix,nijioma.blog
 suffix,nijiyome.jp
+suffix,nike
 suffix,nike-air-max.com
 suffix,nike-dunksb.com
 suffix,nike-fr.com
@@ -18886,6 +19097,7 @@ suffix,nike.com.br
 suffix,nike.com.hk
 suffix,nike.gy
 suffix,nike.hk
+suffix,nike.host
 suffix,nike.shop
 suffix,nike.us
 suffix,nike.xn--hxt814e
@@ -19175,6 +19387,7 @@ suffix,notion.site
 suffix,notion.so
 suffix,notionusercontent.com
 suffix,nottinghampost.com
+suffix,nousresearch.com
 suffix,novafile.com
 suffix,novelai.net
 suffix,novelasia.com
@@ -19252,6 +19465,7 @@ suffix,ntdtv.cz
 suffix,ntdtv.fr
 suffix,ntdtv.jp
 suffix,ntdtv.kr
+suffix,ntdtv.org
 suffix,ntdtv.ru
 suffix,ntdtv.se
 suffix,ntdtvla.com
@@ -19400,7 +19614,6 @@ suffix,nuuporn.com
 suffix,nuuvem.com
 suffix,nuvid.com
 suffix,nuzcom.com
-suffix,nvda.d2.sc.omtrdc.net
 suffix,nvdst.com
 suffix,nverxs.xyz
 suffix,nvidia.asia
@@ -19441,7 +19654,6 @@ suffix,nvidia.pl
 suffix,nvidia.ro
 suffix,nvidia.ru
 suffix,nvidia.se
-suffix,nvidia.tt.omtrdc.net
 suffix,nvidia.tw
 suffix,nvidiaforhp.com
 suffix,nvidiagrid.net
@@ -19489,6 +19701,7 @@ suffix,o365weve.com
 suffix,o3o.ca
 suffix,o3t.ru
 suffix,o3team.ru
+suffix,o7.com
 suffix,oaistatic.com
 suffix,oaistatsig.com
 suffix,oaiusercontent.com
@@ -19548,12 +19761,17 @@ suffix,odycdn.com
 suffix,odysee.com
 suffix,odysee.live
 suffix,odysee.tv
+suffix,oecd-ilibrary.org
 suffix,oed.com
 suffix,oekakiskey.com
 suffix,oex.com
 suffix,offbeatchina.com
 suffix,offcloud.com
 suffix,offerairjordanlebron.com
+suffix,office
+suffix,office.com
+suffix,office.net
+suffix,office365.com
 suffix,office365love.com
 suffix,office365tw.com
 suffix,officeoftibet.com
@@ -19592,6 +19810,7 @@ suffix,oizoblog.com
 suffix,ok.me
 suffix,ok.ru
 suffix,ok.xxx
+suffix,okaapps.com
 suffix,okayfreedom.com
 suffix,okazudouga.tokyo
 suffix,okbank.ru
@@ -19654,10 +19873,12 @@ suffix,omnitalk.org
 suffix,omnitek.tv
 suffix,omniture.com
 suffix,omny.fm
+suffix,omobi.cc
 suffix,omoplanet.com
 suffix,omorashi.jp
 suffix,omorashi.org
 suffix,omscr.com
+suffix,omtrdc.net
 suffix,omy.sg
 suffix,on-media.ru
 suffix,on.cc
@@ -19695,6 +19916,7 @@ suffix,oneme.ru
 suffix,onemoment.cc
 suffix,onemozilla.org
 suffix,onenote.com
+suffix,onenote.net
 suffix,onepornlist.com
 suffix,onesiterip.com
 suffix,onesto.re
@@ -19712,6 +19934,7 @@ suffix,onion.city
 suffix,onion.ly
 suffix,onionshare.org
 suffix,onkakao.net
+suffix,onlime.ru
 suffix,online-deals.net
 suffix,online-instagram.com
 suffix,onlineapplestore.com
@@ -19776,6 +19999,8 @@ suffix,opac-project.eu
 suffix,open.com.hk
 suffix,openai.com
 suffix,openai.org
+suffix,openaifoundation.org
+suffix,openaimerge.com
 suffix,openallweb.com
 suffix,openamt.com
 suffix,openapiplatform.com
@@ -19847,6 +20072,8 @@ suffix,opticsforthecloud.net
 suffix,optifine.net
 suffix,optimumssl.com
 suffix,opus-gaming.com
+suffix,oracle
+suffix,oracle.com
 suffix,oraclecloud.com
 suffix,oraclefoundation.org
 suffix,oracleimg.com
@@ -19892,6 +20119,7 @@ suffix,orzqwq.com
 suffix,osaipo.jp
 suffix,osakamotion.net
 suffix,osano.com
+suffix,osapublishing.org
 suffix,osbusiness.net
 suffix,osdn.net
 suffix,osfoora.com
@@ -19935,6 +20163,7 @@ suffix,otto.de
 suffix,otzo.com
 suffix,oudoll.com
 suffix,ouo.io
+suffix,oup.com
 suffix,ouplaw.com
 suffix,our-notes.jp
 suffix,ourdearamy.com
@@ -19954,6 +20183,7 @@ suffix,outdoorpublicsex.com
 suffix,outingsapp.com
 suffix,outletbeatsshop.com
 suffix,outletnike.com
+suffix,outlook.com
 suffix,over-blog.com
 suffix,over18arcade.com
 suffix,overapple.com
@@ -19965,6 +20195,7 @@ suffix,overplay.net
 suffix,overseas.weibo.com
 suffix,overthumbs.com
 suffix,ovi.com
+suffix,ovid.com
 suffix,ovpn.com
 suffix,ow.ly
 suffix,owind.com
@@ -19975,12 +20206,15 @@ suffix,owncube.cloud
 suffix,owncube.com
 suffix,owxd.xyz
 suffix,oxfordaasc.com
+suffix,oxfordartonline.com
+suffix,oxfordbibliographies.com
 suffix,oxfordclinicalpsych.com
 suffix,oxforddnb.com
 suffix,oxfordfirstsource.com
 suffix,oxfordhandbooks.com
 suffix,oxfordlawtrove.com
 suffix,oxfordmedicine.com
+suffix,oxfordmusiconline.com
 suffix,oxfordpoliticstrove.com
 suffix,oxfordre.com
 suffix,oxfordreference.com
@@ -20090,6 +20324,7 @@ suffix,paljorpublications.com
 suffix,palmislife.com
 suffix,paltalk.com
 suffix,palworldgame.com
+suffix,panasonic
 suffix,panasonic.com
 suffix,panasonic.jp
 suffix,pancakeswap.finance
@@ -20334,6 +20569,7 @@ suffix,paysitesreviews.net
 suffix,paywb.com
 suffix,paywb.ru
 suffix,payypal.com
+suffix,payzonaecom.com
 suffix,pbabes.com
 suffix,pbjar1205.pro
 suffix,pbs.org
@@ -20344,6 +20580,7 @@ suffix,pbxes.org
 suffix,pc.com
 suffix,pca.st
 suffix,pcanywhere.net
+suffix,pccw
 suffix,pccw.com
 suffix,pccwglobal.com
 suffix,pccwsolutions.com
@@ -20540,6 +20777,7 @@ suffix,piapp.com.tw
 suffix,piapro.net
 suffix,pica-id.com
 suffix,picacg2022.com
+suffix,picacgp.com
 suffix,picacgy.com
 suffix,picacn.xyz
 suffix,picacomic.com
@@ -20575,6 +20813,8 @@ suffix,pigav.com
 suffix,pikabu.monster
 suffix,pikhtabank.ru
 suffix,pikpak.io
+suffix,pikpak.me
+suffix,pikpakdrive.com
 suffix,piksel.com
 suffix,pillbeatsblackfridaysale.com
 suffix,pimg.tw
@@ -20751,11 +20991,14 @@ suffix,playpcesor.com
 suffix,playporngame.com
 suffix,playporngames.com
 suffix,playpornogames.com
+suffix,playriftbound.com
+suffix,playruneterra.com
 suffix,plays.com.tw
 suffix,playsexgames.xxx
 suffix,playsexygame.com
 suffix,playshow.io
 suffix,playshowtv.com
+suffix,playstation
 suffix,playstation.com
 suffix,playstation.com.hk
 suffix,playstation.net
@@ -20796,6 +21039,7 @@ suffix,pmatehunter.com
 suffix,pmates.com
 suffix,pmem.org
 suffix,pmem.us
+suffix,pnas.org
 suffix,po-kaki-to.com
 suffix,po18.tw
 suffix,po2b.com
@@ -20830,6 +21074,7 @@ suffix,pokedex3d.com
 suffix,pokemon-moon.com
 suffix,pokemon-sun.com
 suffix,pokemon-sunmoon.com
+suffix,pokemon-unitepgame.com
 suffix,pokemon.com
 suffix,pokemonbank.com
 suffix,pokemonblackwhite.com
@@ -20889,6 +21134,7 @@ suffix,poringa.net
 suffix,porkahd.co
 suffix,porkbun.com
 suffix,porm.club
+suffix,porn
 suffix,porn-bokep.com
 suffix,porn-comic.com
 suffix,porn-discounts.com
@@ -21433,6 +21679,7 @@ suffix,projectbaseline.com
 suffix,projectcircuitbreaker.com
 suffix,projecteuclid.org
 suffix,projectjav.com
+suffix,projectmoon.studio
 suffix,projectmurphy.net
 suffix,projectpoint.com
 suffix,projectpoint.net
@@ -21448,6 +21695,7 @@ suffix,property.com.au
 suffix,propertysex.com
 suffix,proporn.com
 suffix,proptiger.com
+suffix,proquest.com
 suffix,pros.ee
 suffix,prosciana.com
 suffix,proseries.com
@@ -21531,6 +21779,7 @@ suffix,publicsexhub.com
 suffix,publicsuffix.org
 suffix,publishproxy.com
 suffix,pubmatic.co.jp
+suffix,pubmatic.com
 suffix,pubu.com.tw
 suffix,pubu.tw
 suffix,puffin.com
@@ -21682,6 +21931,7 @@ suffix,qmzdd.com
 suffix,qnap.com
 suffix,qnapsupport.net
 suffix,qobuz.com
+suffix,qoder.com
 suffix,qombol.com
 suffix,qoo-app.com
 suffix,qoo10.jp
@@ -21731,11 +21981,13 @@ suffix,qualysguard.qpdp1.net
 suffix,quanben-xiaoshuo.com
 suffix,quanben.io
 suffix,quannengshen.org
+suffix,quantil.com
 suffix,quantumbooter.net
 suffix,quantumult.app
 suffix,quatrowireless.com
 suffix,quatrum.com.br
 suffix,quay.io
+suffix,questionablequesting.com
 suffix,questvisual.com
 suffix,quicinc.com
 suffix,quickbook.com.br
@@ -21789,6 +22041,9 @@ suffix,qwant.de
 suffix,qwant.fr
 suffix,qwant.it
 suffix,qwapi.com
+suffix,qwen.ai
+suffix,qwen.com
+suffix,qwenlm.ai
 suffix,qx.net
 suffix,qxbbs.org
 suffix,qxvideos-cdn.com
@@ -21890,6 +22145,7 @@ suffix,rapidvpn.com
 suffix,raponlinereview.com
 suffix,rarbg.is
 suffix,rarbg.me
+suffix,rarbg.to
 suffix,rarbgaccess.org
 suffix,rarbgaccessed.org
 suffix,rarbgget.org
@@ -21962,6 +22218,7 @@ suffix,rcinet.ca
 suffix,rcl07.xyz
 suffix,rclon.com
 suffix,rd.com
+suffix,rdatasrv.net
 suffix,rdb.ru
 suffix,rdio.com
 suffix,rdrom.ru
@@ -22094,6 +22351,7 @@ suffix,redditmedia.com
 suffix,redditspace.com
 suffix,redditstatic.com
 suffix,redditstatus.com
+suffix,reddituploads.com
 suffix,redfaptube.com
 suffix,redgifs.com
 suffix,redhat.com
@@ -22137,6 +22395,7 @@ suffix,regex101.com
 suffix,regiongold.com
 suffix,registerhulu.com
 suffix,registeridm.com
+suffix,regprivate.ru
 suffix,reimu.net
 suffix,reiporno.com
 suffix,relateiq.com
@@ -22146,6 +22405,7 @@ suffix,releaseinternational.org
 suffix,religionnews.com
 suffix,religioustolerance.org
 suffix,remirepo.net
+suffix,remna.dev
 suffix,remna.st
 suffix,rencapbank.ru
 suffix,renchead.com
@@ -22163,6 +22423,7 @@ suffix,rentry.co
 suffix,renyurenquan.org
 suffix,renzhe.cloud
 suffix,repe21.com
+suffix,replit.com
 suffix,repo.new
 suffix,report-megafon.ru
 suffix,repotama.com
@@ -22232,6 +22493,7 @@ suffix,rfaweb.org
 suffix,rferl.org
 suffix,rfi.fr
 suffix,rfi.my
+suffix,rgmerch.io
 suffix,rgpub.io
 suffix,rhodeislandbmw.com
 suffix,rhyw.me
@@ -22249,19 +22511,25 @@ suffix,rime.im
 suffix,rimg.com.tw
 suffix,rinvdh7.xyz
 suffix,riot-games.com
+suffix,riot-store.co.kr
 suffix,riot.com
 suffix,riot.im
 suffix,riot.net
+suffix,riotcdn.com
 suffix,riotcdn.net
+suffix,riotesports.com
+suffix,riotesportsdata.com
 suffix,riotforgegames.com
 suffix,riotgames.co.kr
 suffix,riotgames.com
 suffix,riotgames.info
+suffix,riotgames.io
 suffix,riotgames.jp
 suffix,riotgames.net
 suffix,riotgames.tv
 suffix,riotpin.com
 suffix,riotpoints.com
+suffix,riotsports.com
 suffix,ripple.com
 suffix,riseup.net
 suffix,risextube.com
@@ -22368,6 +22636,7 @@ suffix,rosemarydoll.com
 suffix,roshy.tv
 suffix,rossiyasegodnya.com
 suffix,rostaxi.org
+suffix,rostelecom-rb.ru
 suffix,rostelecom.ru
 suffix,rotten.com
 suffix,rou.video
@@ -22396,6 +22665,7 @@ suffix,rrtis.com
 suffix,rs1024.com
 suffix,rs2022.com
 suffix,rsb.ru
+suffix,rsc.org
 suffix,rsdlmonitor.com
 suffix,rsf-chinese.org
 suffix,rsf.org
@@ -22539,6 +22809,7 @@ suffix,rutracker.nl
 suffix,rutracker.org
 suffix,rutracker.wiki
 suffix,rutrecker.net
+suffix,rutrk.org
 suffix,rutube.ru
 suffix,rutube.sport
 suffix,rutubelist.ru
@@ -22559,6 +22830,7 @@ suffix,s-cashonmobile.com
 suffix,s-cute.com
 suffix,s-dc-msedge.net
 suffix,s-dragon.org
+suffix,s-microsoft.com
 suffix,s-msedge.net
 suffix,s-msft.com
 suffix,s-msn.com
@@ -22605,6 +22877,7 @@ suffix,safetycli.com
 suffix,saffrontech.com
 suffix,sagabank.co.jp
 suffix,sage-observability.tech
+suffix,sagepub.com
 suffix,sagernet.org
 suffix,sahabatsetiasmartone.com
 suffix,saiganak.com
@@ -22633,7 +22906,10 @@ suffix,sambaporno.com
 suffix,sambhota.org
 suffix,samebags.com
 suffix,samokat.ru
+suffix,samsung
 suffix,samsung.com
+suffix,samsungadhub.com
+suffix,samsungads.com
 suffix,samsungapps.com
 suffix,samsungcloud.com
 suffix,samsungconsent.com
@@ -22816,6 +23092,7 @@ suffix,schwab.com.sg
 suffix,schwabassetmanagement.com
 suffix,schwabcdn.com
 suffix,schwabplan.com
+suffix,sci-hub.ee
 suffix,sci-hub.it.nf
 suffix,sci-hub.mksa.top
 suffix,sci-hub.se
@@ -22824,6 +23101,7 @@ suffix,sci.hubg.org
 suffix,science.com
 suffix,science.org
 suffix,sciencedaily.com
+suffix,sciencedirect.com
 suffix,sciencedirectassets.com
 suffix,sciencemag.org
 suffix,sciencenets.com
@@ -22840,6 +23118,7 @@ suffix,scnshop.cc
 suffix,scnsrc.me
 suffix,scolle.net
 suffix,scoop.sh
+suffix,scopus.com
 suffix,scorecardresearch.com
 suffix,scoreclassics.com
 suffix,scorediscounts.club
@@ -22879,6 +23158,7 @@ suffix,seaporn.org
 suffix,seapuff.com
 suffix,search.com
 suffix,search.xxx
+suffix,searchgpt.com
 suffix,searchlightpictures.com
 suffix,searchtruth.com
 suffix,searx.me
@@ -22967,6 +23247,7 @@ suffix,sensualmothers.com
 suffix,sensueel.net
 suffix,sentry-cdn.com
 suffix,sentry.dev
+suffix,sentry.io
 suffix,senzuritv.net
 suffix,seo-dash.net
 suffix,seodirector.ai
@@ -22996,6 +23277,7 @@ suffix,services-exchange.com
 suffix,servicesforfree.com
 suffix,serviceshp.com
 suffix,servicetalk.io
+suffix,serving-sys.com
 suffix,serviporno.com
 suffix,sesawe.net
 suffix,sesawe.org
@@ -23233,6 +23515,7 @@ suffix,sgzhan.com
 suffix,sh-xuxingda.com
 suffix,sh83.xyz
 suffix,shadbase.com
+suffix,shadcn.com
 suffix,shadeyouvpn.com
 suffix,shadow.ma
 suffix,shadowcomplex.com
@@ -23269,7 +23552,9 @@ suffix,share-videos.se
 suffix,sharebee.com
 suffix,sharecool.org
 suffix,sharefile.com
+suffix,sharepoint.com
 suffix,sharepointonline.com
+suffix,sharethis.com
 suffix,sharif.edu
 suffix,sharif.ir
 suffix,sharizelvideos.com
@@ -23314,6 +23599,7 @@ suffix,shemalez.com
 suffix,shenshi-cha.com
 suffix,shenshou.org
 suffix,shenyun.com
+suffix,shenyun.org
 suffix,shenyuncreations.com
 suffix,shenyunperformingarts.org
 suffix,shenyunshop.com
@@ -23450,6 +23736,7 @@ suffix,shwebank.com
 suffix,shyav.com
 suffix,shymysex.com
 suffix,shywifeswap.com
+suffix,siam.org
 suffix,sibreal.org
 suffix,sibsoc.ru
 suffix,siddharthasintent.org
@@ -23459,6 +23746,7 @@ suffix,sider.ai
 suffix,siege-amazon.com
 suffix,sierrafriendsoftibet.org
 suffix,sierragames.com
+suffix,sifangclub.com
 suffix,sigcomm.org
 suffix,sigmoidoscopeexam.com
 suffix,sign.new
@@ -23598,14 +23886,15 @@ suffix,skills.sh
 suffix,skillshare.com
 suffix,skimtube.com
 suffix,skinstrip.net
+suffix,skinswap.com
 suffix,skk.moe
 suffix,skokka.com
 suffix,sksarab.top
 suffix,skunkgirl.cc
+suffix,sky
 suffix,sky.com
 suffix,skyassets.com
 suffix,skybet.com
-suffix,skydrive.wns.windows.com
 suffix,skyearth2.xyz
 suffix,skyking.com.tw
 suffix,skykiwi.com
@@ -23616,6 +23905,7 @@ suffix,skynet.be
 suffix,skyoceanrescue.com
 suffix,skyoceanrescue.de
 suffix,skyoceanrescue.it
+suffix,skype
 suffix,skype.com
 suffix,skype.net
 suffix,skypeassets.com
@@ -23762,6 +24052,7 @@ suffix,sngb.ru
 suffix,snjulebu.com
 suffix,snk-corp.co.jp
 suffix,snk-corp.info
+suffix,snkesports.com
 suffix,snkplaymore.info
 suffix,snmc.io
 suffix,snopyta.org
@@ -23796,6 +24087,7 @@ suffix,sockscap64.com
 suffix,sockslist.net
 suffix,socrec.org
 suffix,sod.co.jp
+suffix,softbank
 suffix,softbank-ipo.com
 suffix,softbank-jp.com
 suffix,softbank-robotics.com
@@ -23855,9 +24147,11 @@ suffix,sonatype.org
 suffix,sonematic.net
 suffix,sonemic.com
 suffix,songjianjun.com
+suffix,songofnunu.com
 suffix,sonicbbs.cc
 suffix,sonidodelaesperanza.org
 suffix,sonorousporn.com
+suffix,sony
 suffix,sony-africa.com
 suffix,sony-asia.com
 suffix,sony-europe.com
@@ -23884,6 +24178,7 @@ suffix,sony.co.kr
 suffix,sony.co.nz
 suffix,sony.co.th
 suffix,sony.co.uk
+suffix,sony.com
 suffix,sony.com.ar
 suffix,sony.com.au
 suffix,sony.com.bo
@@ -23943,6 +24238,7 @@ suffix,sonybuilding.jp
 suffix,sonyclassics.com
 suffix,sonydesign.com
 suffix,sonydna.com
+suffix,sonyentertainmentnetwork.com
 suffix,sonyglobalsolutions.jp
 suffix,sonyinteractive.com
 suffix,sonykigyo.jp
@@ -24019,6 +24315,7 @@ suffix,soyjak.st
 suffix,soylent.com
 suffix,soylentnews.org
 suffix,sp.cool
+suffix,spacebattles.com
 suffix,spacedesk.net
 suffix,spaceexplored.com
 suffix,spaceforce.mil
@@ -24048,6 +24345,7 @@ suffix,spatial.io
 suffix,spb.com
 suffix,spbexchange.ru
 suffix,spcc-sp.com
+suffix,spd-mgts.ru
 suffix,speakerdeck.com
 suffix,spearhead.kr
 suffix,specialtyheadphones.com
@@ -24080,6 +24378,7 @@ suffix,spicystory.net
 suffix,spicywriter.com
 suffix,spideroak.com
 suffix,spiderpool.com
+suffix,spiedigitallibrary.org
 suffix,spiegel.de
 suffix,spigotmc.org
 suffix,spike.com
@@ -24122,6 +24421,8 @@ suffix,spring06.top
 suffix,spring13.top
 suffix,spring4u.info
 suffix,springboardplatform.com
+suffix,springer.com
+suffix,springerlink.com
 suffix,springernature.com
 suffix,springwood.me
 suffix,sprinklesapp.com
@@ -24315,6 +24616,7 @@ suffix,starlink.com
 suffix,starott.com
 suffix,starp2p.com
 suffix,starplus.com
+suffix,starrails.com
 suffix,starship-ent.com
 suffix,starsze.icu
 suffix,start.com
@@ -24356,20 +24658,40 @@ suffix,stc-server.com
 suffix,stc.com.sa
 suffix,stcroixmosquito.com
 suffix,stcroixmosquitoproject.com
+suffix,stdtime.gov.hk
 suffix,stealthex.io
+suffix,steam-api.com
 suffix,steam-chat.com
+suffix,steam.apac.qtlglb.com
+suffix,steam.cdn.on.net
+suffix,steam.cdn.orcon.net.nz
+suffix,steam.cdn.slingshot.co.nz
+suffix,steam.cdn.webra.ru
+suffix,steam.eca.qtlglb.com
+suffix,steam.naeu.qtlglb.com
+suffix,steam.ru.qtlglb.com
+suffix,steam.tv
 suffix,steamcommunity.com
+suffix,steamconnecttest.com
 suffix,steamcontent.com
 suffix,steamcontent.tnkjmec.com
+suffix,steamdb.info
+suffix,steamdeck.com
 suffix,steamgames.com
+suffix,steaminventoryhelper.com
 suffix,steamladder.com
+suffix,steamofporn.com
+suffix,steamos.cloud
+suffix,steampeek.hu
 suffix,steampowered.com
 suffix,steampowered.com.8686c.com
+suffix,steamserver.net
 suffix,steamstat.us
 suffix,steamstatic.com
 suffix,steamstatic.com.8686c.com
 suffix,steamunlocked.net
 suffix,steamusercontent.com
+suffix,steamygamer.com
 suffix,steel-storm.com
 suffix,steelbrick.com
 suffix,steemit.com
@@ -24377,6 +24699,7 @@ suffix,steemitwallet.com
 suffix,steezylist.com
 suffix,steganos.com
 suffix,steganos.net
+suffix,stel.com
 suffix,stellasora.global
 suffix,stellasora.jp
 suffix,stepchina.com
@@ -24431,7 +24754,6 @@ suffix,streamable.com
 suffix,streamate.com
 suffix,streamguys1.com
 suffix,streamhentaimovies.com
-suffix,streaming.mediaservices.windows.net
 suffix,streamingdisney.net
 suffix,streamingporn.xyz
 suffix,streamingthe.net
@@ -24753,6 +25075,7 @@ suffix,t-msedge.net
 suffix,t-ofp.ru
 suffix,t-pulse.ru
 suffix,t-splines.com
+suffix,t-static-wv.ru
 suffix,t-static.ru
 suffix,t-stekovka.ru
 suffix,t-tech.dev
@@ -24769,8 +25092,10 @@ suffix,t66y.com
 suffix,t91y.com
 suffix,taa-usa.org
 suffix,taaze.tw
+suffix,tabbit.ai
 suffix,tableauxmly.com
 suffix,tablesgenerator.com
+suffix,taboola.com
 suffix,tabooporn.tv
 suffix,tabooporns.com
 suffix,tabootube.xxx
@@ -24848,10 +25173,12 @@ suffix,tanc.org
 suffix,tandberg-china.com
 suffix,tandberg.com
 suffix,tandf.co.uk
+suffix,tandfonline.com
 suffix,tanflix.com
 suffix,tangben.com
 suffix,tangren.us
 suffix,tanks.gg
+suffix,tantaly.com
 suffix,taoil-cn.sbs
 suffix,taoism.net
 suffix,taolun.info
@@ -24872,6 +25199,7 @@ suffix,taragana.com
 suffix,tarantool.io
 suffix,tarantoolplus.ru
 suffix,tardigrade.io
+suffix,target
 suffix,target.com
 suffix,targetimg1.com
 suffix,tarkov.com
@@ -24899,6 +25227,7 @@ suffix,taylorandfrancis.com
 suffix,taylorfrancis.com
 suffix,tb-esim.ru
 suffix,tb.pro
+suffix,tb.ru
 suffix,tbank-online.com
 suffix,tbank.ru
 suffix,tbcollege.org
@@ -24940,6 +25269,7 @@ suffix,teacherfucksteens.com
 suffix,teachmyass.com
 suffix,teachparentstech.org
 suffix,teamamericany.com
+suffix,teamfighttactics.com
 suffix,teamneedforspeed.com
 suffix,teamskeet.com
 suffix,teamspeak-services.com
@@ -25031,6 +25361,7 @@ suffix,telegramdownload.com
 suffix,telegraph.co.uk
 suffix,telekom.com
 suffix,telekom.de
+suffix,telemundo.com
 suffix,telerik.com
 suffix,telesco.pe
 suffix,telesec.de
@@ -25039,6 +25370,7 @@ suffix,telex.cc
 suffix,tellapart.com
 suffix,tellme.pw
 suffix,tellmewhygame.com
+suffix,tellstones.com
 suffix,temetube.xyz
 suffix,temp-mail.org
 suffix,templatemonster.com
@@ -25242,6 +25574,7 @@ suffix,thelancet.com
 suffix,theleakbay.com
 suffix,thelegendarystarfy.com
 suffix,thelittleslush.com
+suffix,themageseeker.com
 suffix,theman.in
 suffix,themarvelexperiencetour.com
 suffix,themathsfactor.com
@@ -25249,6 +25582,7 @@ suffix,themeforest.net
 suffix,themercury.com.au
 suffix,themessengeradelaide.com.au
 suffix,themilfmovies.com
+suffix,themostdangerousgames.com
 suffix,themoviedb.org
 suffix,thenationalpulse.com
 suffix,thenewgirlspooping.com
@@ -25343,6 +25677,7 @@ suffix,thinkdifferent.us
 suffix,thinkgeek.com
 suffix,thinkingtaiwan.com
 suffix,thinkofliving.com
+suffix,thinkorswim.com
 suffix,thinkquarterly.co.uk
 suffix,thinkquarterly.com
 suffix,thinkwithgoogle.com
@@ -25405,6 +25740,7 @@ suffix,thunderstore.org
 suffix,thywords.com
 suffix,thywords.com.tw
 suffix,thz7.net
+suffix,thzu.cc
 suffix,tiananmenduizhi.com
 suffix,tiananmenmother.org
 suffix,tiananmenuniv.com
@@ -25526,12 +25862,18 @@ suffix,tiktok.com
 suffix,tiktokcdn-eu.com
 suffix,tiktokcdn-us.com
 suffix,tiktokcdn.com
+suffix,tiktokd.net
+suffix,tiktokd.org
 suffix,tiktokeu-cdn.com
 suffix,tiktokglobalshopv.com
 suffix,tiktokminis.us
+suffix,tiktokrow-cdn.com
+suffix,tiktokshop.com
+suffix,tiktokstaticb.com
 suffix,tiktokv.com
 suffix,tiktokv.eu
 suffix,tiktokv.us
+suffix,tiktokvapp.com
 suffix,tiktokw.eu
 suffix,tiktokw.us
 suffix,tilda.cc
@@ -25555,6 +25897,7 @@ suffix,timesnownews.com
 suffix,timestalks.com
 suffix,timeweb.cloud
 suffix,timeweb.com
+suffix,timeweb.org
 suffix,timeweb.tech
 suffix,timewebcloud.kz
 suffix,timi1.me
@@ -25753,6 +26096,7 @@ suffix,torrentproject.se
 suffix,torrenty.org
 suffix,torrentz.eu
 suffix,torrindex.net
+suffix,tortoisegit.org
 suffix,tortoisesvn.net
 suffix,torvpn.com
 suffix,tospo-keiba.jp
@@ -25793,6 +26137,7 @@ suffix,tpi.org.tw
 suffix,tpornstars.com
 suffix,tr-west-1.myhuaweicloud.com
 suffix,tr.com
+suffix,trace-flow.ru
 suffix,tracfone.com
 suffix,tracker.gg
 suffix,tracker.network
@@ -25847,6 +26192,7 @@ suffix,travelinkcard.com
 suffix,trbcdn.net
 suffix,treemall.com.tw
 suffix,trello.com
+suffix,trellocdn.com
 suffix,trendmicro.com
 suffix,trendsmap.com
 suffix,trendyporn.com
@@ -26062,6 +26408,7 @@ suffix,turbobit.net
 suffix,turbogvideos.com
 suffix,turbohide.com
 suffix,turbopages.org
+suffix,turborepo.dev
 suffix,turborepo.org
 suffix,turbotax.com
 suffix,turbotwitter.com
@@ -26111,6 +26458,8 @@ suffix,tw.hao123.com
 suffix,tw.iqiyi.com
 suffix,tw.weibo.com
 suffix,tw01.org
+suffix,tw1.ru
+suffix,tw1.su
 suffix,tw985.com
 suffix,twaitter.com
 suffix,twapperkeeper.com
@@ -26121,6 +26470,7 @@ suffix,twbbs.net.tw
 suffix,twbbs.org
 suffix,twbbs.tw
 suffix,twblogger.com
+suffix,twc1.net
 suffix,twca.com.tw
 suffix,twcomix.com
 suffix,twcstorage.ru
@@ -26349,6 +26699,7 @@ suffix,ucozmail.com
 suffix,ucozmedia.com
 suffix,ucozmedia.ru
 suffix,ucoztemplates.com
+suffix,udacity.com
 suffix,udemy.com
 suffix,udemycdn.com
 suffix,uderzo.it
@@ -26360,6 +26711,7 @@ suffix,udndata.com
 suffix,udnfunlife.com
 suffix,udomain.hk
 suffix,udtrucksmeena.com
+suffix,udxfpp.com
 suffix,ueberamazon.de
 suffix,uflash.tv
 suffix,uforadio.com.tw
@@ -26378,6 +26730,7 @@ suffix,ui.com
 suffix,uicdn.com
 suffix,uighur.nl
 suffix,uighurbiz.net
+suffix,uimserv.net
 suffix,uiporn.com
 suffix,uisp.com
 suffix,ujapanesesex.com
@@ -26419,6 +26772,7 @@ suffix,umich.edu
 suffix,umschool.net
 suffix,umsoplaneta.com
 suffix,umsoplaneta.com.br
+suffix,un.org
 suffix,unblock-us.com
 suffix,unblock.cn.com
 suffix,unblockdmm.com
@@ -26435,6 +26789,7 @@ suffix,uncyclopedia.tw
 suffix,underhentai.net
 suffix,underlords.com
 suffix,underwoodammo.com
+suffix,undetectable.ai
 suffix,unext-info.jp
 suffix,unext.co.jp
 suffix,unext.jp
@@ -26457,11 +26812,18 @@ suffix,united.ru
 suffix,unitedsocialpress.com
 suffix,unity.com
 suffix,unity3d.com
+suffix,universalbeijingresort.com
+suffix,universalhorrorunleashed.com
+suffix,universalkidsresort.com
 suffix,universalorlando.com
+suffix,universalpictures.co.uk
 suffix,universalpictures.com
+suffix,universalpicturesathome.com
 suffix,universalpicturesinternational.com
+suffix,universalproductsexperiences.com
 suffix,universalscalablefirmware.org
 suffix,universalstudioshollywood.com
+suffix,universalukproject.co.uk
 suffix,universitypressscholarship.com
 suffix,unix100.com
 suffix,unknownspace.org
@@ -26497,6 +26859,7 @@ suffix,updatetube.com
 suffix,upfrontcfd.com
 suffix,upfrontfea.com
 suffix,upghsbc.com
+suffix,uphe.com
 suffix,upholdjustice.org
 suffix,upjav.cc
 suffix,uplay-istrip.com
@@ -26565,6 +26928,7 @@ suffix,usersdrive.com
 suffix,usertrust.com
 suffix,usfk.mil
 suffix,usgs.gov
+suffix,usj.co.jp
 suffix,usma.edu
 suffix,usmc.mil
 suffix,usocctn.com
@@ -26578,6 +26942,7 @@ suffix,usus.cc
 suffix,usvimosquito.com
 suffix,usvimosquitoproject.com
 suffix,utdstc.com
+suffix,utopia.cool
 suffix,utopianpal.com
 suffix,uu-gg.com
 suffix,uug22.com
@@ -26638,10 +27003,14 @@ suffix,v.gd
 suffix,v.ps
 suffix,v.recipes
 suffix,v.roucdn
+suffix,v0.app
+suffix,v0.com
+suffix,v0.dev
 suffix,v2.help
 suffix,v2.hysteria.network
 suffix,v2ex.co
 suffix,v2ex.com
+suffix,v2ex.pro
 suffix,v2fly.org
 suffix,v2mm.tech
 suffix,v2ph.com
@@ -26663,6 +27032,7 @@ suffix,vagrantcloud.com
 suffix,vagrantup.com
 suffix,valeursactuelles.com
 suffix,valor.com.br
+suffix,valorantesports.com
 suffix,valoreconomico.com.br
 suffix,valorinveste.com
 suffix,valorinveste.com.br
@@ -26824,13 +27194,17 @@ suffix,veporn.com
 suffix,vepornhd.club
 suffix,veporno.net
 suffix,veracrypt.fr
+suffix,vercel-analytics.com
 suffix,vercel-dns.com
+suffix,vercel-insights.com
 suffix,vercel-status.com
+suffix,vercel-storage.com
 suffix,vercel.app
 suffix,vercel.blog
 suffix,vercel.com
 suffix,vercel.dev
 suffix,vercel.events
+suffix,vercel.link
 suffix,vercel.live
 suffix,vercel.pub
 suffix,vercel.sh
@@ -26954,6 +27328,7 @@ suffix,viacomcbspressexpress.com
 suffix,viber.co
 suffix,viber.com
 suffix,viber.me
+suffix,vibes.ai
 suffix,vica.info
 suffix,victimsofcommunism.org
 suffix,vid.me
@@ -27216,6 +27591,7 @@ suffix,visualskins.com
 suffix,visualstudio-staging.com
 suffix,visualstudio.co
 suffix,visualstudio.co.uk
+suffix,visualstudio.com
 suffix,visualstudio.eu
 suffix,visualstudio.net
 suffix,vital247.org
@@ -27226,6 +27602,7 @@ suffix,vivahentai4u.net
 suffix,vivaldi.com
 suffix,vivatube.com
 suffix,vivaxnxx.com
+suffix,vivox.com
 suffix,vivthomas.com
 suffix,vixen.com
 suffix,vixengroup.com
@@ -27233,6 +27610,7 @@ suffix,vixvids.to
 suffix,vizvaz.com
 suffix,vjav.com
 suffix,vjmedia.com.hk
+suffix,vk-analytics.ru
 suffix,vk-apps.com
 suffix,vk-apps.ru
 suffix,vk-cdn.me
@@ -27328,6 +27706,7 @@ suffix,vmwservices.com
 suffix,vmwxw.com
 suffix,vn.hao123.com
 suffix,vnanchoi.ca
+suffix,vneshtbank.ru
 suffix,vnet.link
 suffix,vnware.net
 suffix,voa.gov
@@ -27374,9 +27753,12 @@ suffix,vodafone.com.tr
 suffix,vodafone.de
 suffix,vodafone.it
 suffix,vodafone.nl
+suffix,vodafoneziggo.nl
 suffix,voicettank.org
 suffix,vokevr.com
 suffix,vol.moe
+suffix,volna.top
+suffix,volvo
 suffix,volvo-truck.nl
 suffix,volvo.ca
 suffix,volvo.com
@@ -27715,6 +28097,7 @@ suffix,wallpaperswide.com
 suffix,wallproxy.com
 suffix,wallsttv.com
 suffix,wallzhihu.com
+suffix,walmart
 suffix,walmart-content.com
 suffix,walmart.com
 suffix,walmart.pharmacy
@@ -27844,7 +28227,9 @@ suffix,wealth.com.tw
 suffix,weareebay.com
 suffix,wearehairy.com
 suffix,wearn.com
+suffix,weather
 suffix,weather.com.hk
+suffix,weatherchannel
 suffix,weav.xyz
 suffix,web-instagram.net
 suffix,web.app
@@ -27876,7 +28261,9 @@ suffix,webex.com.mx
 suffix,webex.de
 suffix,webex.es
 suffix,webex.fr
+suffix,webflow-ext.com
 suffix,webflow.com
+suffix,webflow.io
 suffix,webfreer.com
 suffix,webgata.net
 suffix,webgirlsonline.net
@@ -27895,6 +28282,7 @@ suffix,webobjects.com
 suffix,webobjects.de
 suffix,webobjects.eu
 suffix,webobjects.net
+suffix,webofknowledge.com
 suffix,webofscience.com
 suffix,webpack.de
 suffix,webpass.net
@@ -27904,12 +28292,16 @@ suffix,webrush.net
 suffix,webs-tv.net
 suffix,websdr.org
 suffix,webshare.io
+suffix,website-files.com
 suffix,website.new
 suffix,websitepulse.com
 suffix,websnapr.com
+suffix,webtm.ru
 suffix,webtoons.com
 suffix,webtoonscorp.com
 suffix,webtype.com
+suffix,webvisor.com
+suffix,webvisor.org
 suffix,webwarper.net
 suffix,webworkerdaily.com
 suffix,wechatlawsuit.com
@@ -27961,6 +28353,7 @@ suffix,westernshugdensociety.org
 suffix,westernunion.ru
 suffix,westernwolves.com
 suffix,westkit.net
+suffix,westlaw.com
 suffix,westpoint.edu
 suffix,wet-ass-pussy.com
 suffix,wetandpuffy.com
@@ -28154,7 +28547,9 @@ suffix,wildeberies.ru
 suffix,wildeberris.ru
 suffix,wildfanny.com
 suffix,wildfreevideos.com
+suffix,wildriftesports.com
 suffix,wildxxxhardcore.com
+suffix,wiley.com
 suffix,wiliberes.ru
 suffix,willberiess.ru
 suffix,willberis.ru
@@ -28163,7 +28558,11 @@ suffix,willw.net
 suffix,willyporn.com
 suffix,wilsoncenter.org
 suffix,wimpmusic.com
+suffix,windows
 suffix,windows-int.net
+suffix,windows-ppe.net
+suffix,windows.com
+suffix,windows.net
 suffix,windows.nl
 suffix,windows8.hk
 suffix,windowsazure.com
@@ -28174,6 +28573,7 @@ suffix,windowsphone.com
 suffix,windowsphoneme.com
 suffix,windowssearch.com
 suffix,windowsuem.com
+suffix,windowsupdate.com
 suffix,windscribe.com
 suffix,windsurf.build
 suffix,windsurf.com
@@ -28227,6 +28627,7 @@ suffix,wixapps.net
 suffix,wixipedia.net
 suffix,wixmp.com
 suffix,wixsite.com
+suffix,wixstatic.com
 suffix,wiz-s.jp
 suffix,wizcrafts.net
 suffix,wjbk.org
@@ -28316,6 +28717,7 @@ suffix,worldofwarships.asia
 suffix,worldofwarships.com
 suffix,worldpopulationreview.com
 suffix,worldpornvideos.com
+suffix,worldscientific.com
 suffix,worldsecureemail.com
 suffix,worldsecuresystems.com
 suffix,worldseriesofwarzone.com
@@ -28364,6 +28766,7 @@ suffix,wsjmediakit.com
 suffix,wsjplus.com
 suffix,wsjshop.com
 suffix,wsjwine.com
+suffix,wsot2022.com
 suffix,wtbn.org
 suffix,wtfpass.com
 suffix,wtfpeople.com
@@ -28484,7 +28887,9 @@ suffix,xbookcn.com
 suffix,xbookcn.net
 suffix,xbooks.work
 suffix,xbooru.com
+suffix,xbox
 suffix,xbox.co
+suffix,xbox.com
 suffix,xbox.eu
 suffix,xbox.org
 suffix,xbox360.co
@@ -28494,6 +28899,7 @@ suffix,xbox360.org
 suffix,xboxab.com
 suffix,xboxgamepass.com
 suffix,xboxgamestudios.com
+suffix,xboxlive.com
 suffix,xboxone.co
 suffix,xboxone.com
 suffix,xboxone.eu
@@ -28585,6 +28991,7 @@ suffix,xiaohu8.com
 suffix,xiaolan.me
 suffix,xiaoma.org
 suffix,xiaomi.eu
+suffix,xiaomiflash.com
 suffix,xiaoou.io
 suffix,xiaoou.tv
 suffix,xiaoshuobb.life
@@ -28674,6 +29081,7 @@ suffix,xn--202-4g6em5t.com
 suffix,xn--203-4g6em5t.com
 suffix,xn--204-4g6em5t.com
 suffix,xn--205-4g6em5t.com
+suffix,xn--2vxsp6vi4j.com
 suffix,xn--3et96bj49ahpq.com
 suffix,xn--4gq171p.com
 suffix,xn--4vq475g.com
@@ -28711,11 +29119,14 @@ suffix,xn--av-o44ep1d.com
 suffix,xn--b1aechhj6bof8g5a.site
 suffix,xn--c1acbl2abdlkab1og.xn--p1ai
 suffix,xn--cck4d8b3009a.com
+suffix,xn--cckwcxetd
+suffix,xn--cg4bki
 suffix,xn--czq75pvv1aj5c.org
 suffix,xn--d1abkf4ap.fun
 suffix,xn--d1acpjx3f.xn--p1ai
 suffix,xn--d1aqf.xn--p1ai
 suffix,xn--d4ty0ojsqzfd.com
+suffix,xn--e1aapchhekkk.xn--p1ai
 suffix,xn--e1adjldbbpv.xn--90ais
 suffix,xn--e1aigb.xn--p1ai
 suffix,xn--fiq80y.hk
@@ -28747,6 +29158,7 @@ suffix,xn--hckl3e1e8a8ajin0czf.net
 suffix,xn--hhr917d3fecva.xyz
 suffix,xn--hxtr4rozx.xn--czr694b
 suffix,xn--i2ru8q2qg.com
+suffix,xn--jlq480n2rg
 suffix,xn--kcrv3utim32hx9f6qe.com
 suffix,xn--kput3imi374g.xn--hxt814e
 suffix,xn--m1abbbgjah.lol
@@ -28779,6 +29191,7 @@ suffix,xn--qoq462m.com
 suffix,xn--r8jwklh769h2mc880dk1o431a.com
 suffix,xn--r8jwklh769hk43amcfoyl3z3a.com
 suffix,xn--ruq8a011kt6y.xn--hxt814e
+suffix,xn--sgt856gbjl.cc
 suffix,xn--sjqr38j.com
 suffix,xn--tiq30f9x7a5ym3tz.com
 suffix,xn--tkry91n.com
@@ -29119,8 +29532,10 @@ suffix,yaburi.men
 suffix,yaddal.tv
 suffix,yadi.sk
 suffix,yadori.club
+suffix,yads.tech
 suffix,yaeby.info
 suffix,yaeby.pro
+suffix,yahoo
 suffix,yahoo-news.com.hk
 suffix,yahoo.ae
 suffix,yahoo.am
@@ -29284,12 +29699,15 @@ suffix,yam.org.tw
 suffix,yamagatabank.co.jp
 suffix,yamaguchibank.co.jp
 suffix,yamanashibank.co.jp
+suffix,yamaxun
 suffix,yamaxun.cn
 suffix,yamaxun.com
 suffix,yammer.com
 suffix,yamoon.club
 suffix,yande.re
+suffix,yandex
 suffix,yandex-bank.net
+suffix,yandex-metrica.ru
 suffix,yandex-team.com
 suffix,yandex-team.ru
 suffix,yandex.aero
@@ -29339,10 +29757,12 @@ suffix,yandexdataschool.com
 suffix,yandexdataschool.ru
 suffix,yandexgo.com
 suffix,yandexlyceum.ru
+suffix,yandexmetrica.com
 suffix,yandexwebcache.net
 suffix,yandexwebcache.org
 suffix,yanghengjun.com
 suffix,yangjianli.com
+suffix,yango-ads.com
 suffix,yango-b2b.com
 suffix,yango-team.com
 suffix,yango-tech.com
@@ -29356,7 +29776,9 @@ suffix,yango.qa
 suffix,yango.taxi
 suffix,yango.tech
 suffix,yangofellowship.com
+suffix,yangzhi.app
 suffix,yangzhi.org
+suffix,yantaqu.com
 suffix,yaohubaba.com
 suffix,yaoimangaonline.com
 suffix,yaoiotaku.com
@@ -29378,9 +29800,11 @@ suffix,yaya.cyou
 suffix,yayabay.com
 suffix,yayadizhi.xyz
 suffix,yazhouse8.com
+suffix,yb-payment.ru
 suffix,yb.uncn.jp
 suffix,yccdn.ru
 suffix,yclients.com
+suffix,yclients.ru
 suffix,ycombinator.com
 suffix,ydb.tech
 suffix,ydn.com.tw
@@ -29474,6 +29898,7 @@ suffix,yorozoonews.jp
 suffix,yoshisnewisland.com
 suffix,yostar-pictures.co.jp
 suffix,yostar.co.jp
+suffix,yostar.net
 suffix,yostarplat.com
 suffix,yota.ru
 suffix,yotagamer.ru
@@ -29817,6 +30242,7 @@ suffix,ytht.net
 suffix,ytimg.com
 suffix,ytn.co.kr
 suffix,ytprivate.com
+suffix,yuanming.net
 suffix,yuanzhengtang.org
 suffix,yucf.top
 suffix,yuenuge113.xyz
@@ -29878,6 +30304,7 @@ suffix,zaobao.sg
 suffix,zaochenbao.com
 suffix,zaozon.com
 suffix,zapper.fi
+suffix,zappos
 suffix,zapto.org
 suffix,zarplata.ru
 suffix,zatrahal.online
@@ -29927,6 +30354,7 @@ suffix,zendesk.com
 suffix,zengjinyan.org
 suffix,zenit-card.ru
 suffix,zenit.ru
+suffix,zenlesszonezero.com
 suffix,zenmate.com
 suffix,zenmux.ai
 suffix,zenodo.org
@@ -29983,6 +30411,7 @@ suffix,zi.media
 suffix,zi5.me
 suffix,zibacity.com
 suffix,ziddu.com
+suffix,ziggo.nl
 suffix,ziglang.org
 suffix,zigzag.kr
 suffix,zillionk.com
