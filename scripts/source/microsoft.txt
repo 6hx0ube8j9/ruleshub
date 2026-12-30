@@ -111,6 +111,7 @@ suffix,azurecosmosdb.info
 suffix,azurecosmosdb.net
 suffix,azurecr-test.cn
 suffix,azurecr.cn
+suffix,azurecr.io
 suffix,azuredatabricks.net
 suffix,azuredevopslaunch.com
 suffix,azuredigitaltwin.com
@@ -303,6 +304,7 @@ suffix,img-prod-cms-rt-microsoft-com.akamaized.net
 suffix,img-s-msn-com.akamaized.net
 suffix,ingads.com
 suffix,insiderdevtour.com
+suffix,int-azure-api.net
 suffix,internetexplorer.co
 suffix,internetexplorer.com
 suffix,intunewiki.com

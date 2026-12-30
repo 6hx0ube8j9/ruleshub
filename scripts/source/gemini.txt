@@ -24,6 +24,7 @@ full,geminiweb-pa.clients.google.com
 full,geminiweb-pa.clients6.google.com
 full,notebooklm-pa.googleapis.com
 full,notebooklm.googleapis.com
+full,stitch.googleapis.com
 full,webchannel-alkalimakersuite-pa.clients.google.com
 full,webchannel-alkalimakersuite-pa.clients6.google.com
 
@@ -52,6 +53,7 @@ suffix,gemini.gstatic.com
 suffix,gemma.ai
 suffix,generativeai.google
 suffix,generativelanguage.googleapis.com
+suffix,google.ai
 suffix,jules.google
 suffix,jules.google.com
 suffix,labs.google
@@ -66,6 +68,7 @@ suffix,opal.google
 suffix,opal.google.com
 suffix,proactivebackend-pa.googleapis.com
 suffix,robinfrontend-pa.googleapis.com
+suffix,stitch.google.com
 suffix,stitch.withgoogle.com
 
 # --- TYPE: KEYWORD ---

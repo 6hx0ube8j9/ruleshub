@@ -23,6 +23,7 @@ host, geminiweb-pa.clients.google.com, gemini
 host, geminiweb-pa.clients6.google.com, gemini
 host, notebooklm-pa.googleapis.com, gemini
 host, notebooklm.googleapis.com, gemini
+host, stitch.googleapis.com, gemini
 host, webchannel-alkalimakersuite-pa.clients.google.com, gemini
 host, webchannel-alkalimakersuite-pa.clients6.google.com, gemini
 host-suffix, ai.dev, gemini
@@ -49,6 +50,7 @@ host-suffix, gemini.gstatic.com, gemini
 host-suffix, gemma.ai, gemini
 host-suffix, generativeai.google, gemini
 host-suffix, generativelanguage.googleapis.com, gemini
+host-suffix, google.ai, gemini
 host-suffix, jules.google, gemini
 host-suffix, jules.google.com, gemini
 host-suffix, labs.google, gemini
@@ -63,6 +65,7 @@ host-suffix, opal.google, gemini
 host-suffix, opal.google.com, gemini
 host-suffix, proactivebackend-pa.googleapis.com, gemini
 host-suffix, robinfrontend-pa.googleapis.com, gemini
+host-suffix, stitch.google.com, gemini
 host-suffix, stitch.withgoogle.com, gemini
 host-keyword, colab, gemini
 host-keyword, developerprofiles, gemini

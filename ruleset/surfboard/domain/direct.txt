@@ -12300,6 +12300,10 @@ yacd.metacubex.one
 .allrace.com
 .allred.vip
 .allsafeip.com
+.allsaints.group
+.allsaints.site
+.allsaints.tv
+.allsaintsm.com
 .allsaintsmusic.com
 .allschool.com
 .allschoolcdn.com
@@ -13631,6 +13635,9 @@ yacd.metacubex.one
 .aso114.com
 .aso120.com
 .asoasm.com
+.asofme.com
+.asofone.com
+.asofone.xyz
 .asosde.com
 .asosoaiid.com
 .asp168.com
@@ -14601,6 +14608,7 @@ yacd.metacubex.one
 .baiduxiaodai.com
 .baiduxiaoshuo.com
 .baiduyangguang.org
+.baiduyijian.com
 .baiduyun.com
 .baiduyun.wiki
 .baiduyuncdn.com
@@ -20345,6 +20353,7 @@ yacd.metacubex.one
 .cddscj.com
 .cddsgk.com
 .cddwlkj.com
+.cddyjy.com
 .cde-os.com
 .cdea4d2cb10261.beer
 .cdeaa.com
@@ -21116,6 +21125,7 @@ yacd.metacubex.one
 .cgris.net
 .cgrpark.com
 .cgrzzl.com
+.cgsan.com
 .cgsec.com
 .cgsfusion.com
 .cgsoft.net
@@ -27813,6 +27823,7 @@ yacd.metacubex.one
 .cys.world
 .cysq.com
 .cystool.com
+.cysuo.com
 .cyswkj.com
 .cyswxa.com
 .cysy-cn.com
@@ -31226,6 +31237,7 @@ yacd.metacubex.one
 .doubanio.com
 .doubao-dev.com
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaocdn.com
 .doubaozhidao.com
@@ -59775,6 +59787,7 @@ yacd.metacubex.one
 .kdclub.net
 .kdcnu.com
 .kdf.ink
+.kdgalaxy.com
 .kdgcsoft.com
 .kdhaf.com
 .kdhj-edu.net
@@ -77334,6 +77347,7 @@ yacd.metacubex.one
 .qianwanku.com
 .qianwen.com
 .qianwenai.com
+.qianwenaiapi.com
 .qianxiangbank.com
 .qianxibj.net
 .qianximiye.com
@@ -91389,6 +91403,7 @@ yacd.metacubex.one
 .tencentcloudipv6.com
 .tencentcloudlab.com
 .tencentcloudlive.com
+.tencentcloudmaas.com
 .tencentcloudmarket.com
 .tencentcloudmq.com
 .tencentcloudns.com

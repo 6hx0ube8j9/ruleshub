@@ -1,5 +1,6 @@
 # Quantumult X Rule-Set: x
 
+host, o30969.ingest.us.sentry.io, x
 host-suffix, ads-twitter.com, x
 host-suffix, cms-twdigitalassets.com, x
 host-suffix, grok.com, x

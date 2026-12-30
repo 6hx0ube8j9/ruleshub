@@ -1617,6 +1617,11 @@ suffix,allday.work
 suffix,allhistory.com
 suffix,allinbots.com
 suffix,alloyteam.com
+suffix,allsaints.group
+suffix,allsaints.site
+suffix,allsaints.tv
+suffix,allsaintsm.com
+suffix,allsaintsmusic.com
 suffix,allwinnertech.com
 suffix,allyes.com
 suffix,alookweb.com
@@ -1758,6 +1763,9 @@ suffix,asktug.com
 suffix,asm.org
 suffix,asme.org
 suffix,aso.ink
+suffix,asofme.com
+suffix,asofone.com
+suffix,asofone.xyz
 suffix,aspx.cc
 suffix,astm.org
 suffix,astral-vector.com
@@ -1866,6 +1874,7 @@ suffix,baiduwaf.com
 suffix,baiduwebgame.com
 suffix,baiduxiaodai.com
 suffix,baiduyangguang.org
+suffix,baiduyijian.com
 suffix,baiduyuncdn.com
 suffix,baiduyuncdn.net
 suffix,baiduyundns.com
@@ -2486,6 +2495,7 @@ suffix,cczq.net
 suffix,cd120.com
 suffix,cd120.info
 suffix,cd6.com
+suffix,cddyjy.com
 suffix,cdkeynogap.com
 suffix,cdn.angruo.com
 suffix,cdn.fun
@@ -2605,6 +2615,7 @@ suffix,cfzq.com
 suffix,cg3da.com
 suffix,cgames.com
 suffix,cgl.cc
+suffix,cgsan.com
 suffix,cgws.com
 suffix,cgyouxi.com
 suffix,ch.com
@@ -3242,6 +3253,7 @@ suffix,cydiabc.top
 suffix,cyo.cc
 suffix,cyol.com
 suffix,cyol.net
+suffix,cysuo.com
 suffix,cyts.com
 suffix,cz88.net
 suffix,czgd.tv
@@ -3577,6 +3589,7 @@ suffix,douban.fm
 suffix,doubanio.com
 suffix,doubao-dev.com
 suffix,doubao.com
+suffix,doubao.link
 suffix,doubaoapps.com
 suffix,doubaocdn.com
 suffix,doubo03.com
@@ -6300,6 +6313,7 @@ suffix,kcdnvip.com
 suffix,kcttpa.com
 suffix,kd100.com
 suffix,kdf.ink
+suffix,kdgalaxy.com
 suffix,kdslife.com
 suffix,kdt.im
 suffix,ke.com
@@ -8086,6 +8100,7 @@ suffix,qiantucdn.com
 suffix,qianuni.com
 suffix,qianwen.com
 suffix,qianwenai.com
+suffix,qianwenaiapi.com
 suffix,qianxin.com
 suffix,qianxincdn.com
 suffix,qianxuecloud.com
@@ -9283,6 +9298,7 @@ suffix,tencentcloud.com
 suffix,tencentcloudapi.com
 suffix,tencentcloudclub.com
 suffix,tencentcloudcr.com
+suffix,tencentcloudmaas.com
 suffix,tencentcloudmarket.com
 suffix,tencentcloudns.com
 suffix,tencentcloudsec.com
@@ -9300,6 +9316,7 @@ suffix,tencentid.com
 suffix,tencentidentity.com
 suffix,tencentipv6.com
 suffix,tencentlog.com
+suffix,tencentmaas.com
 suffix,tencentmind.com
 suffix,tencentmiying.com
 suffix,tencentmusic.com
@@ -10905,6 +10922,7 @@ suffix,yinxiang.com
 suffix,yinyuetai.com
 suffix,yinzhaowang.com
 suffix,yiq.com
+suffix,yiqiaigc.com
 suffix,yiqianbao.com
 suffix,yiqianbao.net
 suffix,yiqifa.com
@@ -11411,6 +11429,7 @@ suffix,zjshulong.com
 suffix,zjstv.com
 suffix,zjut.cc
 suffix,zjxhedu.com
+suffix,zjxingyun.xin
 suffix,zjyq.cc
 suffix,zjzs.net
 suffix,zjzsa.com

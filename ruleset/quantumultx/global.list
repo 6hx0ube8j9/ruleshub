@@ -29593,11 +29593,16 @@ host-suffix, youtube.co.hu, global
 host-suffix, youtube.co.id, global
 host-suffix, youtube.co.il, global
 host-suffix, youtube.co.in, global
+host-suffix, youtube.co.it, global
 host-suffix, youtube.co.jp, global
 host-suffix, youtube.co.ke, global
 host-suffix, youtube.co.kr, global
 host-suffix, youtube.co.ma, global
+host-suffix, youtube.co.me, global
+host-suffix, youtube.co.ni, global
+host-suffix, youtube.co.nl, global
 host-suffix, youtube.co.nz, global
+host-suffix, youtube.co.rs, global
 host-suffix, youtube.co.th, global
 host-suffix, youtube.co.tz, global
 host-suffix, youtube.co.ug, global
@@ -29615,6 +29620,7 @@ host-suffix, youtube.com.bo, global
 host-suffix, youtube.com.br, global
 host-suffix, youtube.com.by, global
 host-suffix, youtube.com.co, global
+host-suffix, youtube.com.cy, global
 host-suffix, youtube.com.do, global
 host-suffix, youtube.com.ec, global
 host-suffix, youtube.com.ee, global
@@ -29628,6 +29634,7 @@ host-suffix, youtube.com.hn, global
 host-suffix, youtube.com.hr, global
 host-suffix, youtube.com.jm, global
 host-suffix, youtube.com.jo, global
+host-suffix, youtube.com.kh, global
 host-suffix, youtube.com.kw, global
 host-suffix, youtube.com.lb, global
 host-suffix, youtube.com.lv, global
@@ -29660,6 +29667,7 @@ host-suffix, youtube.cr, global
 host-suffix, youtube.cz, global
 host-suffix, youtube.de, global
 host-suffix, youtube.dk, global
+host-suffix, youtube.ec, global
 host-suffix, youtube.ee, global
 host-suffix, youtube.es, global
 host-suffix, youtube.fi, global
@@ -29668,8 +29676,10 @@ host-suffix, youtube.ge, global
 host-suffix, youtube.gr, global
 host-suffix, youtube.gt, global
 host-suffix, youtube.hk, global
+host-suffix, youtube.hn, global
 host-suffix, youtube.hr, global
 host-suffix, youtube.hu, global
+host-suffix, youtube.id, global
 host-suffix, youtube.ie, global
 host-suffix, youtube.in, global
 host-suffix, youtube.iq, global
@@ -29680,6 +29690,7 @@ host-suffix, youtube.jp, global
 host-suffix, youtube.kr, global
 host-suffix, youtube.kz, global
 host-suffix, youtube.la, global
+host-suffix, youtube.li, global
 host-suffix, youtube.lk, global
 host-suffix, youtube.lt, global
 host-suffix, youtube.lu, global
@@ -29721,6 +29732,7 @@ host-suffix, youtube.ua, global
 host-suffix, youtube.ug, global
 host-suffix, youtube.uy, global
 host-suffix, youtube.vn, global
+host-suffix, youtubebrandcast.com, global
 host-suffix, youtubecisco.com, global
 host-suffix, youtubecn.com, global
 host-suffix, youtubeeducation.com, global
@@ -29734,6 +29746,8 @@ host-suffix, youtubego.id, global
 host-suffix, youtubego.in, global
 host-suffix, youtubekids.com, global
 host-suffix, youtubemobilesupport.com, global
+host-suffix, youtubemusic.com, global
+host-suffix, youtubetv.com, global
 host-suffix, youversion.com, global
 host-suffix, youversionapi.com, global
 host-suffix, youwin.com, global

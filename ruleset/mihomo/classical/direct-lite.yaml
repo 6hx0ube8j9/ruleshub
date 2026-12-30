@@ -1720,6 +1720,11 @@ payload:
   - DOMAIN-SUFFIX,allhistory.com
   - DOMAIN-SUFFIX,allinbots.com
   - DOMAIN-SUFFIX,alloyteam.com
+  - DOMAIN-SUFFIX,allsaints.group
+  - DOMAIN-SUFFIX,allsaints.site
+  - DOMAIN-SUFFIX,allsaints.tv
+  - DOMAIN-SUFFIX,allsaintsm.com
+  - DOMAIN-SUFFIX,allsaintsmusic.com
   - DOMAIN-SUFFIX,allwinnertech.com
   - DOMAIN-SUFFIX,allyes.com
   - DOMAIN-SUFFIX,alookweb.com
@@ -1861,6 +1866,9 @@ payload:
   - DOMAIN-SUFFIX,asm.org
   - DOMAIN-SUFFIX,asme.org
   - DOMAIN-SUFFIX,aso.ink
+  - DOMAIN-SUFFIX,asofme.com
+  - DOMAIN-SUFFIX,asofone.com
+  - DOMAIN-SUFFIX,asofone.xyz
   - DOMAIN-SUFFIX,aspx.cc
   - DOMAIN-SUFFIX,astm.org
   - DOMAIN-SUFFIX,astral-vector.com
@@ -1970,6 +1978,7 @@ payload:
   - DOMAIN-SUFFIX,baiduwebgame.com
   - DOMAIN-SUFFIX,baiduxiaodai.com
   - DOMAIN-SUFFIX,baiduyangguang.org
+  - DOMAIN-SUFFIX,baiduyijian.com
   - DOMAIN-SUFFIX,baiduyuncdn.com
   - DOMAIN-SUFFIX,baiduyuncdn.net
   - DOMAIN-SUFFIX,baiduyundns.com
@@ -2590,6 +2599,7 @@ payload:
   - DOMAIN-SUFFIX,cd120.com
   - DOMAIN-SUFFIX,cd120.info
   - DOMAIN-SUFFIX,cd6.com
+  - DOMAIN-SUFFIX,cddyjy.com
   - DOMAIN-SUFFIX,cdkeynogap.com
   - DOMAIN-SUFFIX,cdn.angruo.com
   - DOMAIN-SUFFIX,cdn.fun
@@ -2709,6 +2719,7 @@ payload:
   - DOMAIN-SUFFIX,cg3da.com
   - DOMAIN-SUFFIX,cgames.com
   - DOMAIN-SUFFIX,cgl.cc
+  - DOMAIN-SUFFIX,cgsan.com
   - DOMAIN-SUFFIX,cgws.com
   - DOMAIN-SUFFIX,cgyouxi.com
   - DOMAIN-SUFFIX,ch.com
@@ -3346,6 +3357,7 @@ payload:
   - DOMAIN-SUFFIX,cyo.cc
   - DOMAIN-SUFFIX,cyol.com
   - DOMAIN-SUFFIX,cyol.net
+  - DOMAIN-SUFFIX,cysuo.com
   - DOMAIN-SUFFIX,cyts.com
   - DOMAIN-SUFFIX,cz88.net
   - DOMAIN-SUFFIX,czgd.tv
@@ -3682,6 +3694,7 @@ payload:
   - DOMAIN-SUFFIX,doubanio.com
   - DOMAIN-SUFFIX,doubao-dev.com
   - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,doubao.link
   - DOMAIN-SUFFIX,doubaoapps.com
   - DOMAIN-SUFFIX,doubaocdn.com
   - DOMAIN-SUFFIX,doubo03.com
@@ -6407,6 +6420,7 @@ payload:
   - DOMAIN-SUFFIX,kcttpa.com
   - DOMAIN-SUFFIX,kd100.com
   - DOMAIN-SUFFIX,kdf.ink
+  - DOMAIN-SUFFIX,kdgalaxy.com
   - DOMAIN-SUFFIX,kdslife.com
   - DOMAIN-SUFFIX,kdt.im
   - DOMAIN-SUFFIX,ke.com
@@ -8202,6 +8216,7 @@ payload:
   - DOMAIN-SUFFIX,qianuni.com
   - DOMAIN-SUFFIX,qianwen.com
   - DOMAIN-SUFFIX,qianwenai.com
+  - DOMAIN-SUFFIX,qianwenaiapi.com
   - DOMAIN-SUFFIX,qianxin.com
   - DOMAIN-SUFFIX,qianxincdn.com
   - DOMAIN-SUFFIX,qianxuecloud.com
@@ -9401,6 +9416,7 @@ payload:
   - DOMAIN-SUFFIX,tencentcloudapi.com
   - DOMAIN-SUFFIX,tencentcloudclub.com
   - DOMAIN-SUFFIX,tencentcloudcr.com
+  - DOMAIN-SUFFIX,tencentcloudmaas.com
   - DOMAIN-SUFFIX,tencentcloudmarket.com
   - DOMAIN-SUFFIX,tencentcloudns.com
   - DOMAIN-SUFFIX,tencentcloudsec.com
@@ -9418,6 +9434,7 @@ payload:
   - DOMAIN-SUFFIX,tencentidentity.com
   - DOMAIN-SUFFIX,tencentipv6.com
   - DOMAIN-SUFFIX,tencentlog.com
+  - DOMAIN-SUFFIX,tencentmaas.com
   - DOMAIN-SUFFIX,tencentmind.com
   - DOMAIN-SUFFIX,tencentmiying.com
   - DOMAIN-SUFFIX,tencentmusic.com
@@ -11028,6 +11045,7 @@ payload:
   - DOMAIN-SUFFIX,yinyuetai.com
   - DOMAIN-SUFFIX,yinzhaowang.com
   - DOMAIN-SUFFIX,yiq.com
+  - DOMAIN-SUFFIX,yiqiaigc.com
   - DOMAIN-SUFFIX,yiqianbao.com
   - DOMAIN-SUFFIX,yiqianbao.net
   - DOMAIN-SUFFIX,yiqifa.com
@@ -11534,6 +11552,7 @@ payload:
   - DOMAIN-SUFFIX,zjstv.com
   - DOMAIN-SUFFIX,zjut.cc
   - DOMAIN-SUFFIX,zjxhedu.com
+  - DOMAIN-SUFFIX,zjxingyun.xin
   - DOMAIN-SUFFIX,zjyq.cc
   - DOMAIN-SUFFIX,zjzs.net
   - DOMAIN-SUFFIX,zjzsa.com

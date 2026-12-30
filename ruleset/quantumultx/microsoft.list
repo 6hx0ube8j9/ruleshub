@@ -108,6 +108,7 @@ host-suffix, azurecosmosdb.info, microsoft
 host-suffix, azurecosmosdb.net, microsoft
 host-suffix, azurecr-test.cn, microsoft
 host-suffix, azurecr.cn, microsoft
+host-suffix, azurecr.io, microsoft
 host-suffix, azuredatabricks.net, microsoft
 host-suffix, azuredevopslaunch.com, microsoft
 host-suffix, azuredigitaltwin.com, microsoft
@@ -300,6 +301,7 @@ host-suffix, img-prod-cms-rt-microsoft-com.akamaized.net, microsoft
 host-suffix, img-s-msn-com.akamaized.net, microsoft
 host-suffix, ingads.com, microsoft
 host-suffix, insiderdevtour.com, microsoft
+host-suffix, int-azure-api.net, microsoft
 host-suffix, internetexplorer.co, microsoft
 host-suffix, internetexplorer.com, microsoft
 host-suffix, intunewiki.com, microsoft

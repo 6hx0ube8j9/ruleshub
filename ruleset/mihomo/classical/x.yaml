@@ -1,5 +1,6 @@
 # Mihomo Payload Rule-Set: x
 payload:
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,cms-twdigitalassets.com
   - DOMAIN-SUFFIX,grok.com

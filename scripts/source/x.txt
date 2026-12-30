@@ -1,5 +1,8 @@
 # === x.txt Combined Base Rules ===
 
+# --- TYPE: FULL ---
+full,o30969.ingest.us.sentry.io
+
 # --- TYPE: SUFFIX ---
 suffix,ads-twitter.com
 suffix,cms-twdigitalassets.com

@@ -1720,6 +1720,11 @@ host-suffix, allday.work, direct
 host-suffix, allhistory.com, direct
 host-suffix, allinbots.com, direct
 host-suffix, alloyteam.com, direct
+host-suffix, allsaints.group, direct
+host-suffix, allsaints.site, direct
+host-suffix, allsaints.tv, direct
+host-suffix, allsaintsm.com, direct
+host-suffix, allsaintsmusic.com, direct
 host-suffix, allwinnertech.com, direct
 host-suffix, allyes.com, direct
 host-suffix, alookweb.com, direct
@@ -1861,6 +1866,9 @@ host-suffix, asktug.com, direct
 host-suffix, asm.org, direct
 host-suffix, asme.org, direct
 host-suffix, aso.ink, direct
+host-suffix, asofme.com, direct
+host-suffix, asofone.com, direct
+host-suffix, asofone.xyz, direct
 host-suffix, aspx.cc, direct
 host-suffix, astm.org, direct
 host-suffix, astral-vector.com, direct
@@ -1970,6 +1978,7 @@ host-suffix, baiduwaf.com, direct
 host-suffix, baiduwebgame.com, direct
 host-suffix, baiduxiaodai.com, direct
 host-suffix, baiduyangguang.org, direct
+host-suffix, baiduyijian.com, direct
 host-suffix, baiduyuncdn.com, direct
 host-suffix, baiduyuncdn.net, direct
 host-suffix, baiduyundns.com, direct
@@ -2590,6 +2599,7 @@ host-suffix, cczq.net, direct
 host-suffix, cd120.com, direct
 host-suffix, cd120.info, direct
 host-suffix, cd6.com, direct
+host-suffix, cddyjy.com, direct
 host-suffix, cdkeynogap.com, direct
 host-suffix, cdn.angruo.com, direct
 host-suffix, cdn.fun, direct
@@ -2709,6 +2719,7 @@ host-suffix, cfzq.com, direct
 host-suffix, cg3da.com, direct
 host-suffix, cgames.com, direct
 host-suffix, cgl.cc, direct
+host-suffix, cgsan.com, direct
 host-suffix, cgws.com, direct
 host-suffix, cgyouxi.com, direct
 host-suffix, ch.com, direct
@@ -3346,6 +3357,7 @@ host-suffix, cydiabc.top, direct
 host-suffix, cyo.cc, direct
 host-suffix, cyol.com, direct
 host-suffix, cyol.net, direct
+host-suffix, cysuo.com, direct
 host-suffix, cyts.com, direct
 host-suffix, cz88.net, direct
 host-suffix, czgd.tv, direct
@@ -3682,6 +3694,7 @@ host-suffix, douban.fm, direct
 host-suffix, doubanio.com, direct
 host-suffix, doubao-dev.com, direct
 host-suffix, doubao.com, direct
+host-suffix, doubao.link, direct
 host-suffix, doubaoapps.com, direct
 host-suffix, doubaocdn.com, direct
 host-suffix, doubo03.com, direct
@@ -6407,6 +6420,7 @@ host-suffix, kcdnvip.com, direct
 host-suffix, kcttpa.com, direct
 host-suffix, kd100.com, direct
 host-suffix, kdf.ink, direct
+host-suffix, kdgalaxy.com, direct
 host-suffix, kdslife.com, direct
 host-suffix, kdt.im, direct
 host-suffix, ke.com, direct
@@ -8202,6 +8216,7 @@ host-suffix, qiantucdn.com, direct
 host-suffix, qianuni.com, direct
 host-suffix, qianwen.com, direct
 host-suffix, qianwenai.com, direct
+host-suffix, qianwenaiapi.com, direct
 host-suffix, qianxin.com, direct
 host-suffix, qianxincdn.com, direct
 host-suffix, qianxuecloud.com, direct
@@ -9401,6 +9416,7 @@ host-suffix, tencentcloud.com, direct
 host-suffix, tencentcloudapi.com, direct
 host-suffix, tencentcloudclub.com, direct
 host-suffix, tencentcloudcr.com, direct
+host-suffix, tencentcloudmaas.com, direct
 host-suffix, tencentcloudmarket.com, direct
 host-suffix, tencentcloudns.com, direct
 host-suffix, tencentcloudsec.com, direct
@@ -9418,6 +9434,7 @@ host-suffix, tencentid.com, direct
 host-suffix, tencentidentity.com, direct
 host-suffix, tencentipv6.com, direct
 host-suffix, tencentlog.com, direct
+host-suffix, tencentmaas.com, direct
 host-suffix, tencentmind.com, direct
 host-suffix, tencentmiying.com, direct
 host-suffix, tencentmusic.com, direct
@@ -11028,6 +11045,7 @@ host-suffix, yinxiang.com, direct
 host-suffix, yinyuetai.com, direct
 host-suffix, yinzhaowang.com, direct
 host-suffix, yiq.com, direct
+host-suffix, yiqiaigc.com, direct
 host-suffix, yiqianbao.com, direct
 host-suffix, yiqianbao.net, direct
 host-suffix, yiqifa.com, direct
@@ -11534,6 +11552,7 @@ host-suffix, zjshulong.com, direct
 host-suffix, zjstv.com, direct
 host-suffix, zjut.cc, direct
 host-suffix, zjxhedu.com, direct
+host-suffix, zjxingyun.xin, direct
 host-suffix, zjyq.cc, direct
 host-suffix, zjzs.net, direct
 host-suffix, zjzsa.com, direct

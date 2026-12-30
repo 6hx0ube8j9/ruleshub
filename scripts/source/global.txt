@@ -29596,11 +29596,16 @@ suffix,youtube.co.hu
 suffix,youtube.co.id
 suffix,youtube.co.il
 suffix,youtube.co.in
+suffix,youtube.co.it
 suffix,youtube.co.jp
 suffix,youtube.co.ke
 suffix,youtube.co.kr
 suffix,youtube.co.ma
+suffix,youtube.co.me
+suffix,youtube.co.ni
+suffix,youtube.co.nl
 suffix,youtube.co.nz
+suffix,youtube.co.rs
 suffix,youtube.co.th
 suffix,youtube.co.tz
 suffix,youtube.co.ug
@@ -29618,6 +29623,7 @@ suffix,youtube.com.bo
 suffix,youtube.com.br
 suffix,youtube.com.by
 suffix,youtube.com.co
+suffix,youtube.com.cy
 suffix,youtube.com.do
 suffix,youtube.com.ec
 suffix,youtube.com.ee
@@ -29631,6 +29637,7 @@ suffix,youtube.com.hn
 suffix,youtube.com.hr
 suffix,youtube.com.jm
 suffix,youtube.com.jo
+suffix,youtube.com.kh
 suffix,youtube.com.kw
 suffix,youtube.com.lb
 suffix,youtube.com.lv
@@ -29663,6 +29670,7 @@ suffix,youtube.cr
 suffix,youtube.cz
 suffix,youtube.de
 suffix,youtube.dk
+suffix,youtube.ec
 suffix,youtube.ee
 suffix,youtube.es
 suffix,youtube.fi
@@ -29671,8 +29679,10 @@ suffix,youtube.ge
 suffix,youtube.gr
 suffix,youtube.gt
 suffix,youtube.hk
+suffix,youtube.hn
 suffix,youtube.hr
 suffix,youtube.hu
+suffix,youtube.id
 suffix,youtube.ie
 suffix,youtube.in
 suffix,youtube.iq
@@ -29683,6 +29693,7 @@ suffix,youtube.jp
 suffix,youtube.kr
 suffix,youtube.kz
 suffix,youtube.la
+suffix,youtube.li
 suffix,youtube.lk
 suffix,youtube.lt
 suffix,youtube.lu
@@ -29724,6 +29735,7 @@ suffix,youtube.ua
 suffix,youtube.ug
 suffix,youtube.uy
 suffix,youtube.vn
+suffix,youtubebrandcast.com
 suffix,youtubecisco.com
 suffix,youtubecn.com
 suffix,youtubeeducation.com
@@ -29737,6 +29749,8 @@ suffix,youtubego.id
 suffix,youtubego.in
 suffix,youtubekids.com
 suffix,youtubemobilesupport.com
+suffix,youtubemusic.com
+suffix,youtubetv.com
 suffix,youversion.com
 suffix,youversionapi.com
 suffix,youwin.com

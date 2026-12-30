@@ -12170,6 +12170,10 @@ suffix,allptt.com
 suffix,allrace.com
 suffix,allred.vip
 suffix,allsafeip.com
+suffix,allsaints.group
+suffix,allsaints.site
+suffix,allsaints.tv
+suffix,allsaintsm.com
 suffix,allsaintsmusic.com
 suffix,allschool.com
 suffix,allschoolcdn.com
@@ -13493,6 +13497,9 @@ suffix,aso100.com
 suffix,aso114.com
 suffix,aso120.com
 suffix,asoasm.com
+suffix,asofme.com
+suffix,asofone.com
+suffix,asofone.xyz
 suffix,asosde.com
 suffix,asosoaiid.com
 suffix,asp168.com
@@ -14461,6 +14468,7 @@ suffix,baiduwebgame.com
 suffix,baiduxiaodai.com
 suffix,baiduxiaoshuo.com
 suffix,baiduyangguang.org
+suffix,baiduyijian.com
 suffix,baiduyun.com
 suffix,baiduyun.wiki
 suffix,baiduyuncdn.com
@@ -20195,6 +20203,7 @@ suffix,cddq120.com
 suffix,cddscj.com
 suffix,cddsgk.com
 suffix,cddwlkj.com
+suffix,cddyjy.com
 suffix,cde-os.com
 suffix,cdea4d2cb10261.beer
 suffix,cdeaa.com
@@ -20964,6 +20973,7 @@ suffix,cgreentown.com
 suffix,cgris.net
 suffix,cgrpark.com
 suffix,cgrzzl.com
+suffix,cgsan.com
 suffix,cgsec.com
 suffix,cgsfusion.com
 suffix,cgsoft.net
@@ -27646,6 +27656,7 @@ suffix,cyrx.com
 suffix,cys.world
 suffix,cysq.com
 suffix,cystool.com
+suffix,cysuo.com
 suffix,cyswkj.com
 suffix,cyswxa.com
 suffix,cysy-cn.com
@@ -31054,6 +31065,7 @@ suffix,doubaninfo.com
 suffix,doubanio.com
 suffix,doubao-dev.com
 suffix,doubao.com
+suffix,doubao.link
 suffix,doubaoapps.com
 suffix,doubaocdn.com
 suffix,doubaozhidao.com
@@ -59551,6 +59563,7 @@ suffix,kdcloud.com
 suffix,kdclub.net
 suffix,kdcnu.com
 suffix,kdf.ink
+suffix,kdgalaxy.com
 suffix,kdgcsoft.com
 suffix,kdhaf.com
 suffix,kdhj-edu.net
@@ -77059,6 +77072,7 @@ suffix,qianwa.com
 suffix,qianwanku.com
 suffix,qianwen.com
 suffix,qianwenai.com
+suffix,qianwenaiapi.com
 suffix,qianxiangbank.com
 suffix,qianxibj.net
 suffix,qianximiye.com
@@ -91090,6 +91104,7 @@ suffix,tencentcloudga030.net
 suffix,tencentcloudipv6.com
 suffix,tencentcloudlab.com
 suffix,tencentcloudlive.com
+suffix,tencentcloudmaas.com
 suffix,tencentcloudmarket.com
 suffix,tencentcloudmq.com
 suffix,tencentcloudns.com
