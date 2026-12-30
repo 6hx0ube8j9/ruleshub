@@ -204,8 +204,6 @@ def generate_loon(matrix_data, output_dir, write_func):
         loon_path = os.path.join(output_dir, f"{g_name}.lsr")
         
         lines = [f"# Loon Rule-Set: {g_name}\n\n"]
-        # 合并 IPv4 和 IPv6 规则集合
-        combined_loon_ips = set(g_rules.get('ip', set()) | g_rules.get('ip6', set()))
 
         # 构建渲染管线统一格式化输出
         loon_rendering_pipeline = [   
@@ -214,15 +212,16 @@ def generate_loon(matrix_data, output_dir, write_func):
             ('DOMAIN-KEYWORD', g_rules.get('keyword', set())),        
             ('URL-REGEX', g_rules.get('url-regex', set())),
             ('USER-AGENT', g_rules.get('useragent', set())),
-            ('IP-CIDR', combined_loon_ips),
+            ('IP-CIDR', g_rules.get('ip', set())),
+            ('IP-CIDR6', g_rules.get('ip6', set())),
             ('GEOIP', g_rules.get('geoip', set()))
         ]
         
         for loon_tag, rule_set in loon_rendering_pipeline:
             if rule_set:
                 for val in sorted(rule_set):
-                    if loon_tag == 'IP-CIDR':
-                        lines.append(f"IP-CIDR,{val},no-resolve\n")
+                    if loon_tag in ('IP-CIDR', 'IP-CIDR6'):
+                        lines.append(f"{loon_tag},{val},no-resolve\n")
                     else:
                         lines.append(f"{loon_tag},{val}\n")
 
