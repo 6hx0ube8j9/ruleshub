@@ -19,6 +19,7 @@ payload:
   - DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
   - DOMAIN-SUFFIX,blznav.akamaized.net
   - DOMAIN-SUFFIX,blzstatic.cn
+  - DOMAIN-SUFFIX,blzstatic.com
   - DOMAIN-SUFFIX,bnet.163.com
   - DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
   - DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net

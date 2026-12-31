@@ -13,6 +13,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .admeld.com
 .admob-cn.com
 .admob.com
+.adsbygoogle.com
 .adsense.com
 .adsensecustomsearchads.com
 .adsenseformobileapps.com
@@ -498,6 +499,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .googlefiber.net
 .googlefinland.com
 .googleflights-cn.net
+.googlegroups.com
 .googlemail.com
 .googlemaps.com
 .googlemashups.com

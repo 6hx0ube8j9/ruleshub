@@ -22,6 +22,7 @@ suffix,blzddistkr1-a.akamaihd.net
 suffix,blzmedia-a.akamaihd.net
 suffix,blznav.akamaized.net
 suffix,blzstatic.cn
+suffix,blzstatic.com
 suffix,bnet.163.com
 suffix,bnetcmsus-a.akamaihd.net
 suffix,bnetproduct-a.akamaihd.net

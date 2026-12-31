@@ -7561,6 +7561,7 @@ var DIRECT_DOMAINS = {
     "ngaagslb.net": 1,
     "ngabbs.com": 1,
     "ngacn.cc": 1,
+    "ngarihealth.com": 1,
     "ngcz.tv": 1,
     "nghmesc.com": 1,
     "ngo.com": 1,

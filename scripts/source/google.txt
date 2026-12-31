@@ -17,6 +17,7 @@ suffix,adgoogle.net
 suffix,admeld.com
 suffix,admob-cn.com
 suffix,admob.com
+suffix,adsbygoogle.com
 suffix,adsense.com
 suffix,adsensecustomsearchads.com
 suffix,adsenseformobileapps.com
@@ -502,6 +503,7 @@ suffix,googlefiber.com
 suffix,googlefiber.net
 suffix,googlefinland.com
 suffix,googleflights-cn.net
+suffix,googlegroups.com
 suffix,googlemail.com
 suffix,googlemaps.com
 suffix,googlemashups.com

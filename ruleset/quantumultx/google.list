@@ -14,6 +14,7 @@ host-suffix, adgoogle.net, google
 host-suffix, admeld.com, google
 host-suffix, admob-cn.com, google
 host-suffix, admob.com, google
+host-suffix, adsbygoogle.com, google
 host-suffix, adsense.com, google
 host-suffix, adsensecustomsearchads.com, google
 host-suffix, adsenseformobileapps.com, google
@@ -499,6 +500,7 @@ host-suffix, googlefiber.com, google
 host-suffix, googlefiber.net, google
 host-suffix, googlefinland.com, google
 host-suffix, googleflights-cn.net, google
+host-suffix, googlegroups.com, google
 host-suffix, googlemail.com, google
 host-suffix, googlemaps.com, google
 host-suffix, googlemashups.com, google
