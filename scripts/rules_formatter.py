@@ -132,9 +132,11 @@ def generate_shadowrocket(matrix_data, output_dir, write_func):
         # 顺序映射并写入域名、IP、UA 及高级规则类型
         sr_ordered_types = [
             ('DOMAIN', 'full'), ('DOMAIN-SUFFIX', 'suffix'), ('DOMAIN-KEYWORD', 'keyword'),
-            ('IP-CIDR', 'ip'), ('IP-CIDR6', 'ip6'), ('USER-AGENT', 'useragent'),
-            ('DOMAIN-WILDCARD', 'wildcard'), ('DOMAIN-REGEX', 'regex')
+            ('IP-CIDR', 'ip'), ('IP-CIDR6', 'ip6'), ('IP-ASN', 'asn'),
+            ('USER-AGENT', 'useragent'), ('DOMAIN-WILDCARD', 'wildcard'),
+            ('DOMAIN-REGEX', 'regex')
         ]
+		
         for raw_type, ik in sr_ordered_types:
             for val in sorted(g_rules.get(ik, [])):
                 if ik in ['ip', 'ip6']: 
@@ -214,6 +216,7 @@ def generate_loon(matrix_data, output_dir, write_func):
             ('USER-AGENT', g_rules.get('useragent', set())),
             ('IP-CIDR', g_rules.get('ip', set())),
             ('IP-CIDR6', g_rules.get('ip6', set())),
+            ('IP-ASN', g_rules.get('asn', set())),
             ('GEOIP', g_rules.get('geoip', set()))
         ]
         
